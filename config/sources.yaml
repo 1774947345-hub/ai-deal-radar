@@ -88,13 +88,13 @@ rss_feeds:
     max_items: 25
 
   - id: v2ex_ai
-    name: "V2EX AI 节点（官方 JSON API）"
+    name: "V2EX 最新全站热帖（官方 JSON API）"
     enabled: true
     parser: v2ex_json
-    url: "https://www.v2ex.com/api/topics/show.json?node_name=ai"
+    url: "https://www.v2ex.com/api/topics/latest.json"
     category_hint: api_compute
     region: cn
-    max_items: 25
+    max_items: 40
 
   - id: nodeseek_rss
     name: "NodeSeek 最新帖子（RSS）"
