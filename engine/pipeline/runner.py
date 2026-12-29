@@ -10,6 +10,7 @@ from engine.config import AppSettings
 from engine.models import DealCard, SourceStatus
 from engine.notifiers.feishu import FeishuNotifier
 from engine.pipeline.dedupe import cluster_items
+from engine.pipeline.expiry import is_deal_expired
 from engine.pipeline.llm_extract import build_rule_card, enrich_card_with_llm
 from engine.pipeline.prefilter import rule_prefilter, score_to_grade
 from engine.pipeline.verify import verify_deal
@@ -99,10 +100,16 @@ def run_collection(
                 continue
 
             card = verify_deal(card, settings, client)
+            card.is_expired = is_deal_expired(card.deadline, card.verify_status)
             saved_card, is_new = store.upsert_deal(card)
             report.saved_count += 1
 
-            if is_new and saved_card.grade == "S" and not saved_card.notified_at:
+            if (
+                is_new
+                and saved_card.grade == "S"
+                and not saved_card.notified_at
+                and not saved_card.is_expired
+            ):
                 report.new_s_alerts.append(saved_card)
 
         # Instant S-grade alerts

@@ -50,20 +50,22 @@ price_sites:
     min_discount_pct: 20
 
   - id: priceai_channels_api
-    name: "PriceAI 卡网订阅低价（priceai.cc/api）"
+    name: "PriceAI 卡网订阅低价（priceai.cc/api + lowb 兜底）"
     enabled: true
     parser: priceai_api
     base_url: "https://priceai.cc"
     fallback_url: "https://priceai.dev"
-    watch_keywords: ["ChatGPT", "Claude", "Gemini", "Grok", "Cursor", "Perplexity"]
+    lowb_fallback_url: "https://lowb.cc/api/v1/public/catalog"
+    watch_keywords: ["ChatGPT", "Claude", "Gemini", "Grok", "Cursor", "Perplexity", "Kiro"]
     max_items: 40
 
   - id: lowb_market_api
-    name: "lowb.cc 卡网行情异动（可选）"
-    enabled: false
-    parser: generic_json
-    url: "https://lowb.cc/api/changes"
-    notes: "若接口结构调整或需浏览器验证，可保持关闭或改用 RSS/CLI"
+    name: "lowb.cc 卡网公开目录最低价"
+    enabled: true
+    parser: lowb_catalog
+    url: "https://lowb.cc/api/v1/public/catalog"
+    watch_keywords: ["ChatGPT", "Claude", "Gemini", "Grok", "Cursor", "Perplexity", "Kiro", "API"]
+    max_items: 30
 
 # ------------------------------------------------------------
 # 3. 社区论坛与技术资讯 RSS（支持回退到 RSSHub）
@@ -86,9 +88,10 @@ rss_feeds:
     max_items: 25
 
   - id: v2ex_ai
-    name: "V2EX AI 节点"
+    name: "V2EX AI 节点（官方 JSON API）"
     enabled: true
-    url: "https://www.v2ex.com/feed/ai.xml"
+    parser: v2ex_json
+    url: "https://www.v2ex.com/api/topics/show.json?node_name=ai"
     category_hint: api_compute
     region: cn
     max_items: 25
@@ -102,13 +105,15 @@ rss_feeds:
     max_items: 40
 
   - id: linuxdo_rss
-    name: "Linux.do 最新福利/AI 线报"
+    name: "Linux.do 最新福利/AI 线报（含 Jina 兜底）"
     enabled: true
-    # 注意：Linux.do 有 Cloudflare 防护，在 GitHub Actions 机房 IP 可能返回 403
-    # 本地或自建代理/RSSHub 可替换为自己的地址
+    # 注意：Linux.do 有 Cloudflare 防护，在 GitHub Actions 机房 IP 直接 RSS 可能 403
+    # 已启用 jina_fallback_url 自动尝试绕行；如仍受限可替换为自建 RSSHub / 本地代理
     url: "https://linux.do/c/welfare/36.rss"
     fallback_urls:
       - "https://linux.do/latest.rss"
+      - "https://rsshub.app/linuxdo/c/welfare/36"
+    jina_fallback_url: "https://linux.do/c/welfare/36"
     category_hint: activity_student
     region: cn_global
     max_items: 30
@@ -306,13 +311,61 @@ vendor_watch:
     use_jina_fallback: true
     min_diff_chars: 24
 
+  - id: vw_volcengine_ark
+    name: "火山引擎 · 火山方舟 / 豆包大模型"
+    enabled: true
+    brand: "豆包 / 火山"
+    url: "https://www.volcengine.com/product/ark"
+    region: "cn"
+    category_hint: api_compute
+    use_jina_fallback: true
+    min_diff_chars: 24
+
+  - id: vw_zhipu_bigmodel
+    name: "智谱开放平台 · GLM 免费额度"
+    enabled: true
+    brand: "GLM / 智谱"
+    url: "https://open.bigmodel.cn/"
+    region: "cn"
+    category_hint: api_compute
+    use_jina_fallback: true
+    min_diff_chars: 24
+
+  - id: vw_siliconflow
+    name: "硅基流动 · SiliconFlow 模型平台"
+    enabled: true
+    brand: "硅基流动"
+    url: "https://cloud.siliconflow.cn/"
+    region: "cn"
+    category_hint: api_compute
+    use_jina_fallback: true
+    min_diff_chars: 24
+
+  - id: vw_baidu_qianfan
+    name: "百度智能云 · 千帆大模型平台"
+    enabled: true
+    brand: "百度千帆"
+    url: "https://cloud.baidu.com/product/wenxinworkshop"
+    region: "cn"
+    category_hint: api_compute
+    use_jina_fallback: true
+    min_diff_chars: 24
+
 # ------------------------------------------------------------
-# 6. v2 可插拔扩展源（预留配置位，后续接入对应 Collector 即可）
+# 6. v2 可插拔扩展源（Telegram 公开频道已启用，免登录直抓 t.me/s/频道名）
 # ------------------------------------------------------------
 social_plugins:
   telegram_channels:
-    enabled: false
-    channels: []
+    enabled: true
+    channels:
+      - id: tg_superbuffg
+        name: "Telegram · @superbuffg（线报羊毛）"
+        channel: "superbuffg"
+        region: "cn_global"
+        category_hint: activity_student
+        max_items: 15
+      # 随时按下面格式继续添加任何公开 TG 频道 username（不带 @）：
+      # - "你的频道username"
   x_accounts:
     enabled: false
     handles: []

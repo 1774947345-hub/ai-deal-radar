@@ -21,6 +21,8 @@ class PriceSiteCollector(BaseCollector):
             return self._collect_priceai_official_regions(client)
         if parser == "priceai_api":
             return self._collect_priceai_api(client)
+        if parser == "lowb_catalog":
+            return self._collect_lowb_catalog(client)
         return self._collect_generic_json(client)
 
     def _collect_priceai_official_regions(
@@ -174,10 +176,18 @@ class PriceSiteCollector(BaseCollector):
         used_base = base_url
 
         for candidate in [base_url, fallback_url]:
-            for endpoint in ["/api/offers", "/api/products"]:
+            for endpoint in [
+                "/api/offers?stock=in_stock&sort=price_asc&limit=40",
+                "/api/offers?limit=40",
+                "/api/offers",
+            ]:
                 try:
-                    resp = client.get(f"{candidate}{endpoint}", timeout=12.0)
-                    if resp.status_code == 200 and "application/json" in resp.headers.get("content-type", ""):
+                    resp = client.get(
+                        f"{candidate}{endpoint}",
+                        headers={"Accept": "application/json"},
+                        timeout=14.0,
+                    )
+                    if resp.status_code == 200 and "json" in resp.headers.get("content-type", "").lower():
                         payload = resp.json()
                         used_base = candidate
                         break
@@ -187,6 +197,10 @@ class PriceSiteCollector(BaseCollector):
                 break
 
         if payload is None:
+            # Optional lowb.cc public catalog fallback if configured
+            lowb_url = str(self.cfg.get("lowb_fallback_url", "")).strip()
+            if lowb_url:
+                return self._collect_lowb_catalog(client, override_url=lowb_url)
             if last_err:
                 raise last_err
             raise RuntimeError("PriceAI API endpoints returned non-JSON or empty response")
@@ -245,6 +259,121 @@ class PriceSiteCollector(BaseCollector):
                 break
 
         return items, []
+
+    def _collect_lowb_catalog(
+        self, client: httpx.Client, override_url: str = ""
+    ) -> tuple[list[RawItem], list[PriceSnapshot]]:
+        url = override_url or str(self.cfg.get("url", "https://lowb.cc/api/v1/public/catalog"))
+        max_items = int(self.cfg.get("max_items", 30))
+        watch_keywords = [str(k).lower() for k in self.cfg.get("watch_keywords", [])]
+
+        resp = client.get(url, headers={"Accept": "application/json"}, timeout=15.0)
+        resp.raise_for_status()
+        payload = resp.json()
+
+        rows = (
+            payload
+            if isinstance(payload, list)
+            else payload.get("categories")
+            or payload.get("items")
+            or payload.get("products")
+            or payload.get("data")
+            or []
+        )
+        if isinstance(rows, dict):
+            rows = rows.get("categories") or rows.get("items") or list(rows.values())
+        if not isinstance(rows, list):
+            return [], []
+
+        items: list[RawItem] = []
+        snapshots: list[PriceSnapshot] = []
+        now_iso = datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+        date_bucket = now_iso[:10]
+
+        for row in rows:
+            if not isinstance(row, dict):
+                continue
+            name = str(row.get("name") or row.get("title") or row.get("label") or row.get("slug") or "").strip()
+            if not name:
+                continue
+            if watch_keywords and not any(k in name.lower() for k in watch_keywords):
+                continue
+
+            min_price = (
+                row.get("lowestPrice")
+                or row.get("minPrice")
+                or row.get("inStockMinPrice")
+                or row.get("warrantyMinPrice")
+                or row.get("price")
+            )
+            price_val: float | None = None
+            if min_price is not None:
+                try:
+                    price_val = float(min_price)
+                except (TypeError, ValueError):
+                    price_val = None
+
+            if price_val is None or price_val <= 0:
+                continue
+
+            slug = str(row.get("slug") or row.get("id") or stable_id(name))
+            detail_url = str(row.get("url") or f"https://lowb.cc/?q={slug}")
+            if not detail_url.startswith("http"):
+                detail_url = f"https://lowb.cc{detail_url}"
+            stock = row.get("offerCount") or row.get("inStockCount") or row.get("count")
+            median_price = row.get("medianPrice")
+            summary = f"lowb.cc 卡网在售最低 ¥{round(price_val, 2)}"
+            if median_price:
+                summary += f"（中位价 ¥{median_price}）"
+            if stock:
+                summary += f" · 约 {stock} 个报价"
+
+            items.append(
+                RawItem(
+                    external_id=stable_id(self.source_id, slug),
+                    source_id=self.source_id,
+                    source_name=self.source_name,
+                    source_type="price_site",
+                    title=f"[卡网低价] {name} 最低 ¥{round(price_val, 2)}",
+                    url=detail_url,
+                    summary=summary,
+                    content=summary,
+                    published_at=now_iso,
+                    trust_level="medium",
+                    region="cn_global",
+                    category_hint="paid_deal",
+                    tags=["卡网比价", "lowb.cc"],
+                    price_hint=round(price_val, 2),
+                    currency_hint="CNY",
+                    extra={"price_cny": round(price_val, 2), "official_url": detail_url},
+                )
+            )
+            snapshots.append(
+                PriceSnapshot(
+                    id=stable_id(self.source_id, slug, date_bucket),
+                    source_id=self.source_id,
+                    product_key=f"lowb:{slug}:CN",
+                    app_slug=slug,
+                    plan_slug="market-min",
+                    region_code="CN",
+                    region_label="卡网最低价",
+                    currency_code="CNY",
+                    local_price=round(price_val, 2),
+                    cny_price=round(price_val, 2),
+                    us_cny_price=round(float(median_price), 2) if median_price else None,
+                    discount_pct=(
+                        round((1 - price_val / float(median_price)) * 100, 1)
+                        if median_price and float(median_price) > price_val
+                        else None
+                    ),
+                    source_url=detail_url,
+                    captured_at=now_iso,
+                )
+            )
+            if len(items) >= max_items:
+                break
+
+        return items, snapshots
 
     def _collect_generic_json(self, client: httpx.Client) -> tuple[list[RawItem], list[PriceSnapshot]]:
         url = str(self.cfg["url"])

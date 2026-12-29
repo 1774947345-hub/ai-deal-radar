@@ -52,6 +52,7 @@ export interface DealCard {
   first_seen_at: string;
   last_seen_at: string;
   notified_at: string | null;
+  is_expired?: boolean;
   llm_processed: boolean;
 }
 
@@ -69,6 +70,7 @@ export interface SourceStatus {
 export interface MetaPayload {
   generated_at: string;
   total_deals: number;
+  expired_count?: number;
   grade_counts: Record<GradeKey, number>;
   category_counts: Record<string, number>;
   verified_count: number;

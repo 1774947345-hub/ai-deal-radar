@@ -63,9 +63,20 @@ export const DealCardItem: React.FC<Props> = ({ deal, saved, onToggleSave }) => 
   const targetUrl = deal.official_url || deal.primary_url;
 
   return (
-    <article className="group rounded-2xl border border-slate-800/90 bg-slate-900/75 p-5 shadow-sm transition hover:border-slate-700 hover:bg-slate-900">
+    <article
+      className={`group rounded-2xl border p-5 shadow-sm transition ${
+        deal.is_expired
+          ? 'border-slate-800/70 bg-slate-900/45 opacity-80 hover:border-slate-700'
+          : 'border-slate-800/90 bg-slate-900/75 hover:border-slate-700 hover:bg-slate-900'
+      }`}
+    >
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="flex flex-wrap items-center gap-2">
+          {deal.is_expired && (
+            <span className="rounded-full border border-slate-600/80 bg-slate-800 px-3 py-1 text-sm font-semibold text-slate-300">
+              已过期归档
+            </span>
+          )}
           <span
             className={`inline-flex items-center gap-1 rounded-full border px-3 py-1 text-sm font-semibold ${GRADE_STYLE[deal.grade]}`}
           >

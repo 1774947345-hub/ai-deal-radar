@@ -9,6 +9,7 @@ from pathlib import Path
 from typing import Any
 
 from engine.models import DealCard, PriceSnapshot, SourceStatus, utc_now_iso
+from engine.pipeline.expiry import is_deal_expired
 
 GRADE_RANK = {"S": 0, "A": 1, "B": 2, "C": 3}
 
@@ -212,7 +213,11 @@ class RadarStore:
             (*grades, cutoff),
         ).fetchall()
         cards = [DealCard.model_validate_json(r["payload"]) for r in rows]
-        return [c for c in cards if not c.is_spam]
+        return [
+            c
+            for c in cards
+            if not c.is_spam and not is_deal_expired(c.deadline, c.verify_status)
+        ]
 
     def record_price_snapshots(self, snapshots: list[PriceSnapshot]) -> None:
         if not snapshots:
@@ -422,7 +427,12 @@ class RadarStore:
         cat_counts: dict[str, int] = {}
         verified_count = 0
         free_count = 0
+        expired_count = 0
         for d in deals:
+            d.is_expired = is_deal_expired(d.deadline, d.verify_status)
+            if d.is_expired:
+                expired_count += 1
+                continue
             grade_counts[d.grade] = grade_counts.get(d.grade, 0) + 1
             cat_counts[d.category] = cat_counts.get(d.category, 0) + 1
             if d.verify_status == "official_verified":
@@ -432,7 +442,8 @@ class RadarStore:
 
         meta = {
             "generated_at": generated_at,
-            "total_deals": len(deals),
+            "total_deals": len(deals) - expired_count,
+            "expired_count": expired_count,
             "grade_counts": grade_counts,
             "category_counts": cat_counts,
             "verified_count": verified_count,

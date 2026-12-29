@@ -8,6 +8,7 @@ from engine.collectors.base import BaseCollector
 from engine.collectors.github_feeds import GitHubFeedCollector
 from engine.collectors.price_sites import PriceSiteCollector
 from engine.collectors.rss import RSSCollector
+from engine.collectors.telegram import TelegramChannelCollector
 from engine.collectors.vendor_watch import VendorWatchCollector
 from engine.collectors.youtube import YouTubeCollector
 
@@ -39,5 +40,34 @@ def build_collectors(
         if cfg.get("enabled"):
             collectors.append(VendorWatchCollector(cfg, proxy=proxy, store=store))
 
-    # v2 extension point: social_plugins (telegram_channels / x_accounts / bilibili_users / xiaohongshu_keywords)
+    # v2 pluggable social plugins: Telegram public channels (no login/token needed)
+    tg_cfg = (sources_cfg.get("social_plugins") or {}).get("telegram_channels") or {}
+    if tg_cfg.get("enabled"):
+        for ch in tg_cfg.get("channels", []) or []:
+            if isinstance(ch, str) and ch.strip():
+                handle = ch.strip().lstrip("@")
+                collectors.append(
+                    TelegramChannelCollector(
+                        {
+                            "id": f"tg_{handle.lower()}",
+                            "name": f"Telegram · @{handle}",
+                            "channel": handle,
+                            "max_items": 15,
+                        },
+                        proxy=proxy,
+                    )
+                )
+            elif isinstance(ch, dict) and ch.get("enabled", True) and ch.get("channel"):
+                handle = str(ch["channel"]).strip().lstrip("@")
+                collectors.append(
+                    TelegramChannelCollector(
+                        {
+                            "id": ch.get("id") or f"tg_{handle.lower()}",
+                            "name": ch.get("name") or f"Telegram · @{handle}",
+                            **ch,
+                        },
+                        proxy=proxy,
+                    )
+                )
+
     return collectors

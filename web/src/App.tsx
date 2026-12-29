@@ -46,6 +46,7 @@ export default function App() {
   const [onlyNoCard, setOnlyNoCard] = useState(false);
   const [onlyVerified, setOnlyVerified] = useState(false);
   const [onlyBookmarked, setOnlyBookmarked] = useState(false);
+  const [showExpired, setShowExpired] = useState(false);
 
   const [bookmarks, setBookmarks] = useState<string[]>(() => {
     try {
@@ -94,7 +95,12 @@ export default function App() {
   }, []);
 
   const bookmarkSet = useMemo(() => new Set(bookmarks), [bookmarks]);
-  const modelCounts = useMemo(() => countDealsByModel(deals), [deals]);
+  const expiredDealsCount = useMemo(() => deals.filter((d) => Boolean(d.is_expired)).length, [deals]);
+  const activeDeals = useMemo(() => deals.filter((d) => !d.is_expired), [deals]);
+  const modelCounts = useMemo(
+    () => countDealsByModel(showExpired ? deals.filter((d) => Boolean(d.is_expired)) : activeDeals),
+    [deals, activeDeals, showExpired],
+  );
 
   const toggleBookmark = (id: string) => {
     setBookmarks((prev) =>
@@ -105,6 +111,11 @@ export default function App() {
   const filteredDeals = useMemo(() => {
     const q = query.trim().toLowerCase();
     return deals.filter((d) => {
+      if (showExpired) {
+        if (!d.is_expired) return false;
+      } else if (d.is_expired) {
+        return false;
+      }
       if (grade !== 'all' && d.grade !== grade) return false;
       if (category !== 'all' && d.category !== category) return false;
       if (!dealMatchesModel(d, modelFilter)) return false;
@@ -118,7 +129,7 @@ export default function App() {
       }
       return true;
     });
-  }, [deals, grade, category, modelFilter, onlyFree, onlyNoCard, onlyVerified, onlyBookmarked, bookmarkSet, query]);
+  }, [deals, showExpired, grade, category, modelFilter, onlyFree, onlyNoCard, onlyVerified, onlyBookmarked, bookmarkSet, query]);
 
   return (
     <div className="min-h-screen pb-16">
@@ -380,6 +391,17 @@ export default function App() {
                   >
                     <Bookmark className="h-3.5 w-3.5" />
                     收藏 ({bookmarks.length})
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setShowExpired((v) => !v)}
+                    className={`rounded-lg border px-3 py-1 transition ${
+                      showExpired
+                        ? 'border-rose-400/50 bg-rose-500/15 text-rose-200'
+                        : 'border-slate-700/80 text-slate-300 hover:text-slate-100'
+                    }`}
+                  >
+                    {showExpired ? '返回活跃' : `已过期归档 (${expiredDealsCount})`}
                   </button>
                 </div>
               </div>

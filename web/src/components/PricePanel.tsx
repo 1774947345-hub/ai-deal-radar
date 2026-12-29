@@ -6,6 +6,41 @@ interface Props {
   items: PriceItem[];
 }
 
+const Sparkline: React.FC<{ points: { date: string; cny: number }[] }> = ({ points }) => {
+  if (points.length < 2) return null;
+  const vals = points.map((p) => p.cny);
+  const min = Math.min(...vals);
+  const max = Math.max(...vals);
+  const span = max - min || 1;
+  const w = 220;
+  const h = 36;
+  const coords = points
+    .map((p, i) => {
+      const x = (i / (points.length - 1)) * w;
+      const y = h - 4 - ((p.cny - min) / span) * (h - 8);
+      return `${x.toFixed(1)},${y.toFixed(1)}`;
+    })
+    .join(' ');
+  return (
+    <svg viewBox={`0 0 ${w} ${h}`} className="mt-2.5 h-9 w-full overflow-visible">
+      <polyline
+        fill="none"
+        stroke="url(#sparkGrad)"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        points={coords}
+      />
+      <defs>
+        <linearGradient id="sparkGrad" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stopColor="#34d399" />
+          <stop offset="100%" stopColor="#38bdf8" />
+        </linearGradient>
+      </defs>
+    </svg>
+  );
+};
+
 export const PricePanel: React.FC<Props> = ({ items }) => {
   if (items.length === 0) {
     return (
@@ -78,6 +113,7 @@ export const PricePanel: React.FC<Props> = ({ items }) => {
                   <span>历史区间：¥{item.min_cny.toFixed(1)} – ¥{item.max_cny.toFixed(1)}</span>
                   <span>{item.points.length} 次快照</span>
                 </div>
+                <Sparkline points={item.points} />
               </div>
 
               {item.source_url && (

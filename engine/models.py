@@ -95,6 +95,7 @@ class DealCard(BaseModel):
     last_seen_at: str = Field(default_factory=utc_now_iso)
     notified_at: str | None = None
     is_spam: bool = False
+    is_expired: bool = False
     llm_processed: bool = False
 
 

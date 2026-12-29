@@ -167,3 +167,39 @@ def test_vendor_watch_diff_detection():
     assert _compute_hash(old) != _compute_hash(new)
     added = compute_added_diff(old, new)
     assert "300元无门槛代金券" in added
+
+
+def test_expiry_detection():
+    from datetime import date
+
+    from engine.pipeline.expiry import is_deal_expired, parse_deadline_date
+
+    today = date(2026, 12, 29)
+    assert parse_deadline_date("2026-12-25") == date(2026, 12, 25)
+    assert parse_deadline_date("2027年1月3日") == date(2027, 1, 3)
+    assert parse_deadline_date("长期有效 / 抢完为止") is None
+    assert is_deal_expired("2026-12-25", today=today) is True
+    assert is_deal_expired("2027-01-03", today=today) is False
+    assert is_deal_expired("未注明", verify_status="suspect", today=today) is True
+
+
+def test_telegram_public_html_parser():
+    from engine.collectors.telegram import _parse_telegram_html
+
+    sample_html = """
+    <div class="tgme_widget_message_wrap">
+      <div class="tgme_widget_message" data-post="demo/42">
+        <div class="tgme_widget_message_text">
+          阿里云高校计划新活动上线，学生认证免费领 300 元大模型代金券！
+          <a href="https://university.aliyun.com/">直达链接</a>
+        </div>
+        <a class="tgme_widget_message_date" href="https://t.me/demo/42">
+          <time datetime="2026-12-29T08:00:00+00:00"></time>
+        </a>
+      </div>
+    </div>
+    """
+    items = _parse_telegram_html(sample_html, "demo", "tg_demo", "TG Demo")
+    assert len(items) == 1
+    assert items[0].url == "https://university.aliyun.com/"
+    assert "300 元" in items[0].summary
