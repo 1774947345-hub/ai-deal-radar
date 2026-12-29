@@ -53,8 +53,9 @@ jobs:
       - name: Run AI Deal Radar engine
         env:
           LLM_ENABLED: ${{ vars.LLM_ENABLED || 'true' }}
-          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL || vars.LLM_BASE_URL || (secrets.DEEPSEEK_API_KEY && 'https://api.deepseek.com/v1' || '') }}
-          LLM_API_KEY: ${{ secrets.LLM_API_KEY || secrets.DEEPSEEK_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL || vars.LLM_BASE_URL }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           LLM_MODEL: ${{ vars.LLM_MODEL || 'deepseek-chat' }}
           LLM_MAX_ITEMS_PER_RUN: ${{ vars.LLM_MAX_ITEMS_PER_RUN || '40' }}
           FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
@@ -65,6 +66,14 @@ jobs:
           DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
           RSSHUB_BASE_URL: ${{ vars.RSSHUB_BASE_URL || 'https://rsshub.app' }}
         run: |
+          if [ -z "$LLM_API_KEY" ] && [ -n "$DEEPSEEK_API_KEY" ]; then
+            export LLM_API_KEY="$DEEPSEEK_API_KEY"
+            if [ -z "$LLM_BASE_URL" ]; then
+              export LLM_BASE_URL="https://api.deepseek.com/v1"
+            fi
+          fi
+          echo "LLM configured: $([ -n "$LLM_API_KEY" ] && echo "yes ($LLM_BASE_URL / $LLM_MODEL)" || echo "no")"
+          echo "Feishu configured: $([ -n "$FEISHU_WEBHOOK_URL" ] && echo "yes" || echo "no")"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             python -m engine.cli "${{ github.event.inputs.mode }}"
           elif [ "${{ github.event.schedule }}" = "0 1,13 * * *" ]; then

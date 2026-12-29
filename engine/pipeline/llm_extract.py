@@ -228,8 +228,14 @@ def enrich_card_with_llm(
         raw_text = str(data["choices"][0]["message"]["content"])
         parsed = _extract_json_obj(raw_text)
         if not parsed:
+            print(f"[LLM Warning] Non-JSON response for '{card.title[:30]}'")
             return card
-    except Exception:  # noqa: BLE001 - fall back to rule card cleanly
+    except httpx.HTTPStatusError as exc:
+        body_preview = exc.response.text[:160].replace("\n", " ")
+        print(f"[LLM Error] HTTP {exc.response.status_code} from {endpoint}: {body_preview}")
+        return card
+    except Exception as exc:  # noqa: BLE001 - fall back to rule card cleanly
+        print(f"[LLM Error] {type(exc).__name__}: {str(exc)[:160]}")
         return card
 
     cat_val = str(parsed.get("category") or card.category)
