@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-29T07:26:04Z",
-  "total_deals": 169,
+  "generated_at": "2026-12-29T08:47:58Z",
+  "total_deals": 231,
   "grade_counts": {
     "S": 20,
-    "A": 67,
-    "B": 81,
-    "C": 1
+    "A": 68,
+    "B": 141,
+    "C": 2
   },
   "category_counts": {
-    "paid_deal": 56,
-    "api_compute": 54,
-    "activity_student": 37,
-    "signup_daily": 16,
-    "software_promo": 6
+    "paid_deal": 68,
+    "api_compute": 76,
+    "activity_student": 39,
+    "signup_daily": 22,
+    "software_promo": 26
   },
   "verified_count": 42,
-  "free_count": 117,
-  "sources_ok": 7,
-  "sources_total": 11,
+  "free_count": 134,
+  "sources_ok": 19,
+  "sources_total": 23,
   "sources": [
     {
       "source_id": "ai_deal_radar_manuals",
@@ -25,9 +25,9 @@
       "source_type": "github_feed",
       "ok": true,
       "items_count": 40,
-      "duration_ms": 100,
+      "duration_ms": 130,
       "error": null,
-      "checked_at": "2026-12-29T07:25:38Z"
+      "checked_at": "2026-12-29T08:47:10Z"
     },
     {
       "source_id": "narusaka_ai_deals",
@@ -35,9 +35,9 @@
       "source_type": "github_feed",
       "ok": true,
       "items_count": 50,
-      "duration_ms": 193,
+      "duration_ms": 187,
       "error": null,
-      "checked_at": "2026-12-29T07:25:38Z"
+      "checked_at": "2026-12-29T08:47:09Z"
     },
     {
       "source_id": "yangmao_radar_intel",
@@ -45,9 +45,9 @@
       "source_type": "github_feed",
       "ok": true,
       "items_count": 60,
-      "duration_ms": 209,
+      "duration_ms": 310,
       "error": null,
-      "checked_at": "2026-12-29T07:25:39Z"
+      "checked_at": "2026-12-29T08:47:10Z"
     },
     {
       "source_id": "priceai_channels_api",
@@ -55,9 +55,9 @@
       "source_type": "price_site",
       "ok": false,
       "items_count": 0,
-      "duration_ms": 246,
+      "duration_ms": 245,
       "error": "RuntimeError: PriceAI API endpoints returned non-JSON or empty response",
-      "checked_at": "2026-12-29T07:25:39Z"
+      "checked_at": "2026-12-29T08:47:10Z"
     },
     {
       "source_id": "priceai_official_regions",
@@ -65,9 +65,9 @@
       "source_type": "price_site",
       "ok": true,
       "items_count": 3,
-      "duration_ms": 170,
+      "duration_ms": 284,
       "error": null,
-      "checked_at": "2026-12-29T07:25:39Z"
+      "checked_at": "2026-12-29T08:47:10Z"
     },
     {
       "source_id": "hackernews_ai_free",
@@ -75,9 +75,9 @@
       "source_type": "rss",
       "ok": false,
       "items_count": 0,
-      "duration_ms": 1397,
+      "duration_ms": 2431,
       "error": "HTTPStatusError: Server error '502 Bad Gateway' for url 'https://hnrss.org/newest?q=free+AI+credits+OR+LLM+free+tier+OR+student+AI'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
-      "checked_at": "2026-12-29T07:25:41Z"
+      "checked_at": "2026-12-29T08:47:14Z"
     },
     {
       "source_id": "linuxdo_rss",
@@ -85,9 +85,9 @@
       "source_type": "rss",
       "ok": false,
       "items_count": 0,
-      "duration_ms": 60,
+      "duration_ms": 245,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://linux.do/latest.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
-      "checked_at": "2026-12-29T07:25:40Z"
+      "checked_at": "2026-12-29T08:47:11Z"
     },
     {
       "source_id": "nodeseek_rss",
@@ -95,9 +95,9 @@
       "source_type": "rss",
       "ok": true,
       "items_count": 20,
-      "duration_ms": 235,
+      "duration_ms": 248,
       "error": null,
-      "checked_at": "2026-12-29T07:25:40Z"
+      "checked_at": "2026-12-29T08:47:11Z"
     },
     {
       "source_id": "v2ex_ai",
@@ -105,9 +105,9 @@
       "source_type": "rss",
       "ok": false,
       "items_count": 0,
-      "duration_ms": 13,
+      "duration_ms": 44,
       "error": "ValueError: Non-XML response from https://www.v2ex.com/feed/ai.xml (possible anti-bot page)",
-      "checked_at": "2026-12-29T07:25:39Z"
+      "checked_at": "2026-12-29T08:47:11Z"
     },
     {
       "source_id": "v2ex_deals",
@@ -115,9 +115,9 @@
       "source_type": "rss",
       "ok": true,
       "items_count": 25,
-      "duration_ms": 76,
+      "duration_ms": 72,
       "error": null,
-      "checked_at": "2026-12-29T07:25:39Z"
+      "checked_at": "2026-12-29T08:47:11Z"
     },
     {
       "source_id": "v2ex_free",
@@ -125,9 +125,129 @@
       "source_type": "rss",
       "ok": true,
       "items_count": 25,
-      "duration_ms": 142,
+      "duration_ms": 197,
       "error": null,
-      "checked_at": "2026-12-29T07:25:39Z"
+      "checked_at": "2026-12-29T08:47:11Z"
+    },
+    {
+      "source_id": "yt_ai_jason",
+      "source_name": "YouTube · AI Jason",
+      "source_type": "youtube",
+      "ok": true,
+      "items_count": 5,
+      "duration_ms": 10,
+      "error": null,
+      "checked_at": "2026-12-29T08:47:35Z"
+    },
+    {
+      "source_id": "yt_bulianglin",
+      "source_name": "YouTube · 不良林",
+      "source_type": "youtube",
+      "ok": true,
+      "items_count": 5,
+      "duration_ms": 564,
+      "error": null,
+      "checked_at": "2026-12-29T08:47:34Z"
+    },
+    {
+      "source_id": "yt_cole_medin",
+      "source_name": "YouTube · Cole Medin",
+      "source_type": "youtube",
+      "ok": true,
+      "items_count": 5,
+      "duration_ms": 464,
+      "error": null,
+      "checked_at": "2026-12-29T08:47:36Z"
+    },
+    {
+      "source_id": "yt_fireship",
+      "source_name": "YouTube · Fireship",
+      "source_type": "youtube",
+      "ok": true,
+      "items_count": 5,
+      "duration_ms": 10,
+      "error": null,
+      "checked_at": "2026-12-29T08:47:36Z"
+    },
+    {
+      "source_id": "yt_kejigongxiang",
+      "source_name": "YouTube · 科技共享",
+      "source_type": "youtube",
+      "ok": true,
+      "items_count": 5,
+      "duration_ms": 3407,
+      "error": null,
+      "checked_at": "2026-12-29T08:47:21Z"
+    },
+    {
+      "source_id": "yt_kobatalk",
+      "source_name": "YouTube · 可波AI白話",
+      "source_type": "youtube",
+      "ok": true,
+      "items_count": 5,
+      "duration_ms": 4415,
+      "error": null,
+      "checked_at": "2026-12-29T08:47:34Z"
+    },
+    {
+      "source_id": "yt_lingdujieshuo",
+      "source_name": "YouTube · 零度解说",
+      "source_type": "youtube",
+      "ok": true,
+      "items_count": 5,
+      "duration_ms": 3792,
+      "error": null,
+      "checked_at": "2026-12-29T08:47:17Z"
+    },
+    {
+      "source_id": "yt_matthew_berman",
+      "source_name": "YouTube · Matthew Berman",
+      "source_type": "youtube",
+      "ok": true,
+      "items_count": 5,
+      "duration_ms": 12,
+      "error": null,
+      "checked_at": "2026-12-29T08:47:35Z"
+    },
+    {
+      "source_id": "yt_nico_growthz",
+      "source_name": "YouTube · Nico投资有道",
+      "source_type": "youtube",
+      "ok": true,
+      "items_count": 5,
+      "duration_ms": 4325,
+      "error": null,
+      "checked_at": "2026-12-29T08:47:29Z"
+    },
+    {
+      "source_id": "yt_porter_tech",
+      "source_name": "YouTube · Porter科技迷",
+      "source_type": "youtube",
+      "ok": true,
+      "items_count": 5,
+      "duration_ms": 4200,
+      "error": null,
+      "checked_at": "2026-12-29T08:47:25Z"
+    },
+    {
+      "source_id": "yt_storyteller_fan",
+      "source_name": "YouTube · 老范讲故事",
+      "source_type": "youtube",
+      "ok": true,
+      "items_count": 5,
+      "duration_ms": 600,
+      "error": null,
+      "checked_at": "2026-12-29T08:47:35Z"
+    },
+    {
+      "source_id": "yt_worldofai",
+      "source_name": "YouTube · WorldofAI",
+      "source_type": "youtube",
+      "ok": true,
+      "items_count": 5,
+      "duration_ms": 478,
+      "error": null,
+      "checked_at": "2026-12-29T08:47:35Z"
     }
   ]
 }
