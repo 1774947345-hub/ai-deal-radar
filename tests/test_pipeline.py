@@ -147,3 +147,13 @@ def test_score_to_grade():
     assert score_to_grade(70, SAMPLE_RULES) == "A"
     assert score_to_grade(50, SAMPLE_RULES) == "B"
     assert score_to_grade(30, SAMPLE_RULES) == "C"
+
+
+def test_youtube_handle_html_channel_id_extraction():
+    from engine.collectors.youtube import _extract_channel_id_from_html
+
+    html_rss = '<link rel="alternate" type="application/rss+xml" href="https://www.youtube.com/feeds/videos.xml?channel_id=UCvijahEyGtvMpmMHBu4FS2w">'
+    assert _extract_channel_id_from_html(html_rss) == "UCvijahEyGtvMpmMHBu4FS2w"
+
+    html_ext = '{"externalId":"UCawZsQWqfGSbCI5yjkdVkTA","title":"Matthew Berman"}'
+    assert _extract_channel_id_from_html(html_ext) == "UCawZsQWqfGSbCI5yjkdVkTA"

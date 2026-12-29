@@ -123,17 +123,123 @@ rss_feeds:
 
 # ------------------------------------------------------------
 # 4. YouTube 频道早鸟源（走公开 Atom RSS + 可选字幕提取）
-# 填入 channel_id（形如 UCxxxxxxxxxxxx）即可启用；字幕失败会自动降级为标题+简介
+# 支持直接填 channel_id（UC...）或 handle（@用户名，自动解析）；字幕失败自动降级为标题+简介
 # ------------------------------------------------------------
 youtube_channels:
-  - id: yt_example_ai_deals
-    name: "示例：AI 教程与羊毛频道（填入真实 channel_id 后将 enabled 改为 true）"
-    enabled: false
-    channel_id: "UCxxxxxxxxxxxxxxxxxxxxxx"
+  # --- 中文区（免费工具 / 低价订阅 / 实用教程）---
+  - id: yt_lingdujieshuo
+    name: "YouTube · 零度解说"
+    enabled: true
+    channel_id: "UCvijahEyGtvMpmMHBu4FS2w"
+    handle: "@lingdujieshuo"
+    language: "zh"
+    category_hint: software_promo
+    max_items: 5
+    fetch_transcript: true
+
+  - id: yt_kejigongxiang
+    name: "YouTube · 科技共享"
+    enabled: true
+    channel_id: "UCgV1t5fHFvAVPyprEWvuIzg"
+    handle: "@kejigongxiang"
+    language: "zh"
+    category_hint: software_promo
+    max_items: 5
+    fetch_transcript: true
+
+  - id: yt_porter_tech
+    name: "YouTube · Porter科技迷"
+    enabled: true
+    handle: "@porter-tech"
+    language: "zh"
+    category_hint: paid_deal
+    max_items: 5
+    fetch_transcript: true
+
+  - id: yt_nico_growthz
+    name: "YouTube · Nico投资有道"
+    enabled: true
+    handle: "@NicoGrowthz"
     language: "zh"
     category_hint: activity_student
     max_items: 5
     fetch_transcript: true
+
+  - id: yt_kobatalk
+    name: "YouTube · 可波AI白話"
+    enabled: true
+    handle: "@kobatalk"
+    language: "zh"
+    category_hint: signup_daily
+    max_items: 5
+    fetch_transcript: true
+
+  - id: yt_bulianglin
+    name: "YouTube · 不良林"
+    enabled: true
+    handle: "@bulianglin"
+    language: "zh"
+    category_hint: api_compute
+    max_items: 5
+    fetch_transcript: false
+
+  - id: yt_storyteller_fan
+    name: "YouTube · 老范讲故事"
+    enabled: true
+    handle: "@StorytellerFan"
+    language: "zh"
+    category_hint: activity_student
+    max_items: 5
+    fetch_transcript: false
+
+  # --- 英文区（新模型限免 / 免费 API / Coding Agent 额度最快）---
+  - id: yt_matthew_berman
+    name: "YouTube · Matthew Berman"
+    enabled: true
+    channel_id: "UCawZsQWqfGSbCI5yjkdVkTA"
+    handle: "@matthew_berman"
+    language: "en"
+    category_hint: api_compute
+    max_items: 5
+    fetch_transcript: false
+
+  - id: yt_worldofai
+    name: "YouTube · WorldofAI"
+    enabled: true
+    handle: "@intheworldofai"
+    language: "en"
+    category_hint: software_promo
+    max_items: 5
+    fetch_transcript: false
+
+  - id: yt_ai_jason
+    name: "YouTube · AI Jason"
+    enabled: true
+    channel_id: "UCrXSVX9a1mj8l0CMLwKgMVw"
+    handle: "@AIJasonZ"
+    language: "en"
+    category_hint: api_compute
+    max_items: 5
+    fetch_transcript: false
+
+  - id: yt_cole_medin
+    name: "YouTube · Cole Medin"
+    enabled: true
+    handle: "@ColeMedin"
+    language: "en"
+    category_hint: api_compute
+    max_items: 5
+    fetch_transcript: false
+
+  - id: yt_fireship
+    name: "YouTube · Fireship"
+    enabled: true
+    channel_id: "UCsBjURrPoezykLs9EqgamOA"
+    handle: "@Fireship"
+    language: "en"
+    category_hint: software_promo
+    max_items: 5
+    fetch_transcript: false
 
 # ------------------------------------------------------------
 # 5. v2 可插拔扩展源（预留配置位，后续接入对应 Collector 即可）

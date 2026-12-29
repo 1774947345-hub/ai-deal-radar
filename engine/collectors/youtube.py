@@ -9,6 +9,7 @@ from __future__ import annotations
 import re
 from datetime import datetime, timezone
 from time import struct_time
+from typing import Any
 
 import feedparser
 import httpx
@@ -56,13 +57,43 @@ def _struct_to_iso(st: struct_time | None) -> str | None:
         return None
 
 
+def _extract_channel_id_from_html(html_text: str) -> str | None:
+    patterns = [
+        r'https://www\.youtube\.com/feeds/videos\.xml\?channel_id=(UC[A-Za-z0-9_-]{20,})',
+        r'"externalId"\s*:\s*"(UC[A-Za-z0-9_-]{20,})"',
+        r'itemprop="channelId"\s+content="(UC[A-Za-z0-9_-]{20,})"',
+    ]
+    for pat in patterns:
+        m = re.search(pat, html_text)
+        if m:
+            return m.group(1)
+    return None
+
+
+def _resolve_channel_id(cfg: dict[str, Any], client: httpx.Client) -> str:
+    channel_id = str(cfg.get("channel_id", "")).strip()
+    if channel_id and not channel_id.startswith("UCxxx"):
+        return channel_id
+
+    handle = str(cfg.get("handle", "")).strip()
+    if not handle:
+        return ""
+    if not handle.startswith("@"):
+        handle = f"@{handle}"
+    page_url = f"https://www.youtube.com/{handle}"
+    resp = client.get(page_url, timeout=15.0)
+    resp.raise_for_status()
+    return _extract_channel_id_from_html(resp.text) or ""
+
+
 class YouTubeCollector(BaseCollector):
     source_type = "youtube"
 
     def collect(self, client: httpx.Client) -> tuple[list[RawItem], list[PriceSnapshot]]:
-        channel_id = str(self.cfg.get("channel_id", "")).strip()
-        if not channel_id or channel_id.startswith("UCxxx"):
-            return [], []
+        channel_id = _resolve_channel_id(self.cfg, client)
+        if not channel_id:
+            handle_hint = self.cfg.get("handle") or self.cfg.get("channel_id") or self.source_id
+            raise ValueError(f"Could not resolve YouTube channel_id for {handle_hint}")
 
         feed_url = f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}"
         max_items = int(self.cfg.get("max_items", 5))

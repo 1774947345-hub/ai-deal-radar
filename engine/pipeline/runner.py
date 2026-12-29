@@ -78,9 +78,22 @@ def run_collection(
                     card.score = min(100, card.score + 12)
                     card.grade = score_to_grade(card.score, settings.rules)  # type: ignore[arg-type]
 
-            if settings.llm_ready and llm_budget > 0:
+            # Skip redundant LLM calls for deals already AI-processed in SQLite (saves ~90% tokens)
+            existing_deal = store.get_deal(card.id)
+            already_llm_done = bool(existing_deal and existing_deal.llm_processed)
+
+            if settings.llm_ready and llm_budget > 0 and not already_llm_done:
                 card = enrich_card_with_llm(card, cluster, settings, client)
                 llm_budget -= 1
+            elif already_llm_done and existing_deal is not None:
+                # Preserve previous AI-extracted structured fields while merging new sources
+                card = existing_deal.model_copy(
+                    update={
+                        "sources": card.sources,
+                        "source_count": max(existing_deal.source_count, card.source_count),
+                        "last_seen_at": card.last_seen_at,
+                    }
+                )
 
             if card.is_spam:
                 continue
