@@ -1,0 +1,11 @@
+services:
+  radar:
+    build: .
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - ./config:/app/config:ro
+      - ./data:/app/data
+      - ./web/public/data:/app/web/public/data
+    command: ["python", "-m", "engine.cli", "run"]

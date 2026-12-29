@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-12-29T07:10:00Z",
+  "total_deals": 4,
+  "grade_counts": {
+    "S": 1,
+    "A": 2,
+    "B": 1,
+    "C": 0
+  },
+  "category_counts": {
+    "activity_student": 1,
+    "signup_daily": 1,
+    "api_compute": 2
+  },
+  "verified_count": 3,
+  "free_count": 4,
+  "sources_ok": 3,
+  "sources_total": 3,
+  "sources": [
+    {
+      "source_id": "ai_deal_radar_manuals",
+      "source_name": "ai-deal-radar/daily-manuals（初始快照）",
+      "source_type": "github_feed",
+      "ok": true,
+      "items_count": 3,
+      "duration_ms": 0,
+      "error": null,
+      "checked_at": "2026-12-29T07:10:00Z"
+    },
+    {
+      "source_id": "narusaka_ai_deals",
+      "source_name": "Narusaka/ai-deals（初始快照）",
+      "source_type": "github_feed",
+      "ok": true,
+      "items_count": 1,
+      "duration_ms": 0,
+      "error": null,
+      "checked_at": "2026-12-29T07:10:00Z"
+    },
+    {
+      "source_id": "priceai_official_regions",
+      "source_name": "PriceAI 官方跨区低价（待首次运行拉取全量 48 国）",
+      "source_type": "price_site",
+      "ok": true,
+      "items_count": 0,
+      "duration_ms": 0,
+      "error": "运行 python -m engine.cli collect 或触发 GitHub Actions 后自动更新全量比价",
+      "checked_at": "2026-12-29T07:10:00Z"
+    }
+  ]
+}

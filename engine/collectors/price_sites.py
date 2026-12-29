@@ -1,0 +1,279 @@
+"""Collectors for AI subscription price comparison platforms (PriceAI, lowb, etc.)."""
+
+from __future__ import annotations
+
+from collections import defaultdict
+from datetime import datetime, timezone
+from typing import Any
+
+import httpx
+
+from engine.collectors.base import BaseCollector, stable_id
+from engine.models import PriceSnapshot, RawItem
+
+
+class PriceSiteCollector(BaseCollector):
+    source_type = "price_site"
+
+    def collect(self, client: httpx.Client) -> tuple[list[RawItem], list[PriceSnapshot]]:
+        parser = str(self.cfg.get("parser", "priceai_official_regions"))
+        if parser == "priceai_official_regions":
+            return self._collect_priceai_official_regions(client)
+        if parser == "priceai_api":
+            return self._collect_priceai_api(client)
+        return self._collect_generic_json(client)
+
+    def _collect_priceai_official_regions(
+        self, client: httpx.Client
+    ) -> tuple[list[RawItem], list[PriceSnapshot]]:
+        url = str(self.cfg["url"])
+        watch_apps = {str(a).lower() for a in self.cfg.get("watch_apps", ["chatgpt", "claude", "gemini", "grok"])}
+        min_discount_pct = float(self.cfg.get("min_discount_pct", 20))
+
+        resp = client.get(url)
+        resp.raise_for_status()
+        payload = resp.json()
+        rows = payload.get("rows", []) if isinstance(payload, dict) else []
+        fx_date = (
+            payload.get("fx", {}).get("date")
+            if isinstance(payload, dict) and isinstance(payload.get("fx"), dict)
+            else None
+        )
+        captured_at = (
+            str(payload.get("generatedAt"))
+            if isinstance(payload, dict) and payload.get("generatedAt")
+            else datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+        )
+
+        # Group available rows by (appSlug, planSlug)
+        grouped: dict[tuple[str, str], list[dict[str, Any]]] = defaultdict(list)
+        for row in rows:
+            if not isinstance(row, dict):
+                continue
+            if row.get("status") != "available":
+                continue
+            app_slug = str(row.get("appSlug", "")).lower()
+            plan_slug = str(row.get("planSlug", "")).lower()
+            cny_price = row.get("cnyPrice")
+            if not app_slug or not plan_slug or cny_price is None:
+                continue
+            if watch_apps and app_slug not in watch_apps:
+                continue
+            grouped[(app_slug, plan_slug)].append(row)
+
+        items: list[RawItem] = []
+        snapshots: list[PriceSnapshot] = []
+        date_bucket = (fx_date or captured_at[:10])
+
+        for (app_slug, plan_slug), plan_rows in grouped.items():
+            us_row = next((r for r in plan_rows if r.get("countryCode") == "US"), None)
+            us_cny = float(us_row["cnyPrice"]) if us_row else None
+            sorted_rows = sorted(plan_rows, key=lambda r: float(r["cnyPrice"]))
+            cheapest_rows = sorted_rows[:3]
+
+            # Record top 3 cheapest + US baseline as snapshots for trend tracking
+            record_set = list(cheapest_rows)
+            if us_row and us_row not in record_set:
+                record_set.append(us_row)
+
+            for r in record_set:
+                cc = str(r.get("countryCode", ""))
+                cny = round(float(r["cnyPrice"]), 2)
+                discount_pct = (
+                    round((1.0 - cny / us_cny) * 100, 1)
+                    if us_cny and us_cny > 0 and cc != "US"
+                    else 0.0
+                )
+                product_key = f"{app_slug}:{plan_slug}:{cc}"
+                snapshots.append(
+                    PriceSnapshot(
+                        id=stable_id(self.source_id, product_key, date_bucket),
+                        source_id=self.source_id,
+                        product_key=product_key,
+                        app_slug=app_slug,
+                        plan_slug=plan_slug,
+                        region_code=cc,
+                        region_label=str(r.get("countryLabel") or cc),
+                        currency_code=str(r.get("currencyCode") or ""),
+                        local_price=float(r.get("priceValue") or 0),
+                        cny_price=cny,
+                        us_cny_price=round(us_cny, 2) if us_cny else None,
+                        discount_pct=discount_pct if cc != "US" else None,
+                        source_url=str(r.get("sourceUrl") or ""),
+                        captured_at=captured_at,
+                    )
+                )
+
+            best = cheapest_rows[0]
+            best_cny = round(float(best["cnyPrice"]), 2)
+            discount = (
+                round((1.0 - best_cny / us_cny) * 100, 1)
+                if us_cny and us_cny > 0
+                else 0.0
+            )
+            if us_cny and discount < min_discount_pct:
+                continue
+
+            raw_title = str(best.get("rawTitle") or f"{app_slug.title()} {plan_slug}")
+            best_country = str(best.get("countryLabel") or best.get("countryCode"))
+            top3_desc = " / ".join(
+                f"{r.get('countryLabel', r.get('countryCode'))} ¥{round(float(r['cnyPrice']), 1)}"
+                for r in cheapest_rows
+            )
+            us_text = f"（美区约 ¥{round(us_cny, 1)}，省 {discount}%）" if us_cny else ""
+            title = f"{raw_title} 低价区：{best_country}约 ¥{best_cny}/期"
+            if us_cny and discount > 0:
+                title += f"（省 {discount}%）"
+
+            items.append(
+                RawItem(
+                    external_id=stable_id(self.source_id, app_slug, plan_slug, str(best.get("countryCode"))),
+                    source_id=self.source_id,
+                    source_name=self.source_name,
+                    source_type="price_site",
+                    title=title,
+                    url=str(best.get("sourceUrl") or "https://priceai.cc"),
+                    summary=f"App Store 跨区最低 Top3：{top3_desc}{us_text}",
+                    content=(
+                        f"产品：{raw_title} ({app_slug} / {plan_slug})\n"
+                        f"最低地区：{best_country} ({best.get('priceText', '')} ≈ ¥{best_cny})\n"
+                        f"美区参考：¥{round(us_cny, 2) if us_cny else '未知'}\n"
+                        f"Top 3 低价区：{top3_desc}\n"
+                        f"汇率日期：{fx_date or captured_at[:10]}\n"
+                        "提醒：外区 App Store 订阅通常需要对应地区 Apple ID、礼品卡或当地支付方式。"
+                    ),
+                    published_at=captured_at,
+                    trust_level="verified",
+                    region="global",
+                    category_hint="paid_deal",
+                    tags=["低价区", app_slug, best_country, "App Store"],
+                    price_hint=best_cny,
+                    currency_hint="CNY",
+                    extra={
+                        "app_slug": app_slug,
+                        "plan_slug": plan_slug,
+                        "region_code": best.get("countryCode"),
+                        "price_cny": best_cny,
+                        "baseline_cny": round(us_cny, 2) if us_cny else None,
+                        "discount_pct": discount if us_cny else None,
+                        "official_url": str(best.get("sourceUrl") or ""),
+                    },
+                )
+            )
+
+        return items, snapshots
+
+    def _collect_priceai_api(self, client: httpx.Client) -> tuple[list[RawItem], list[PriceSnapshot]]:
+        base_url = str(self.cfg.get("base_url", "https://priceai.cc")).rstrip("/")
+        fallback_url = str(self.cfg.get("fallback_url", "https://priceai.dev")).rstrip("/")
+        max_items = int(self.cfg.get("max_items", 40))
+        watch_keywords = [str(k).lower() for k in self.cfg.get("watch_keywords", [])]
+
+        last_err: Exception | None = None
+        payload: Any = None
+        used_base = base_url
+
+        for candidate in [base_url, fallback_url]:
+            for endpoint in ["/api/offers", "/api/products"]:
+                try:
+                    resp = client.get(f"{candidate}{endpoint}", timeout=12.0)
+                    if resp.status_code == 200 and "application/json" in resp.headers.get("content-type", ""):
+                        payload = resp.json()
+                        used_base = candidate
+                        break
+                except Exception as exc:  # noqa: BLE001
+                    last_err = exc
+            if payload is not None:
+                break
+
+        if payload is None:
+            if last_err:
+                raise last_err
+            raise RuntimeError("PriceAI API endpoints returned non-JSON or empty response")
+
+        rows = (
+            payload
+            if isinstance(payload, list)
+            else payload.get("offers")
+            or payload.get("products")
+            or payload.get("items")
+            or payload.get("data")
+            or []
+        )
+        if not isinstance(rows, list):
+            return [], []
+
+        items: list[RawItem] = []
+        for row in rows[: max_items * 3]:
+            if not isinstance(row, dict):
+                continue
+            title = str(row.get("title") or row.get("name") or row.get("productName") or "").strip()
+            if not title:
+                continue
+            if watch_keywords and not any(k in title.lower() for k in watch_keywords):
+                continue
+            price = row.get("price") or row.get("minPrice") or row.get("priceCny")
+            price_val: float | None = None
+            if price is not None:
+                try:
+                    price_val = float(price)
+                except (TypeError, ValueError):
+                    price_val = None
+            link = str(row.get("url") or row.get("buyUrl") or row.get("href") or f"{used_base}/channels").strip()
+            merchant = str(row.get("merchantName") or row.get("merchant") or row.get("shopName") or "").strip()
+            summary = f"渠道：{merchant} | 报价：¥{price_val}" if (merchant and price_val is not None) else f"来自 PriceAI 卡网雷达 ({used_base})"
+            items.append(
+                RawItem(
+                    external_id=str(row.get("id") or stable_id(self.source_id, title, link)),
+                    source_id=self.source_id,
+                    source_name=self.source_name,
+                    source_type="price_site",
+                    title=f"{title}" + (f" ¥{price_val}" if price_val is not None else ""),
+                    url=link if link.startswith("http") else f"{used_base}{link}",
+                    summary=summary,
+                    content=summary,
+                    trust_level="medium",
+                    region="cn_global",
+                    category_hint="paid_deal",
+                    tags=["卡网比价", "PriceAI"],
+                    price_hint=price_val,
+                    currency_hint="CNY",
+                    extra={"price_cny": price_val, "merchant": merchant},
+                )
+            )
+            if len(items) >= max_items:
+                break
+
+        return items, []
+
+    def _collect_generic_json(self, client: httpx.Client) -> tuple[list[RawItem], list[PriceSnapshot]]:
+        url = str(self.cfg["url"])
+        resp = client.get(url)
+        resp.raise_for_status()
+        payload = resp.json()
+        rows = payload if isinstance(payload, list) else payload.get("items", payload.get("data", []))
+        items: list[RawItem] = []
+        if not isinstance(rows, list):
+            return items, []
+        for row in rows[:30]:
+            if not isinstance(row, dict):
+                continue
+            title = str(row.get("title") or row.get("name") or "").strip()
+            link = str(row.get("url") or row.get("link") or url).strip()
+            if not title:
+                continue
+            items.append(
+                RawItem(
+                    external_id=str(row.get("id") or stable_id(self.source_id, title, link)),
+                    source_id=self.source_id,
+                    source_name=self.source_name,
+                    source_type="price_site",
+                    title=title,
+                    url=link,
+                    summary=str(row.get("summary") or row.get("desc") or "")[:240],
+                    content=str(row.get("summary") or row.get("desc") or ""),
+                    region="cn_global",
+                    category_hint="paid_deal",
+                )
+            )
+        return items, []

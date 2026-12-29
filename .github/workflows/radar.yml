@@ -1,0 +1,121 @@
+name: AI Deal Radar
+
+on:
+  schedule:
+    # 每 2 小时采集、AI 核查并推送 S 级突发羊毛（UTC）
+    - cron: "15 */2 * * *"
+    # 北京时间 09:00 (01:00 UTC) 和 21:00 (13:00 UTC) 发送 A/B 级飞书日报
+    - cron: "0 1,13 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Run mode (run | collect | digest)"
+        required: false
+        default: "run"
+        type: choice
+        options:
+          - run
+          - collect
+          - digest
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Restore SQLite state cache
+        uses: actions/cache/restore@v4
+        with:
+          path: data/state.db
+          key: radar-state-${{ github.run_id }}
+          restore-keys: |
+            radar-state-
+
+      - name: Run unit tests
+        run: pytest -q
+
+      - name: Run AI Deal Radar engine
+        env:
+          LLM_ENABLED: ${{ vars.LLM_ENABLED || 'true' }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_MODEL: ${{ vars.LLM_MODEL || 'deepseek-chat' }}
+          LLM_MAX_ITEMS_PER_RUN: ${{ vars.LLM_MAX_ITEMS_PER_RUN || '40' }}
+          FEISHU_WEBHOOK_URL: ${{ secrets.FEISHU_WEBHOOK_URL }}
+          FEISHU_WEBHOOK_SECRET: ${{ secrets.FEISHU_WEBHOOK_SECRET }}
+          SEARCH_PROVIDER: ${{ vars.SEARCH_PROVIDER || 'none' }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
+          DASHBOARD_URL: ${{ vars.DASHBOARD_URL }}
+          RSSHUB_BASE_URL: ${{ vars.RSSHUB_BASE_URL || 'https://rsshub.app' }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            python -m engine.cli "${{ github.event.inputs.mode }}"
+          elif [ "${{ github.event.schedule }}" = "0 1,13 * * *" ]; then
+            python -m engine.cli digest
+          else
+            python -m engine.cli run
+          fi
+
+      - name: Save SQLite state cache
+        uses: actions/cache/save@v4
+        with:
+          path: data/state.db
+          key: radar-state-${{ github.run_id }}
+
+      - name: Commit updated data snapshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/*.json web/public/data/*.json || true
+          git diff --cached --quiet || git commit -m "chore(data): update AI deal snapshots"
+          git push
+
+  deploy-pages:
+    needs: radar
+    runs-on: ubuntu-latest
+    if: github.event.schedule != '0 1,13 * * *'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: web/package-lock.json
+
+      - name: Build static dashboard
+        working-directory: web
+        run: |
+          npm install
+          npm run build
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,153 @@
+# ============================================================
+# AI Deal Radar - 默认信息源清单（YAML 声明式配置）
+# 支持随时增删 enabled / url / category_hint / fetch_mode
+# 单源抓取失败会自动降级跳过，不影响整轮任务
+# ============================================================
+
+# ------------------------------------------------------------
+# 1. 结构化开源情报源（GitHub Daily JSON，稳定、零反爬、覆盖国内外）
+# ------------------------------------------------------------
+github_feeds:
+  - id: narusaka_ai_deals
+    name: "Narusaka/ai-deals（免费 Token / 限免 / 云算力）"
+    enabled: true
+    url: "https://raw.githubusercontent.com/Narusaka/ai-deals/main/data.json"
+    parser: narusaka_deals
+    region: cn_global
+    trust_level: high
+    max_items: 50
+
+  - id: ai_deal_radar_manuals
+    name: "ai-deal-radar/daily-manuals（每日实核 AI 福利）"
+    enabled: true
+    url: "https://raw.githubusercontent.com/ai-deal-radar/daily-manuals/main/data/active_deals.json"
+    parser: daily_manuals
+    region: cn_global
+    trust_level: verified
+    max_items: 40
+
+  - id: yangmao_radar_intel
+    name: "chenchen-xiaomi/yangmao-radar（24h 羊毛雷达）"
+    enabled: true
+    url: "https://raw.githubusercontent.com/chenchen-xiaomi/yangmao-radar/main/intel.json"
+    parser: yangmao_intel
+    region: cn_global
+    trust_level: medium
+    max_items: 60
+
+# ------------------------------------------------------------
+# 2. 订阅比价与低价区雷达（PriceAI / lowb / OpenPrice）
+# ------------------------------------------------------------
+price_sites:
+  - id: priceai_official_regions
+    name: "PriceAI 官方跨区低价（App Store 48 国）"
+    enabled: true
+    parser: priceai_official_regions
+    url: "https://raw.githubusercontent.com/dimthink/PriceAI/main/data/official-prices/latest.json"
+    # 只重点追踪这些产品的最低价区异动
+    watch_apps: ["chatgpt", "claude", "gemini", "grok"]
+    # 相比美区价格低多少百分比时才生成低价线索
+    min_discount_pct: 20
+
+  - id: priceai_channels_api
+    name: "PriceAI 卡网订阅低价（priceai.cc/api）"
+    enabled: true
+    parser: priceai_api
+    base_url: "https://priceai.cc"
+    fallback_url: "https://priceai.dev"
+    watch_keywords: ["ChatGPT", "Claude", "Gemini", "Grok", "Cursor", "Perplexity"]
+    max_items: 40
+
+  - id: lowb_market_api
+    name: "lowb.cc 卡网行情异动（可选）"
+    enabled: false
+    parser: generic_json
+    url: "https://lowb.cc/api/changes"
+    notes: "若接口结构调整或需浏览器验证，可保持关闭或改用 RSS/CLI"
+
+# ------------------------------------------------------------
+# 3. 社区论坛与技术资讯 RSS（支持回退到 RSSHub）
+# ------------------------------------------------------------
+rss_feeds:
+  - id: v2ex_free
+    name: "V2EX 免费赠送节点"
+    enabled: true
+    url: "https://www.v2ex.com/feed/free.xml"
+    category_hint: activity_student
+    region: cn
+    max_items: 25
+
+  - id: v2ex_deals
+    name: "V2EX 优惠信息节点"
+    enabled: true
+    url: "https://www.v2ex.com/feed/deals.xml"
+    category_hint: paid_deal
+    region: cn
+    max_items: 25
+
+  - id: v2ex_ai
+    name: "V2EX AI 节点"
+    enabled: true
+    url: "https://www.v2ex.com/feed/ai.xml"
+    category_hint: api_compute
+    region: cn
+    max_items: 25
+
+  - id: nodeseek_rss
+    name: "NodeSeek 最新帖子（RSS）"
+    enabled: true
+    url: "https://rss.nodeseek.com/"
+    category_hint: paid_deal
+    region: cn_global
+    max_items: 40
+
+  - id: linuxdo_rss
+    name: "Linux.do 最新福利/AI 线报"
+    enabled: true
+    # 注意：Linux.do 有 Cloudflare 防护，在 GitHub Actions 机房 IP 可能返回 403
+    # 本地或自建代理/RSSHub 可替换为自己的地址
+    url: "https://linux.do/c/welfare/36.rss"
+    fallback_urls:
+      - "https://linux.do/latest.rss"
+    category_hint: activity_student
+    region: cn_global
+    max_items: 30
+
+  - id: hackernews_ai_free
+    name: "Hacker News（Free AI / Credits 线索）"
+    enabled: true
+    url: "https://hnrss.org/newest?q=free+AI+credits+OR+LLM+free+tier+OR+student+AI"
+    category_hint: api_compute
+    region: global
+    max_items: 20
+
+# ------------------------------------------------------------
+# 4. YouTube 频道早鸟源（走公开 Atom RSS + 可选字幕提取）
+# 填入 channel_id（形如 UCxxxxxxxxxxxx）即可启用；字幕失败会自动降级为标题+简介
+# ------------------------------------------------------------
+youtube_channels:
+  - id: yt_example_ai_deals
+    name: "示例：AI 教程与羊毛频道（填入真实 channel_id 后将 enabled 改为 true）"
+    enabled: false
+    channel_id: "UCxxxxxxxxxxxxxxxxxxxxxx"
+    language: "zh"
+    category_hint: activity_student
+    max_items: 5
+    fetch_transcript: true
+
+# ------------------------------------------------------------
+# 5. v2 可插拔扩展源（预留配置位，后续接入对应 Collector 即可）
+# ------------------------------------------------------------
+social_plugins:
+  telegram_channels:
+    enabled: false
+    channels: []
+  x_accounts:
+    enabled: false
+    handles: []
+  bilibili_users:
+    enabled: false
+    uids: []
+  xiaohongshu_keywords:
+    enabled: false
+    keywords: []
