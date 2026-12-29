@@ -1,507 +1,575 @@
 {
-  "generated_at": "2026-12-29T12:13:04Z",
+  "generated_at": "2026-12-29T12:24:14Z",
   "items": [
     {
-      "product_key": "chatgpt:go-monthly:IN",
-      "app_slug": "chatgpt",
-      "plan_slug": "go-monthly",
-      "region_code": "IN",
-      "region_label": "印度",
-      "currency_code": "INR",
-      "source_url": "https://apps.apple.com/in/app/chatgpt/id6448311069",
-      "latest_cny": 27.98,
-      "latest_local": 399.0,
-      "us_cny_price": 54.26,
-      "discount_pct": 48.4,
-      "min_cny": 27.98,
-      "max_cny": 27.98,
+      "product_key": "lowb:cursor_unspecified:CN",
+      "app_slug": "ai_tools",
+      "plan_slug": "cursor_unspecified",
+      "region_code": "CN",
+      "region_label": "Cursor 套餐未标明",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MABZ724W02SGGASYT9Q3ZKHB",
+      "latest_cny": 0.01,
+      "latest_local": 0.01,
+      "us_cny_price": 5.3,
+      "discount_pct": 99.8,
+      "min_cny": 0.01,
+      "max_cny": 0.01,
       "points": [
         {
-          "date": "2026-07-24T05:52:36.056Z",
-          "cny": 27.98
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.01
         }
       ]
     },
     {
-      "product_key": "gemini:ai-plus:IN",
+      "product_key": "lowb:gemini_unspecified:CN",
       "app_slug": "gemini",
-      "plan_slug": "ai-plus",
-      "region_code": "IN",
-      "region_label": "印度",
-      "currency_code": "INR",
-      "source_url": "https://apps.apple.com/in/app/google-gemini/id6477489729",
-      "latest_cny": 27.98,
-      "latest_local": 399.0,
-      "us_cny_price": 33.85,
-      "discount_pct": 17.3,
-      "min_cny": 27.98,
-      "max_cny": 27.98,
+      "plan_slug": "gemini_unspecified",
+      "region_code": "CN",
+      "region_label": "Google / Gemini 套餐未标明",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MABZ724QKGKA91XWX0FE6KQH",
+      "latest_cny": 0.01,
+      "latest_local": 0.01,
+      "us_cny_price": 30.0,
+      "discount_pct": 100.0,
+      "min_cny": 0.01,
+      "max_cny": 0.01,
       "points": [
         {
-          "date": "2026-07-24T05:52:36.056Z",
-          "cny": 27.98
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.01
+        },
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.01
         }
       ]
     },
     {
-      "product_key": "chatgpt:go-monthly:ID",
-      "app_slug": "chatgpt",
-      "plan_slug": "go-monthly",
-      "region_code": "ID",
-      "region_label": "印度尼西亚",
-      "currency_code": "IDR",
-      "source_url": "https://apps.apple.com/id/app/chatgpt/id6448311069",
-      "latest_cny": 28.35,
-      "latest_local": 75000.0,
-      "us_cny_price": 54.26,
-      "discount_pct": 47.8,
-      "min_cny": 28.35,
-      "max_cny": 28.35,
-      "points": [
-        {
-          "date": "2026-07-24T05:52:36.056Z",
-          "cny": 28.35
-        }
-      ]
-    },
-    {
-      "product_key": "gemini:ai-plus:ID",
-      "app_slug": "gemini",
-      "plan_slug": "ai-plus",
-      "region_code": "ID",
-      "region_label": "印度尼西亚",
-      "currency_code": "IDR",
-      "source_url": "https://apps.apple.com/id/app/google-gemini/id6477489729",
-      "latest_cny": 28.35,
-      "latest_local": 75000.0,
-      "us_cny_price": 33.85,
-      "discount_pct": 16.2,
-      "min_cny": 28.35,
-      "max_cny": 28.35,
-      "points": [
-        {
-          "date": "2026-07-24T05:52:36.056Z",
-          "cny": 28.35
-        }
-      ]
-    },
-    {
-      "product_key": "gemini:ai-plus:TR",
-      "app_slug": "gemini",
-      "plan_slug": "ai-plus",
-      "region_code": "TR",
-      "region_label": "土耳其",
-      "currency_code": "TRY",
-      "source_url": "https://apps.apple.com/tr/app/google-gemini/id6477489729",
-      "latest_cny": 28.68,
-      "latest_local": 199.99,
-      "us_cny_price": 33.85,
-      "discount_pct": 15.3,
-      "min_cny": 28.68,
-      "max_cny": 28.68,
-      "points": [
-        {
-          "date": "2026-07-24T05:52:36.056Z",
-          "cny": 28.68
-        }
-      ]
-    },
-    {
-      "product_key": "chatgpt:go-monthly:PH",
-      "app_slug": "chatgpt",
-      "plan_slug": "go-monthly",
-      "region_code": "PH",
-      "region_label": "菲律宾",
-      "currency_code": "PHP",
-      "source_url": "https://apps.apple.com/ph/app/chatgpt/id6448311069",
-      "latest_cny": 32.9,
-      "latest_local": 300.0,
-      "us_cny_price": 54.26,
-      "discount_pct": 39.4,
-      "min_cny": 32.9,
-      "max_cny": 32.9,
-      "points": [
-        {
-          "date": "2026-07-24T05:52:36.056Z",
-          "cny": 32.9
-        }
-      ]
-    },
-    {
-      "product_key": "gemini:ai-plus:US",
-      "app_slug": "gemini",
-      "plan_slug": "ai-plus",
-      "region_code": "US",
-      "region_label": "美国",
-      "currency_code": "USD",
-      "source_url": "https://apps.apple.com/us/app/google-gemini/id6477489729",
-      "latest_cny": 33.85,
-      "latest_local": 4.99,
-      "us_cny_price": 33.85,
-      "discount_pct": null,
-      "min_cny": 33.85,
-      "max_cny": 33.85,
-      "points": [
-        {
-          "date": "2026-07-24T05:52:36.056Z",
-          "cny": 33.85
-        }
-      ]
-    },
-    {
-      "product_key": "grok:supergrok:IN",
+      "product_key": "lowb:grok_free:CN",
       "app_slug": "grok",
-      "plan_slug": "supergrok",
-      "region_code": "IN",
-      "region_label": "印度",
-      "currency_code": "INR",
-      "source_url": "https://apps.apple.com/in/app/grok/id6670324846",
-      "latest_cny": 49.09,
-      "latest_local": 700.0,
-      "us_cny_price": 203.49,
-      "discount_pct": 75.9,
-      "min_cny": 49.09,
-      "max_cny": 49.09,
+      "plan_slug": "grok_free",
+      "region_code": "CN",
+      "region_label": "Grok Free / 普号",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01KZ9RETMS49AM1ST6SB79T47Q",
+      "latest_cny": 0.01,
+      "latest_local": 0.01,
+      "us_cny_price": 0.3,
+      "discount_pct": 96.7,
+      "min_cny": 0.01,
+      "max_cny": 0.01,
       "points": [
         {
-          "date": "2026-07-24T05:52:36.056Z",
-          "cny": 49.09
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.01
+        },
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.01
         }
       ]
     },
     {
-      "product_key": "chatgpt:go-monthly:US",
+      "product_key": "lowb:openai_chatgpt_plus:CN",
       "app_slug": "chatgpt",
-      "plan_slug": "go-monthly",
-      "region_code": "US",
-      "region_label": "美国",
-      "currency_code": "USD",
-      "source_url": "https://apps.apple.com/us/app/chatgpt/id6448311069",
-      "latest_cny": 54.26,
-      "latest_local": 8.0,
-      "us_cny_price": 54.26,
-      "discount_pct": null,
-      "min_cny": 54.26,
-      "max_cny": 54.26,
+      "plan_slug": "openai_chatgpt_plus",
+      "region_code": "CN",
+      "region_label": "OpenAI / ChatGPT Plus",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MABZ723Z7VTBKY35CEK3EDQY",
+      "latest_cny": 0.01,
+      "latest_local": 0.01,
+      "us_cny_price": 121.98,
+      "discount_pct": 100.0,
+      "min_cny": 0.01,
+      "max_cny": 0.01,
       "points": [
         {
-          "date": "2026-07-24T05:52:36.056Z",
-          "cny": 54.26
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.01
+        },
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.01
         }
       ]
     },
     {
-      "product_key": "grok:supergrok-lite:JP",
-      "app_slug": "grok",
-      "plan_slug": "supergrok-lite",
-      "region_code": "JP",
-      "region_label": "日本",
-      "currency_code": "JPY",
-      "source_url": "https://apps.apple.com/jp/app/grok/id6670324846",
-      "latest_cny": 62.16,
-      "latest_local": 1500.0,
-      "us_cny_price": 67.83,
-      "discount_pct": 8.4,
-      "min_cny": 62.16,
-      "max_cny": 62.16,
-      "points": [
-        {
-          "date": "2026-07-24T05:52:36.056Z",
-          "cny": 62.16
-        }
-      ]
-    },
-    {
-      "product_key": "grok:supergrok-lite:ID",
-      "app_slug": "grok",
-      "plan_slug": "supergrok-lite",
-      "region_code": "ID",
-      "region_label": "印度尼西亚",
-      "currency_code": "IDR",
-      "source_url": "https://apps.apple.com/id/app/grok/id6670324846",
-      "latest_cny": 63.88,
-      "latest_local": 169000.0,
-      "us_cny_price": 67.83,
-      "discount_pct": 5.8,
-      "min_cny": 63.88,
-      "max_cny": 63.88,
-      "points": [
-        {
-          "date": "2026-07-24T05:52:36.056Z",
-          "cny": 63.88
-        }
-      ]
-    },
-    {
-      "product_key": "grok:supergrok-lite:KR",
-      "app_slug": "grok",
-      "plan_slug": "supergrok-lite",
-      "region_code": "KR",
-      "region_label": "韩国",
-      "currency_code": "KRW",
-      "source_url": "https://apps.apple.com/kr/app/grok/id6670324846",
-      "latest_cny": 64.4,
-      "latest_local": 14000.0,
-      "us_cny_price": 67.83,
-      "discount_pct": 5.1,
-      "min_cny": 64.4,
-      "max_cny": 64.4,
-      "points": [
-        {
-          "date": "2026-07-24T05:52:36.056Z",
-          "cny": 64.4
-        }
-      ]
-    },
-    {
-      "product_key": "grok:supergrok-lite:US",
-      "app_slug": "grok",
-      "plan_slug": "supergrok-lite",
-      "region_code": "US",
-      "region_label": "美国",
-      "currency_code": "USD",
-      "source_url": "https://apps.apple.com/us/app/grok/id6670324846",
-      "latest_cny": 67.83,
-      "latest_local": 10.0,
-      "us_cny_price": 67.83,
-      "discount_pct": null,
-      "min_cny": 67.83,
-      "max_cny": 67.83,
-      "points": [
-        {
-          "date": "2026-07-24T05:52:36.056Z",
-          "cny": 67.83
-        }
-      ]
-    },
-    {
-      "product_key": "gemini:ai-pro:EG",
-      "app_slug": "gemini",
-      "plan_slug": "ai-pro",
-      "region_code": "EG",
-      "region_label": "埃及",
-      "currency_code": "EGP",
-      "source_url": "https://apps.apple.com/eg/app/google-gemini/id6477489729",
-      "latest_cny": 78.0,
-      "latest_local": 589.99,
-      "us_cny_price": 135.59,
-      "discount_pct": 42.5,
-      "min_cny": 78.0,
-      "max_cny": 78.0,
-      "points": [
-        {
-          "date": "2026-07-24T05:52:36.056Z",
-          "cny": 78.0
-        }
-      ]
-    },
-    {
-      "product_key": "gemini:ai-pro:TR",
-      "app_slug": "gemini",
-      "plan_slug": "ai-pro",
-      "region_code": "TR",
-      "region_label": "土耳其",
-      "currency_code": "TRY",
-      "source_url": "https://apps.apple.com/tr/app/google-gemini/id6477489729",
-      "latest_cny": 103.26,
-      "latest_local": 719.99,
-      "us_cny_price": 135.59,
-      "discount_pct": 23.8,
-      "min_cny": 103.26,
-      "max_cny": 103.26,
-      "points": [
-        {
-          "date": "2026-07-24T05:52:36.056Z",
-          "cny": 103.26
-        }
-      ]
-    },
-    {
-      "product_key": "chatgpt:plus-monthly:PH",
+      "product_key": "lowb:openai_chatgpt_free:CN",
       "app_slug": "chatgpt",
-      "plan_slug": "plus-monthly",
-      "region_code": "PH",
-      "region_label": "菲律宾",
-      "currency_code": "PHP",
-      "source_url": "https://apps.apple.com/ph/app/chatgpt/id6448311069",
-      "latest_cny": 109.55,
-      "latest_local": 999.0,
-      "us_cny_price": 135.59,
-      "discount_pct": 19.2,
-      "min_cny": 109.55,
-      "max_cny": 109.55,
+      "plan_slug": "openai_chatgpt_free",
+      "region_code": "CN",
+      "region_label": "OpenAI / ChatGPT Free",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01M8T7TBPZTP2MNRFJWZZ39NA2",
+      "latest_cny": 0.02,
+      "latest_local": 0.02,
+      "us_cny_price": 2.12,
+      "discount_pct": 99.1,
+      "min_cny": 0.02,
+      "max_cny": 0.02,
       "points": [
         {
-          "date": "2026-07-24T05:52:36.056Z",
-          "cny": 109.55
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.02
+        },
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.02
         }
       ]
     },
     {
-      "product_key": "gemini:ai-pro:ID",
-      "app_slug": "gemini",
-      "plan_slug": "ai-pro",
-      "region_code": "ID",
-      "region_label": "印度尼西亚",
-      "currency_code": "IDR",
-      "source_url": "https://apps.apple.com/id/app/google-gemini/id6477489729",
-      "latest_cny": 116.8,
-      "latest_local": 309000.0,
-      "us_cny_price": 135.59,
-      "discount_pct": 13.9,
-      "min_cny": 116.8,
-      "max_cny": 116.8,
-      "points": [
-        {
-          "date": "2026-07-24T05:52:36.056Z",
-          "cny": 116.8
-        }
-      ]
-    },
-    {
-      "product_key": "chatgpt:plus-monthly:PK",
-      "app_slug": "chatgpt",
-      "plan_slug": "plus-monthly",
-      "region_code": "PK",
-      "region_label": "巴基斯坦",
-      "currency_code": "PKR",
-      "source_url": "https://apps.apple.com/pk/app/chatgpt/id6448311069",
-      "latest_cny": 119.63,
-      "latest_local": 4900.0,
-      "us_cny_price": 135.59,
-      "discount_pct": 11.8,
-      "min_cny": 119.63,
-      "max_cny": 119.63,
-      "points": [
-        {
-          "date": "2026-07-24T05:52:36.056Z",
-          "cny": 119.63
-        }
-      ]
-    },
-    {
-      "product_key": "claude:pro-monthly:PK",
+      "product_key": "lowb:claude_unspecified:CN",
       "app_slug": "claude",
-      "plan_slug": "pro-monthly",
-      "region_code": "PK",
-      "region_label": "巴基斯坦",
-      "currency_code": "PKR",
-      "source_url": "https://apps.apple.com/pk/app/claude-by-anthropic/id6473753684",
-      "latest_cny": 119.63,
-      "latest_local": 4900.0,
-      "us_cny_price": 135.66,
-      "discount_pct": 11.8,
-      "min_cny": 119.63,
-      "max_cny": 119.63,
+      "plan_slug": "claude_unspecified",
+      "region_code": "CN",
+      "region_label": "Claude 套餐未标明",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MATGF55RADCZFK4N9SX7DNQ3",
+      "latest_cny": 0.03,
+      "latest_local": 0.03,
+      "us_cny_price": 120.0,
+      "discount_pct": 100.0,
+      "min_cny": 0.03,
+      "max_cny": 0.03,
       "points": [
         {
-          "date": "2026-07-24T05:52:36.056Z",
-          "cny": 119.63
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.03
+        },
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.03
         }
       ]
     },
     {
-      "product_key": "chatgpt:plus-monthly:CA",
+      "product_key": "lowb:grok_unspecified:CN",
+      "app_slug": "grok",
+      "plan_slug": "grok_unspecified",
+      "region_code": "CN",
+      "region_label": "Grok 套餐未标明",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MA5S4E60NBQZZABEQ84Q9CD2",
+      "latest_cny": 0.07,
+      "latest_local": 0.07,
+      "us_cny_price": 64.68,
+      "discount_pct": 99.9,
+      "min_cny": 0.07,
+      "max_cny": 0.07,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.07
+        },
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.07
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_chatgpt_unspecified:CN",
       "app_slug": "chatgpt",
-      "plan_slug": "plus-monthly",
-      "region_code": "CA",
-      "region_label": "加拿大",
-      "currency_code": "CAD",
-      "source_url": "https://apps.apple.com/ca/app/chatgpt/id6448311069",
-      "latest_cny": 120.38,
-      "latest_local": 24.99,
-      "us_cny_price": 135.59,
-      "discount_pct": 11.2,
-      "min_cny": 120.38,
-      "max_cny": 120.38,
+      "plan_slug": "openai_chatgpt_unspecified",
+      "region_code": "CN",
+      "region_label": "OpenAI / ChatGPT 套餐未标明",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAC120XWA68E77TTMAE6BA2P",
+      "latest_cny": 0.1,
+      "latest_local": 0.1,
+      "us_cny_price": 415.0,
+      "discount_pct": 100.0,
+      "min_cny": 0.1,
+      "max_cny": 0.1,
       "points": [
         {
-          "date": "2026-07-24T05:52:36.056Z",
-          "cny": 120.38
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.1
+        },
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.1
         }
       ]
     },
     {
-      "product_key": "claude:pro-monthly:JP",
-      "app_slug": "claude",
-      "plan_slug": "pro-monthly",
-      "region_code": "JP",
-      "region_label": "日本",
-      "currency_code": "JPY",
-      "source_url": "https://apps.apple.com/jp/app/claude-by-anthropic/id6473753684",
-      "latest_cny": 124.31,
-      "latest_local": 3000.0,
-      "us_cny_price": 135.66,
-      "discount_pct": 8.4,
-      "min_cny": 124.31,
-      "max_cny": 124.31,
+      "product_key": "lowb:kiro_account:CN",
+      "app_slug": "ai_tools",
+      "plan_slug": "kiro_account",
+      "region_code": "CN",
+      "region_label": "Kiro 账号与额度",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAW2EERDK5EZ08QZYDFBFJ99",
+      "latest_cny": 0.11,
+      "latest_local": 0.11,
+      "us_cny_price": 173.8,
+      "discount_pct": 99.9,
+      "min_cny": 0.11,
+      "max_cny": 0.11,
       "points": [
         {
-          "date": "2026-07-24T05:52:36.056Z",
-          "cny": 124.31
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.11
         }
       ]
     },
     {
-      "product_key": "claude:pro-monthly:ID",
-      "app_slug": "claude",
-      "plan_slug": "pro-monthly",
-      "region_code": "ID",
-      "region_label": "印度尼西亚",
-      "currency_code": "IDR",
-      "source_url": "https://apps.apple.com/id/app/claude-by-anthropic/id6473753684",
-      "latest_cny": 131.92,
-      "latest_local": 349000.0,
-      "us_cny_price": 135.66,
-      "discount_pct": 2.8,
-      "min_cny": 131.92,
-      "max_cny": 131.92,
-      "points": [
-        {
-          "date": "2026-07-24T05:52:36.056Z",
-          "cny": 131.92
-        }
-      ]
-    },
-    {
-      "product_key": "chatgpt:plus-monthly:US",
-      "app_slug": "chatgpt",
-      "plan_slug": "plus-monthly",
-      "region_code": "US",
-      "region_label": "美国",
-      "currency_code": "USD",
-      "source_url": "https://apps.apple.com/us/app/chatgpt/id6448311069",
-      "latest_cny": 135.59,
-      "latest_local": 19.99,
-      "us_cny_price": 135.59,
-      "discount_pct": null,
-      "min_cny": 135.59,
-      "max_cny": 135.59,
-      "points": [
-        {
-          "date": "2026-07-24T05:52:36.056Z",
-          "cny": 135.59
-        }
-      ]
-    },
-    {
-      "product_key": "gemini:ai-pro:US",
+      "product_key": "lowb:gemini_free:CN",
       "app_slug": "gemini",
-      "plan_slug": "ai-pro",
-      "region_code": "US",
-      "region_label": "美国",
-      "currency_code": "USD",
-      "source_url": "https://apps.apple.com/us/app/google-gemini/id6477489729",
-      "latest_cny": 135.59,
-      "latest_local": 19.99,
-      "us_cny_price": 135.59,
-      "discount_pct": null,
-      "min_cny": 135.59,
-      "max_cny": 135.59,
+      "plan_slug": "gemini_free",
+      "region_code": "CN",
+      "region_label": "Google / Gemini Free / 普",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAP9TBAEWXPXY2G5MN1QXB1Y",
+      "latest_cny": 0.56,
+      "latest_local": 0.56,
+      "us_cny_price": 48.0,
+      "discount_pct": 98.8,
+      "min_cny": 0.56,
+      "max_cny": 0.56,
       "points": [
         {
-          "date": "2026-07-24T05:52:36.056Z",
-          "cny": 135.59
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.56
+        },
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.56
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:gemini_pro:CN",
+      "app_slug": "gemini",
+      "plan_slug": "gemini_pro",
+      "region_code": "CN",
+      "region_label": "Google / Gemini Pro",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MARPPDCF5QNQAZNYWSJRGFEB",
+      "latest_cny": 0.7,
+      "latest_local": 0.7,
+      "us_cny_price": 136.25,
+      "discount_pct": 99.5,
+      "min_cny": 0.7,
+      "max_cny": 0.7,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.7
+        },
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.7
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:cursor_free:CN",
+      "app_slug": "ai_tools",
+      "plan_slug": "cursor_free",
+      "region_code": "CN",
+      "region_label": "Cursor Free / 普号",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01M9YMCWE9QV66SBWSA3781QSX",
+      "latest_cny": 0.78,
+      "latest_local": 0.78,
+      "us_cny_price": 0.94,
+      "discount_pct": 17.0,
+      "min_cny": 0.78,
+      "max_cny": 0.78,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.78
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_chatgpt_business:CN",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_chatgpt_business",
+      "region_code": "CN",
+      "region_label": "OpenAI / ChatGPT Busines",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01M9YHT18VVY9JV6D6W7GY0VVV",
+      "latest_cny": 0.82,
+      "latest_local": 0.82,
+      "us_cny_price": 81.62,
+      "discount_pct": 99.0,
+      "min_cny": 0.82,
+      "max_cny": 0.82,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.82
+        },
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.82
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:claude_free:CN",
+      "app_slug": "claude",
+      "plan_slug": "claude_free",
+      "region_code": "CN",
+      "region_label": "Claude Free / 普号",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAQFMPA1WZ7K5XZ43YH787KQ",
+      "latest_cny": 1.35,
+      "latest_local": 1.35,
+      "us_cny_price": 15.0,
+      "discount_pct": 91.0,
+      "min_cny": 1.35,
+      "max_cny": 1.35,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 1.35
+        },
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 1.35
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_api:CN",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_api",
+      "region_code": "CN",
+      "region_label": "OpenAI API / Key",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01M2P7RPP7QS0ZBQQ5DTXKQJ8H",
+      "latest_cny": 1.5,
+      "latest_local": 1.5,
+      "us_cny_price": 100.0,
+      "discount_pct": 98.5,
+      "min_cny": 1.5,
+      "max_cny": 1.5,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 1.5
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_codex_credits:CN",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_codex_credits",
+      "region_code": "CN",
+      "region_label": "OpenAI / Codex 点数与额度包",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MA604ZF3X6EK0Z30GPMTH65P",
+      "latest_cny": 5.45,
+      "latest_local": 5.45,
+      "us_cny_price": 171.6,
+      "discount_pct": 96.8,
+      "min_cny": 5.45,
+      "max_cny": 5.45,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 5.45
+        },
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 5.45
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:claude_api:CN",
+      "app_slug": "claude",
+      "plan_slug": "claude_api",
+      "region_code": "CN",
+      "region_label": "Claude API / Key",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAW2EE8C3ZX3QFY46772R756",
+      "latest_cny": 5.5,
+      "latest_local": 5.5,
+      "us_cny_price": 92.56,
+      "discount_pct": 94.1,
+      "min_cny": 5.5,
+      "max_cny": 5.5,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 5.5
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_chatgpt_plus_trial:CN",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_chatgpt_plus_trial",
+      "region_code": "CN",
+      "region_label": "OpenAI / ChatGPT Plus 免费",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01M9Z4MFWZ9AGV5RCJ2VV2KTC3",
+      "latest_cny": 7.35,
+      "latest_local": 7.35,
+      "us_cny_price": 35.0,
+      "discount_pct": 79.0,
+      "min_cny": 7.35,
+      "max_cny": 7.35,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 7.35
+        },
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 7.35
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:cursor_pro:CN",
+      "app_slug": "ai_tools",
+      "plan_slug": "cursor_pro",
+      "region_code": "CN",
+      "region_label": "Cursor Pro",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAC86XTFQX1ZH2T4MK1PYZ38",
+      "latest_cny": 8.8,
+      "latest_local": 8.8,
+      "us_cny_price": 132.5,
+      "discount_pct": 93.4,
+      "min_cny": 8.8,
+      "max_cny": 8.8,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 8.8
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:claude_pro:CN",
+      "app_slug": "claude",
+      "plan_slug": "claude_pro",
+      "region_code": "CN",
+      "region_label": "Claude Pro",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MB0M4Y5HF6BG3G1G1BYVR5JB",
+      "latest_cny": 9.9,
+      "latest_local": 9.9,
+      "us_cny_price": 300.0,
+      "discount_pct": 96.7,
+      "min_cny": 9.9,
+      "max_cny": 9.9,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 9.9
+        },
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 9.9
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:cursor_plugin:CN",
+      "app_slug": "ai_tools",
+      "plan_slug": "cursor_plugin",
+      "region_code": "CN",
+      "region_label": "Cursor 插件 / 额度",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MABS1TZHSA5X4C3ETEBK5H48",
+      "latest_cny": 9.9,
+      "latest_local": 9.9,
+      "us_cny_price": 52.65,
+      "discount_pct": 81.2,
+      "min_cny": 9.9,
+      "max_cny": 9.9,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 9.9
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:gemini_plus:CN",
+      "app_slug": "gemini",
+      "plan_slug": "gemini_plus",
+      "region_code": "CN",
+      "region_label": "Google / Gemini Plus",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01M9YHT1E71Z84B35266WZMHV4",
+      "latest_cny": 11.01,
+      "latest_local": 11.01,
+      "us_cny_price": 38.5,
+      "discount_pct": 71.4,
+      "min_cny": 11.01,
+      "max_cny": 11.01,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 11.01
+        },
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 11.01
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_chatgpt_pro_20x:CN",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_chatgpt_pro_20x",
+      "region_code": "CN",
+      "region_label": "OpenAI / ChatGPT Pro 20X",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MA5S4F92QZ6SRG99EC6GEYW5",
+      "latest_cny": 12.0,
+      "latest_local": 12.0,
+      "us_cny_price": 1164.0,
+      "discount_pct": 99.0,
+      "min_cny": 12.0,
+      "max_cny": 12.0,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 12.0
+        },
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 12.0
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_chatgpt_go:CN",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_chatgpt_go",
+      "region_code": "CN",
+      "region_label": "OpenAI / ChatGPT Go",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAQXGD1C87MZXFZ6NM92FKPK",
+      "latest_cny": 15.2,
+      "latest_local": 15.2,
+      "us_cny_price": 38.0,
+      "discount_pct": 60.0,
+      "min_cny": 15.2,
+      "max_cny": 15.2,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 15.2
+        },
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 15.2
         }
       ]
     }
