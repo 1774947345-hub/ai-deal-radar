@@ -124,16 +124,16 @@ export default function App() {
     <div className="min-h-screen pb-16">
       {/* Header */}
       <header className="sticky top-0 z-30 border-b border-slate-800/80 bg-slate-950/85 backdrop-blur-md">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-4 py-4 sm:px-6">
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-emerald-400 to-sky-500 text-slate-950 shadow-lg shadow-emerald-500/20">
-              <Radar className="h-5 w-5" />
+            <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-emerald-400 to-sky-500 text-slate-950 shadow-lg shadow-emerald-500/20">
+              <Radar className="h-6 w-6" />
             </div>
             <div>
-              <h1 className="text-lg font-bold tracking-tight text-slate-100">
-                AI Deal Radar <span className="ml-1 text-xs font-medium text-emerald-400">v0.1</span>
+              <h1 className="text-xl font-bold tracking-tight text-slate-100">
+                AI Deal Radar <span className="ml-1 text-sm font-medium text-emerald-400">v0.1</span>
               </h1>
-              <p className="text-xs text-slate-400">
+              <p className="text-sm text-slate-300">
                 国内外 AI 羊毛 · 学生福利 · 每日积分 · 跨区低价 · 核验情报看板
               </p>
             </div>
@@ -143,37 +143,37 @@ export default function App() {
             <button
               type="button"
               onClick={() => setTab('deals')}
-              className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
+              className={`inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-semibold transition ${
                 tab === 'deals'
                   ? 'bg-emerald-500 text-slate-950'
-                  : 'text-slate-300 hover:bg-slate-800'
+                  : 'text-slate-200 hover:bg-slate-800'
               }`}
             >
-              <Flame className="h-3.5 w-3.5" />
+              <Flame className="h-4 w-4" />
               精选情报
             </button>
             <button
               type="button"
               onClick={() => setTab('prices')}
-              className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
+              className={`inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-semibold transition ${
                 tab === 'prices'
                   ? 'bg-emerald-500 text-slate-950'
-                  : 'text-slate-300 hover:bg-slate-800'
+                  : 'text-slate-200 hover:bg-slate-800'
               }`}
             >
-              <TrendingDown className="h-3.5 w-3.5" />
+              <TrendingDown className="h-4 w-4" />
               低价区比价
             </button>
             <button
               type="button"
               onClick={() => setTab('sources')}
-              className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition ${
+              className={`inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-semibold transition ${
                 tab === 'sources'
                   ? 'bg-emerald-500 text-slate-950'
-                  : 'text-slate-300 hover:bg-slate-800'
+                  : 'text-slate-200 hover:bg-slate-800'
               }`}
             >
-              <Activity className="h-3.5 w-3.5" />
+              <Activity className="h-4 w-4" />
               信息源健康
             </button>
           </div>
@@ -185,40 +185,40 @@ export default function App() {
         {meta && (
           <section className="mb-6 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
             <div className="rounded-2xl border border-slate-800/90 bg-slate-900/70 p-4">
-              <div className="text-xs text-slate-400">当前收录</div>
-              <div className="mt-1 font-mono text-2xl font-bold text-slate-100">{meta.total_deals}</div>
+              <div className="text-sm text-slate-300">当前收录</div>
+              <div className="mt-1 font-mono text-3xl font-bold text-slate-100">{meta.total_deals}</div>
             </div>
             <div className="rounded-2xl border border-rose-500/25 bg-rose-500/5 p-4">
-              <div className="flex items-center gap-1 text-xs text-rose-300">
-                <Flame className="h-3.5 w-3.5" />
+              <div className="flex items-center gap-1 text-sm text-rose-200">
+                <Flame className="h-4 w-4" />
                 S 级神价/大羊毛
               </div>
-              <div className="mt-1 font-mono text-2xl font-bold text-rose-300">
+              <div className="mt-1 font-mono text-3xl font-bold text-rose-300">
                 {meta.grade_counts?.S ?? 0}
               </div>
             </div>
             <div className="rounded-2xl border border-emerald-500/25 bg-emerald-500/5 p-4">
-              <div className="flex items-center gap-1 text-xs text-emerald-300">
-                <ShieldCheck className="h-3.5 w-3.5" />
+              <div className="flex items-center gap-1 text-sm text-emerald-200">
+                <ShieldCheck className="h-4 w-4" />
                 已核验官网
               </div>
-              <div className="mt-1 font-mono text-2xl font-bold text-emerald-300">
+              <div className="mt-1 font-mono text-3xl font-bold text-emerald-300">
                 {meta.verified_count}
               </div>
             </div>
             <div className="rounded-2xl border border-sky-500/25 bg-sky-500/5 p-4">
-              <div className="flex items-center gap-1 text-xs text-sky-300">
-                <Sparkles className="h-3.5 w-3.5" />
+              <div className="flex items-center gap-1 text-sm text-sky-200">
+                <Sparkles className="h-4 w-4" />
                 纯免费白嫖
               </div>
-              <div className="mt-1 font-mono text-2xl font-bold text-sky-300">{meta.free_count}</div>
+              <div className="mt-1 font-mono text-3xl font-bold text-sky-300">{meta.free_count}</div>
             </div>
             <div className="col-span-2 rounded-2xl border border-slate-800/90 bg-slate-900/70 p-4 sm:col-span-1">
-              <div className="text-xs text-slate-400">采集源健康</div>
-              <div className="mt-1 font-mono text-2xl font-bold text-slate-100">
+              <div className="text-sm text-slate-300">采集源健康</div>
+              <div className="mt-1 font-mono text-3xl font-bold text-slate-100">
                 {meta.sources_ok}/{meta.sources_total}
               </div>
-              <div className="mt-0.5 text-[11px] text-slate-500">
+              <div className="mt-1 text-xs text-slate-400">
                 更新于 {meta.generated_at.slice(0, 16).replace('T', ' ')}
               </div>
             </div>
@@ -240,16 +240,16 @@ export default function App() {
         {!loading && !error && tab === 'deals' && (
           <>
             {/* Filter Controls */}
-            <section className="mb-5 space-y-3 rounded-2xl border border-slate-800/90 bg-slate-900/70 p-4">
+            <section className="mb-5 space-y-3.5 rounded-2xl border border-slate-800/90 bg-slate-900/70 p-5">
               <div className="flex flex-wrap items-center gap-3">
                 <div className="relative min-w-[220px] flex-1">
-                  <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-500" />
+                  <Search className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400" />
                   <input
                     type="text"
                     value={query}
                     onChange={(e) => setQuery(e.target.value)}
                     placeholder="搜索品牌、活动或关键词（如 Gemini、阿里云、WorkBuddy、免绑卡）"
-                    className="w-full rounded-xl border border-slate-700/80 bg-slate-950/70 py-2 pl-9 pr-3 text-sm text-slate-100 placeholder-slate-500 outline-none transition focus:border-emerald-500/60"
+                    className="w-full rounded-xl border border-slate-700/80 bg-slate-950/70 py-2.5 pl-10 pr-3.5 text-[15px] text-slate-100 placeholder-slate-400 outline-none transition focus:border-emerald-500/60"
                   />
                 </div>
 
@@ -259,10 +259,10 @@ export default function App() {
                       key={g}
                       type="button"
                       onClick={() => setGrade(g)}
-                      className={`rounded-lg px-2.5 py-1 text-xs font-semibold transition ${
+                      className={`rounded-lg px-3 py-1.5 text-sm font-semibold transition ${
                         grade === g
                           ? 'bg-slate-200 text-slate-950'
-                          : 'text-slate-400 hover:text-slate-200'
+                          : 'text-slate-300 hover:text-slate-100'
                       }`}
                     >
                       {g === 'all' ? '全部等级' : `${g}级`}
@@ -272,18 +272,18 @@ export default function App() {
               </div>
 
               {/* AI Model / Platform Quick Filter */}
-              <div className="flex flex-wrap items-center gap-1.5 border-t border-slate-800/80 pt-3">
-                <span className="mr-1 inline-flex items-center gap-1 text-xs font-medium text-slate-400">
-                  <Cpu className="h-3.5 w-3.5 text-sky-400" />
+              <div className="flex flex-wrap items-center gap-2 border-t border-slate-800/80 pt-3.5">
+                <span className="mr-1 inline-flex items-center gap-1 text-sm font-medium text-slate-300">
+                  <Cpu className="h-4 w-4 text-sky-400" />
                   按模型：
                 </span>
                 <button
                   type="button"
                   onClick={() => setModelFilter('all')}
-                  className={`rounded-full border px-2.5 py-0.5 text-xs transition ${
+                  className={`rounded-full border px-3 py-1 text-sm transition ${
                     modelFilter === 'all'
                       ? 'border-sky-400/60 bg-sky-500/20 font-semibold text-sky-200'
-                      : 'border-slate-700/80 bg-slate-800/40 text-slate-300 hover:bg-slate-800'
+                      : 'border-slate-700/80 bg-slate-800/40 text-slate-200 hover:bg-slate-800'
                   }`}
                 >
                   全部模型
@@ -296,18 +296,18 @@ export default function App() {
                       key={m.key}
                       type="button"
                       onClick={() => setModelFilter(active ? 'all' : m.key)}
-                      className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-xs transition ${
+                      className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-1 text-sm transition ${
                         active
                           ? 'border-sky-400/60 bg-sky-500/20 font-semibold text-sky-200'
                           : count > 0
-                            ? 'border-slate-700/80 bg-slate-800/50 text-slate-200 hover:border-sky-500/40 hover:bg-slate-800'
-                            : 'border-slate-800 bg-slate-900/50 text-slate-500 hover:text-slate-300'
+                            ? 'border-slate-700/80 bg-slate-800/50 text-slate-100 hover:border-sky-500/40 hover:bg-slate-800'
+                            : 'border-slate-800 bg-slate-900/50 text-slate-400 hover:text-slate-200'
                       }`}
                     >
                       <span>{m.label}</span>
                       <span
-                        className={`font-mono text-[10px] ${
-                          active ? 'text-sky-300' : count > 0 ? 'text-slate-400' : 'text-slate-600'
+                        className={`font-mono text-xs ${
+                          active ? 'text-sky-200' : count > 0 ? 'text-slate-300' : 'text-slate-500'
                         }`}
                       >
                         {count}
@@ -317,17 +317,17 @@ export default function App() {
                 })}
               </div>
 
-              <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-800/80 pt-3">
-                <div className="flex flex-wrap items-center gap-1.5">
+              <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-800/80 pt-3.5">
+                <div className="flex flex-wrap items-center gap-2">
                   {CATEGORY_TABS.map((ct) => (
                     <button
                       key={ct.key}
                       type="button"
                       onClick={() => setCategory(ct.key)}
-                      className={`rounded-full border px-3 py-1 text-xs transition ${
+                      className={`rounded-full border px-3.5 py-1 text-sm transition ${
                         category === ct.key
-                          ? 'border-emerald-500/50 bg-emerald-500/15 text-emerald-300'
-                          : 'border-slate-700/80 bg-slate-800/50 text-slate-300 hover:bg-slate-800'
+                          ? 'border-emerald-500/50 bg-emerald-500/15 font-medium text-emerald-200'
+                          : 'border-slate-700/80 bg-slate-800/50 text-slate-200 hover:bg-slate-800'
                       }`}
                     >
                       {ct.label}
@@ -335,14 +335,14 @@ export default function App() {
                   ))}
                 </div>
 
-                <div className="flex flex-wrap items-center gap-2 text-xs">
+                <div className="flex flex-wrap items-center gap-2 text-sm">
                   <button
                     type="button"
                     onClick={() => setOnlyFree((v) => !v)}
-                    className={`rounded-lg border px-2.5 py-1 transition ${
+                    className={`rounded-lg border px-3 py-1 transition ${
                       onlyFree
-                        ? 'border-sky-400/50 bg-sky-500/15 text-sky-300'
-                        : 'border-slate-700/80 text-slate-400 hover:text-slate-200'
+                        ? 'border-sky-400/50 bg-sky-500/15 text-sky-200'
+                        : 'border-slate-700/80 text-slate-300 hover:text-slate-100'
                     }`}
                   >
                     仅免费
@@ -350,10 +350,10 @@ export default function App() {
                   <button
                     type="button"
                     onClick={() => setOnlyNoCard((v) => !v)}
-                    className={`rounded-lg border px-2.5 py-1 transition ${
+                    className={`rounded-lg border px-3 py-1 transition ${
                       onlyNoCard
-                        ? 'border-emerald-400/50 bg-emerald-500/15 text-emerald-300'
-                        : 'border-slate-700/80 text-slate-400 hover:text-slate-200'
+                        ? 'border-emerald-400/50 bg-emerald-500/15 text-emerald-200'
+                        : 'border-slate-700/80 text-slate-300 hover:text-slate-100'
                     }`}
                   >
                     免绑卡
@@ -361,10 +361,10 @@ export default function App() {
                   <button
                     type="button"
                     onClick={() => setOnlyVerified((v) => !v)}
-                    className={`rounded-lg border px-2.5 py-1 transition ${
+                    className={`rounded-lg border px-3 py-1 transition ${
                       onlyVerified
-                        ? 'border-emerald-400/50 bg-emerald-500/15 text-emerald-300'
-                        : 'border-slate-700/80 text-slate-400 hover:text-slate-200'
+                        ? 'border-emerald-400/50 bg-emerald-500/15 text-emerald-200'
+                        : 'border-slate-700/80 text-slate-300 hover:text-slate-100'
                     }`}
                   >
                     已核验
@@ -372,13 +372,13 @@ export default function App() {
                   <button
                     type="button"
                     onClick={() => setOnlyBookmarked((v) => !v)}
-                    className={`inline-flex items-center gap-1 rounded-lg border px-2.5 py-1 transition ${
+                    className={`inline-flex items-center gap-1 rounded-lg border px-3 py-1 transition ${
                       onlyBookmarked
-                        ? 'border-amber-400/50 bg-amber-500/15 text-amber-300'
-                        : 'border-slate-700/80 text-slate-400 hover:text-slate-200'
+                        ? 'border-amber-400/50 bg-amber-500/15 text-amber-200'
+                        : 'border-slate-700/80 text-slate-300 hover:text-slate-100'
                     }`}
                   >
-                    <Bookmark className="h-3 w-3" />
+                    <Bookmark className="h-3.5 w-3.5" />
                     收藏 ({bookmarks.length})
                   </button>
                 </div>
@@ -387,7 +387,7 @@ export default function App() {
 
             {/* Deals List */}
             {(query.trim() || grade !== 'all' || category !== 'all' || modelFilter !== 'all' || onlyFree || onlyNoCard || onlyVerified || onlyBookmarked) && (
-              <div className="mb-3 flex flex-wrap items-center justify-between gap-2 px-1 text-xs text-slate-400">
+              <div className="mb-3.5 flex flex-wrap items-center justify-between gap-2 px-1 text-sm text-slate-300">
                 <span>
                   当前筛选命中 <strong className="font-mono text-slate-200">{filteredDeals.length}</strong> 条
                   {modelFilter !== 'all' && (
@@ -438,7 +438,7 @@ export default function App() {
         {!loading && !error && tab === 'sources' && <SourcesPanel sources={meta?.sources ?? []} />}
       </main>
 
-      <footer className="mx-auto mt-12 max-w-7xl px-4 text-center text-xs text-slate-500 sm:px-6">
+      <footer className="mx-auto mt-12 max-w-7xl px-4 text-center text-sm text-slate-400 sm:px-6">
         AI Deal Radar · 所有第三方活动与跨区订阅价格请以官方活动页实时条款为准，切勿上传敏感密钥或使用来路不明的黑卡。
       </footer>
     </div>
