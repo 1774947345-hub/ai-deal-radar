@@ -50,12 +50,11 @@ price_sites:
     min_discount_pct: 20
 
   - id: priceai_channels_api
-    name: "PriceAI 卡网订阅低价（priceai.cc/api + lowb 兜底）"
+    name: "PriceAI 卡网订阅低价（priceai.cc/api）"
     enabled: true
     parser: priceai_api
     base_url: "https://priceai.cc"
     fallback_url: "https://priceai.dev"
-    lowb_fallback_url: "https://lowb.cc/api/v1/public/catalog"
     watch_keywords: ["ChatGPT", "Claude", "Gemini", "Grok", "Cursor", "Perplexity", "Kiro"]
     max_items: 40
 
@@ -119,9 +118,10 @@ rss_feeds:
     max_items: 30
 
   - id: hackernews_ai_free
-    name: "Hacker News（Free AI / Credits 线索）"
+    name: "Hacker News（Algolia 官方 JSON API）"
     enabled: true
-    url: "https://hnrss.org/newest?q=free+AI+credits+OR+LLM+free+tier+OR+student+AI"
+    parser: hn_algolia
+    url: "https://hn.algolia.com/api/v1/search_by_date?query=free+AI+credits+OR+LLM+free+tier+OR+student+AI&tags=story&hitsPerPage=20"
     category_hint: api_compute
     region: global
     max_items: 20

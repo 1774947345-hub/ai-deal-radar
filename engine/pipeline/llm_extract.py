@@ -10,7 +10,7 @@ import httpx
 
 from engine.config import AppSettings
 from engine.models import DealCard, RawItem, SourceRef
-from engine.pipeline.dedupe import cluster_deal_id
+from engine.pipeline.dedupe import cluster_deal_id, distinct_source_count
 from engine.pipeline.prefilter import (
     compute_baseline_score,
     extract_cost_info,
@@ -98,7 +98,8 @@ def build_rule_card(cluster: list[RawItem], rules: dict[str, Any]) -> DealCard:
     blob = f"{primary.title}\n{primary.summary}\n{primary.content[:800]}"
     cost_label, is_free = extract_cost_info(blob, primary.price_hint)
     sources = _build_sources(cluster)
-    score = compute_baseline_score(primary, len(sources), rules)
+    uniq_sources = distinct_source_count(sources)
+    score = compute_baseline_score(primary, uniq_sources, rules)
     grade = score_to_grade(score, rules)
 
     reqs: list[str] = []
@@ -124,6 +125,10 @@ def build_rule_card(cluster: list[RawItem], rules: dict[str, Any]) -> DealCard:
     risks: list[str] = []
     if primary.extra.get("who_cannot"):
         risks.append(str(primary.extra["who_cannot"])[:160])
+    for dr in primary.extra.get("default_risks", []) or []:
+        dr_s = str(dr).strip()
+        if dr_s and dr_s not in risks:
+            risks.append(dr_s)
     for rk in primary.extra.get("rule_risks", []) or []:
         tag = f"涉及「{rk}」，请注意条款与风险"
         if tag not in risks:
@@ -139,13 +144,21 @@ def build_rule_card(cluster: list[RawItem], rules: dict[str, Any]) -> DealCard:
     elif primary.trust_level == "verified":
         verify_status = "official_verified"
         verify_notes = f"来自已核查源：{primary.source_name}"
-    elif len(sources) >= 2:
+    elif uniq_sources >= 2:
         verify_status = "community_verified"
-        verify_notes = f"多源交叉提及（{len(sources)} 个来源）"
+        verify_notes = f"多源交叉提及（{uniq_sources} 个独立来源）"
 
     tags = list(dict.fromkeys(t for item in cluster for t in item.tags if t))[:8]
     if primary.extra.get("discount_pct"):
         tags.append(f"省{primary.extra['discount_pct']}%")
+
+    is_third_party_shop = bool(primary.extra.get("is_third_party_shop")) or primary.extra.get("channel") == "card_shop"
+    if is_third_party_shop:
+        official_url = None
+    else:
+        official_url = str(primary.extra.get("official_url")) if primary.extra.get("official_url") else (
+            primary.url if primary.source_type == "price_site" else None
+        )
 
     return DealCard(
         id=cluster_deal_id(primary),
@@ -169,9 +182,7 @@ def build_rule_card(cluster: list[RawItem], rules: dict[str, Any]) -> DealCard:
         claim_steps=[],
         risks=risks[:4],
         tags=tags,
-        official_url=str(primary.extra.get("official_url")) if primary.extra.get("official_url") else (
-            primary.url if primary.source_type == "price_site" else None
-        ),
+        official_url=official_url,
         primary_url=primary.url,
         verify_status=verify_status,  # type: ignore[arg-type]
         verify_notes=verify_notes,
@@ -179,7 +190,7 @@ def build_rule_card(cluster: list[RawItem], rules: dict[str, Any]) -> DealCard:
         baseline_cny=primary.extra.get("baseline_cny"),
         discount_pct=primary.extra.get("discount_pct"),
         sources=sources,
-        source_count=len(sources),
+        source_count=uniq_sources,
         last_seen_at=primary.fetched_at,
         llm_processed=False,
     )
@@ -249,6 +260,13 @@ def enrich_card_with_llm(
         score = max(0, min(100, int(raw_score)))
     except (TypeError, ValueError):
         score = card.score
+
+    is_third_party_shop = any(
+        item.extra.get("is_third_party_shop") or item.extra.get("channel") == "card_shop"
+        for item in cluster
+    )
+    if is_third_party_shop:
+        score = min(score, 72)
     grade = score_to_grade(score, settings.rules)
 
     def _opt_bool(key: str, default: bool | None) -> bool | None:
@@ -261,8 +279,25 @@ def enrich_card_with_llm(
             return [str(x).strip() for x in val if str(x).strip()][:limit]
         return fallback
 
+    merged_risks = _str_list("risks", card.risks, limit=5)
+    if is_third_party_shop:
+        for item in cluster:
+            for dr in item.extra.get("default_risks", []) or []:
+                dr_s = str(dr).strip()
+                if dr_s and dr_s not in merged_risks:
+                    merged_risks.insert(0, dr_s)
+        merged_risks = merged_risks[:5]
+
     official = parsed.get("official_url")
-    official_url = str(official).strip() if isinstance(official, str) and str(official).startswith("http") else card.official_url
+    official_url = (
+        None
+        if is_third_party_shop
+        else (
+            str(official).strip()
+            if isinstance(official, str) and str(official).startswith("http")
+            else card.official_url
+        )
+    )
 
     return card.model_copy(
         update={
@@ -282,7 +317,7 @@ def enrich_card_with_llm(
             "needs_vpn": _opt_bool("needs_vpn", card.needs_vpn),
             "deadline": str(parsed.get("deadline")).strip() if parsed.get("deadline") not in {None, "", "null"} else card.deadline,
             "claim_steps": _str_list("claim_steps", card.claim_steps, limit=5),
-            "risks": _str_list("risks", card.risks, limit=5),
+            "risks": merged_risks,
             "official_url": official_url,
             "score": score,
             "grade": grade,  # type: ignore[arg-type]

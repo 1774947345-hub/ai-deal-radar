@@ -1,6 +1,7 @@
 import React from 'react';
 import { Activity, CheckCircle2, XCircle } from 'lucide-react';
 import type { SourceStatus } from '../types';
+import { formatLocalDateTime } from '../utils/time';
 
 interface Props {
   sources: SourceStatus[];
@@ -58,7 +59,7 @@ export const SourcesPanel: React.FC<Props> = ({ sources }) => {
                 <td className="px-5 py-3.5 font-mono text-slate-100">{s.items_count}</td>
                 <td className="px-5 py-3.5 font-mono text-slate-300">{s.duration_ms} ms</td>
                 <td className="max-w-xs truncate px-5 py-3.5 text-slate-300" title={s.error || ''}>
-                  {s.error || `检测于 ${s.checked_at.slice(0, 16).replace('T', ' ')}`}
+                  {s.error || `检测于 ${formatLocalDateTime(s.checked_at)}`}
                 </td>
               </tr>
             ))}

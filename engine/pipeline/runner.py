@@ -76,7 +76,10 @@ def run_collection(
                 if median and card.price_cny and card.price_cny < median * (1 - drop_alert_pct / 100):
                     drop = round((1 - card.price_cny / median) * 100, 1)
                     card.tags.append(f"较中位降{drop}%")
-                    card.score = min(100, card.score + 12)
+                    new_score = min(100, card.score + 12)
+                    if primary.extra.get("is_third_party_shop") or primary.extra.get("channel") == "card_shop":
+                        new_score = min(new_score, 72)
+                    card.score = new_score
                     card.grade = score_to_grade(card.score, settings.rules)  # type: ignore[arg-type]
 
             # Skip redundant LLM calls for deals already AI-processed in SQLite (saves ~90% tokens)

@@ -203,3 +203,187 @@ def test_telegram_public_html_parser():
     assert len(items) == 1
     assert items[0].url == "https://university.aliyun.com/"
     assert "300 元" in items[0].summary
+
+
+def test_price_site_same_source_never_merges_by_title():
+    from engine.pipeline.dedupe import distinct_source_count
+
+    items = [
+        RawItem(
+            external_id="p1",
+            source_id="lowb_market_api",
+            source_name="lowb.cc",
+            source_type="price_site",
+            title="[卡网低价] OpenAI ChatGPT Plus 月付 最低 ¥110",
+            url="https://lowb.cc/products/1",
+        ),
+        RawItem(
+            external_id="p2",
+            source_id="lowb_market_api",
+            source_name="lowb.cc",
+            source_type="price_site",
+            title="[卡网低价] OpenAI ChatGPT Plus 独享 最低 ¥125",
+            url="https://lowb.cc/products/2",
+        ),
+    ]
+    clusters = cluster_items(items, title_threshold=0.72)
+    assert len(clusters) == 2
+    assert distinct_source_count(items) == 1
+
+
+def test_card_shop_score_capped_and_official_url_none():
+    from engine.pipeline.prefilter import compute_baseline_score
+
+    item = RawItem(
+        external_id="c1",
+        source_id="lowb_market_api",
+        source_name="lowb.cc",
+        source_type="price_site",
+        title="[卡网低价] ChatGPT Plus 史低 ¥60",
+        url="https://lowb.cc/products/99",
+        summary="省 60% 限时",
+        trust_level="verified",
+        extra={
+            "discount_pct": 60,
+            "is_third_party_shop": True,
+            "channel": "card_shop",
+            "official_url": None,
+            "default_risks": ["第三方卡网存在掉车/封号/跑路风险"],
+        },
+    )
+    score = compute_baseline_score(item, 3, SAMPLE_RULES)
+    assert score <= 72
+    card = build_rule_card([item], SAMPLE_RULES)
+    assert card.official_url is None
+    assert card.score <= 72
+    assert any("第三方卡网" in r for r in card.risks)
+
+
+def test_vendor_watch_first_run_is_silent(tmp_path: Path):
+    from unittest.mock import MagicMock
+
+    from engine.collectors.vendor_watch import VendorWatchCollector
+
+    store = RadarStore(tmp_path / "vw.db")
+    try:
+        collector = VendorWatchCollector(
+            {
+                "id": "vw_test",
+                "name": "测试官方活动页",
+                "url": "https://example.com/promo",
+                "brand": "TestAI",
+                "use_jina_fallback": False,
+            },
+            store=store,
+        )
+        fake_resp = MagicMock()
+        fake_resp.status_code = 200
+        fake_resp.text = "<html><body>" + ("阿里云高校计划学生认证领取300元代金券活动说明 " * 5) + "</body></html>"
+        fake_client = MagicMock()
+        fake_client.get.return_value = fake_resp
+
+        items, snaps = collector.collect(fake_client)
+        assert items == []
+        assert snaps == []
+        assert store.get_page_watch("vw_test") is not None
+    finally:
+        store.close()
+
+
+def test_hn_algolia_parser():
+    from unittest.mock import MagicMock
+
+    from engine.collectors.rss import RSSCollector
+
+    collector = RSSCollector(
+        {
+            "id": "hn",
+            "name": "HN",
+            "parser": "hn_algolia",
+            "url": "https://hn.algolia.com/api/v1/search_by_date",
+        }
+    )
+    fake_resp = MagicMock()
+    fake_resp.raise_for_status.return_value = None
+    fake_resp.json.return_value = {
+        "hits": [
+            {
+                "objectID": "12345",
+                "title": "Free AI credits for students",
+                "url": "https://example.com/hn",
+                "points": 88,
+                "num_comments": 12,
+                "created_at": "2026-12-29T10:00:00Z",
+            }
+        ]
+    }
+    fake_client = MagicMock()
+    fake_client.get.return_value = fake_resp
+    items = collector._collect_hn_algolia(fake_client, "https://hn.algolia.com/api/v1/search_by_date")
+    assert len(items) == 1
+    assert items[0].url == "https://example.com/hn"
+    assert "88 points" in items[0].summary
+
+
+def test_store_splits_official_and_card_shop_prices(tmp_path: Path):
+    from engine.models import PriceSnapshot
+
+    store = RadarStore(tmp_path / "split.db")
+    try:
+        store.record_price_snapshots(
+            [
+                PriceSnapshot(
+                    id="s1",
+                    source_id="priceai_official_regions",
+                    product_key="gemini:pro:IN",
+                    app_slug="gemini",
+                    plan_slug="pro",
+                    region_code="IN",
+                    region_label="印度",
+                    currency_code="INR",
+                    local_price=1950,
+                    cny_price=140.0,
+                    us_cny_price=145.0,
+                    discount_pct=3.4,
+                    source_url="https://apps.apple.com/in/app/gemini",
+                ),
+                PriceSnapshot(
+                    id="s2",
+                    source_id="lowb_market_api",
+                    product_key="lowb:chatgpt_plus:CN",
+                    app_slug="openai",
+                    plan_slug="chatgpt_plus",
+                    region_code="CN",
+                    region_label="OpenAI ChatGPT Plus",
+                    currency_code="CNY",
+                    local_price=118.0,
+                    cny_price=118.0,
+                    us_cny_price=125.0,
+                    discount_pct=5.6,
+                    source_url="https://lowb.cc/products/1",
+                ),
+                PriceSnapshot(
+                    id="s3",
+                    source_id="lowb_market_api",
+                    product_key="lowb:junk:CN",
+                    app_slug="openai",
+                    plan_slug="junk",
+                    region_code="CN",
+                    region_label="套餐未标明",
+                    currency_code="CNY",
+                    local_price=0.01,
+                    cny_price=0.01,
+                    us_cny_price=30.0,
+                    discount_pct=99.9,
+                    source_url="https://lowb.cc/products/2",
+                ),
+            ]
+        )
+        store.purge_legacy_noise()
+        split = store.get_price_history_split()
+        assert len(split["official_regions"]) == 1
+        assert len(split["card_shops"]) == 1
+        assert split["official_regions"][0]["channel"] == "official_region"
+        assert split["card_shops"][0]["channel"] == "card_shop"
+    finally:
+        store.close()

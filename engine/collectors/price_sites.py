@@ -12,6 +12,10 @@ from engine.collectors.base import BaseCollector, stable_id
 from engine.models import PriceSnapshot, RawItem
 
 
+CARD_SHOP_NOISE_TERMS = ("套餐未标明", "free", "普号", "补差价")
+CARD_SHOP_RISK_TEXT = "第三方卡网存在掉车/封号/跑路风险，请优先核对质保条款并小额试单"
+
+
 class PriceSiteCollector(BaseCollector):
     source_type = "price_site"
 
@@ -159,6 +163,8 @@ class PriceSiteCollector(BaseCollector):
                         "baseline_cny": round(us_cny, 2) if us_cny else None,
                         "discount_pct": discount if us_cny else None,
                         "official_url": str(best.get("sourceUrl") or ""),
+                        "channel": "official_region",
+                        "is_third_party_shop": False,
                     },
                 )
             )
@@ -268,10 +274,17 @@ class PriceSiteCollector(BaseCollector):
                     trust_level="medium",
                     region="cn_global",
                     category_hint="paid_deal",
-                    tags=["卡网比价", "PriceAI"],
+                    tags=["卡网比价", "PriceAI", "第三方卡网"],
                     price_hint=round(price_val, 2) if price_val is not None else None,
                     currency_hint=str(row.get("currency") or "CNY"),
-                    extra={"price_cny": round(price_val, 2) if price_val is not None else None, "merchant": merchant},
+                    extra={
+                        "price_cny": round(price_val, 2) if price_val is not None else None,
+                        "merchant": merchant,
+                        "official_url": None,
+                        "is_third_party_shop": True,
+                        "channel": "card_shop",
+                        "default_risks": [CARD_SHOP_RISK_TEXT],
+                    },
                 )
             )
             if len(items) >= max_items:
@@ -318,6 +331,8 @@ class PriceSiteCollector(BaseCollector):
             blob = f"{name} {row.get('code', '')} {row.get('platform_key', '')} {row.get('group', '')}".lower()
             if watch_keywords and not any(k in blob for k in watch_keywords):
                 continue
+            if any(term in name.lower() for term in CARD_SHOP_NOISE_TERMS):
+                continue
 
             min_price = (
                 row.get("min_price")
@@ -333,7 +348,7 @@ class PriceSiteCollector(BaseCollector):
                 except (TypeError, ValueError):
                     price_val = None
 
-            if price_val is None or price_val <= 0:
+            if price_val is None or price_val < 1.0:
                 continue
 
             code = str(row.get("code") or row.get("slug") or row.get("id") or stable_id(name))
@@ -377,7 +392,7 @@ class PriceSiteCollector(BaseCollector):
                     trust_level="medium",
                     region="cn_global",
                     category_hint="paid_deal",
-                    tags=["卡网比价", "lowb.cc", str(row.get("platform_key") or "")][:4],
+                    tags=["卡网比价", "lowb.cc", "第三方卡网", str(row.get("platform_key") or "")][:4],
                     price_hint=round(price_val, 2),
                     currency_hint="CNY",
                     extra={
@@ -388,7 +403,10 @@ class PriceSiteCollector(BaseCollector):
                             if median_price and float(median_price) > price_val
                             else None
                         ),
-                        "official_url": detail_url,
+                        "official_url": None,
+                        "is_third_party_shop": True,
+                        "channel": "card_shop",
+                        "default_risks": [CARD_SHOP_RISK_TEXT],
                     },
                 )
             )

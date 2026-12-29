@@ -133,6 +133,10 @@ def compute_baseline_score(
     if any(k in blob for k in ["抢完为止", "无保障", "库存靠抢"]):
         score -= 4
 
+    # Cap third-party card-shop deals so they never outrank official S-grade perks
+    if item.extra.get("is_third_party_shop") or item.extra.get("channel") == "card_shop":
+        score = min(score, 72)
+
     return max(0, min(100, int(score)))
 
 

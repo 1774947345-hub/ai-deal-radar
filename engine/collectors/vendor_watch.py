@@ -147,29 +147,10 @@ class VendorWatchCollector(BaseCollector):
         new_hash = _compute_hash(page_text)
         prev = self.store.get_page_watch(self.source_id) if self.store else None
 
-        # Always persist latest snapshot when store is attached
+        # Always persist baseline snapshot silently on first run (no baseline noise card!)
         if self.store and prev is None:
             self.store.save_page_watch(self.source_id, url, new_hash, page_text)
-            # Emit one clean baseline card so the official entry is visible immediately
-            hits = [kw for kw in PROMO_SIGNAL_KEYWORDS if kw.lower() in page_text.lower()][:6]
-            return [
-                RawItem(
-                    external_id=stable_id(self.source_id, "baseline"),
-                    source_id=self.source_id,
-                    source_name=self.source_name,
-                    source_type="vendor_watch",
-                    title=f"[官方直连监控已建档] {self.source_name}",
-                    url=url,
-                    summary=f"已建立官方活动页基线（抓取方式：{fetch_mode}），后续页面出现新增福利/券额变动将自动推送。",
-                    content=page_text[:1500],
-                    published_at=utc_now_iso(),
-                    trust_level="verified",
-                    region=region,
-                    category_hint=category_hint,  # type: ignore[arg-type]
-                    tags=["官方直连", brand, "首次建档"] + hits[:3],
-                    extra={"brand": brand, "official_url": url, "fetch_mode": fetch_mode},
-                )
-            ], []
+            return [], []
 
         if prev and prev["content_hash"] == new_hash:
             return [], []

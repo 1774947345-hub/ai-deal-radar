@@ -109,7 +109,7 @@ class RadarStore:
                     "first_seen_at": existing.first_seen_at,
                     "notified_at": existing.notified_at or card.notified_at,
                     "sources": merged_sources,
-                    "source_count": len(merged_sources),
+                    "source_count": len({s.source_id for s in merged_sources if s.source_id}),
                     # Keep higher verification confidence if already verified
                     "verify_status": (
                         existing.verify_status
@@ -352,21 +352,61 @@ class RadarStore:
             for r in rows
         ]
 
-    def get_price_history_export(self, max_products: int = 24) -> list[dict[str, Any]]:
+    def _is_legacy_noise_card(self, card: DealCard) -> bool:
+        """Filter out historical pre-fix noise records during export without deleting SQLite history."""
+        if card.title.startswith("[官方直连监控已建档]"):
+            return True
+        is_lowb = any(s.source_id == "lowb_market_api" for s in card.sources)
+        if is_lowb:
+            low_title = card.title.lower()
+            if any(t in low_title for t in ("套餐未标明", "free", "普号", "补差价")):
+                return True
+            if card.price_cny is not None and card.price_cny < 1.0:
+                return True
+        return False
+
+    def purge_legacy_noise(self) -> int:
+        """Remove obsolete baseline cards & sub-1-CNY lowb placeholder rows from SQLite."""
+        deleted = 0
+        rows = self.conn.execute("SELECT id, payload FROM deals").fetchall()
+        for row in rows:
+            card = DealCard.model_validate_json(row["payload"])
+            if self._is_legacy_noise_card(card):
+                self.conn.execute("DELETE FROM deals WHERE id = ?", (row["id"],))
+                deleted += 1
+        self.conn.execute(
+            "DELETE FROM price_snapshots WHERE source_id = 'lowb_market_api' AND cny_price < 1.0"
+        )
+        self.conn.execute(
+            "DELETE FROM price_snapshots WHERE source_id = 'lowb_market_api' AND ("
+            "region_label LIKE '%套餐未标明%' OR lower(region_label) LIKE '%free%' "
+            "OR region_label LIKE '%普号%' OR region_label LIKE '%补差价%')"
+        )
+        self.conn.commit()
+        return deleted
+
+    def _export_price_channel(
+        self,
+        where_sql: str,
+        params: tuple[Any, ...],
+        channel: str,
+        max_products: int = 24,
+    ) -> list[dict[str, Any]]:
         products = self.conn.execute(
-            """
-            SELECT product_key, app_slug, plan_slug, region_code, region_label,
+            f"""
+            SELECT product_key, source_id, app_slug, plan_slug, region_code, region_label,
                    currency_code, source_url,
                    MIN(cny_price) AS min_cny,
                    MAX(cny_price) AS max_cny,
                    AVG(cny_price) AS avg_cny,
                    MAX(captured_at) AS latest_at
             FROM price_snapshots
+            WHERE {where_sql}
             GROUP BY product_key
             ORDER BY latest_at DESC, min_cny ASC
             LIMIT ?
             """,
-            (max_products,),
+            (*params, max_products),
         ).fetchall()
         result: list[dict[str, Any]] = []
         for p in products:
@@ -381,9 +421,21 @@ class RadarStore:
                 (p["product_key"],),
             ).fetchall()
             latest = pts[-1]
+            # Deduplicate points falling on the exact same ISO timestamp
+            dedup_pts: list[dict[str, Any]] = []
+            seen_ts: set[str] = set()
+            for pt in pts:
+                ts_key = str(pt["captured_at"])[:16]
+                if ts_key in seen_ts:
+                    continue
+                seen_ts.add(ts_key)
+                dedup_pts.append({"date": pt["captured_at"], "cny": round(float(pt["cny_price"]), 2)})
+
             result.append(
                 {
                     "product_key": p["product_key"],
+                    "source_id": p["source_id"],
+                    "channel": channel,
                     "app_slug": p["app_slug"],
                     "plan_slug": p["plan_slug"],
                     "region_code": p["region_code"],
@@ -400,16 +452,32 @@ class RadarStore:
                     else None,
                     "min_cny": round(float(p["min_cny"]), 2),
                     "max_cny": round(float(p["max_cny"]), 2),
-                    "points": [
-                        {
-                            "date": pt["captured_at"],
-                            "cny": round(float(pt["cny_price"]), 2),
-                        }
-                        for pt in pts
-                    ],
+                    "points": dedup_pts,
                 }
             )
         return result
+
+    def get_price_history_split(self, max_per_channel: int = 24) -> dict[str, list[dict[str, Any]]]:
+        official_regions = self._export_price_channel(
+            where_sql="source_id != 'lowb_market_api'",
+            params=(),
+            channel="official_region",
+            max_products=max_per_channel,
+        )
+        card_shops = self._export_price_channel(
+            where_sql="source_id = 'lowb_market_api' AND cny_price >= 1.0",
+            params=(),
+            channel="card_shop",
+            max_products=max_per_channel,
+        )
+        return {
+            "official_regions": official_regions,
+            "card_shops": card_shops,
+        }
+
+    def get_price_history_export(self, max_products: int = 24) -> list[dict[str, Any]]:
+        split = self.get_price_history_split(max_per_channel=max_products)
+        return split["official_regions"] + split["card_shops"]
 
     def export_static_json(
         self,
@@ -419,9 +487,10 @@ class RadarStore:
     ) -> dict[str, Path]:
         output_dir.mkdir(parents=True, exist_ok=True)
         generated_at = utc_now_iso()
+        self.purge_legacy_noise()
         deals = self.list_deals(limit=max_deals, include_spam=False)
         sources = self.get_latest_source_statuses()
-        price_history = self.get_price_history_export()
+        price_split = self.get_price_history_split()
 
         grade_counts = {"S": 0, "A": 0, "B": 0, "C": 0}
         cat_counts: dict[str, int] = {}
@@ -429,6 +498,17 @@ class RadarStore:
         free_count = 0
         expired_count = 0
         for d in deals:
+            # Re-normalize legacy source_count & card-shop safety on export
+            d.source_count = len({s.source_id for s in d.sources if s.source_id}) or d.source_count
+            if any(s.source_id in {"lowb_market_api", "priceai_channels_api"} for s in d.sources):
+                d.official_url = None
+                if d.score > 72:
+                    d.score = 72
+                    d.grade = "A"
+                risk_msg = "第三方卡网存在掉车/封号/跑路风险，请优先核对质保条款并小额试单"
+                if risk_msg not in d.risks:
+                    d.risks = [risk_msg, *d.risks][:5]
+
             d.is_expired = is_deal_expired(d.deadline, d.verify_status)
             if d.is_expired:
                 expired_count += 1
@@ -462,7 +542,9 @@ class RadarStore:
             "meta.json": meta,
             "price_history.json": {
                 "generated_at": generated_at,
-                "items": price_history,
+                "official_regions": price_split["official_regions"],
+                "card_shops": price_split["card_shops"],
+                "items": price_split["official_regions"] + price_split["card_shops"],
             },
         }
 

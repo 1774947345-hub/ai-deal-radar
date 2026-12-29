@@ -82,6 +82,8 @@ export interface MetaPayload {
 
 export interface PriceItem {
   product_key: string;
+  source_id?: string;
+  channel?: 'official_region' | 'card_shop';
   app_slug: string;
   plan_slug: string;
   region_code: string;
@@ -95,4 +97,11 @@ export interface PriceItem {
   min_cny: number;
   max_cny: number;
   points: { date: string; cny: number }[];
+}
+
+export interface PriceHistoryPayload {
+  generated_at: string;
+  official_regions?: PriceItem[];
+  card_shops?: PriceItem[];
+  items: PriceItem[];
 }

@@ -25,11 +25,21 @@ def _title_similarity(a: str, b: str) -> float:
     return SequenceMatcher(None, na, nb).ratio()
 
 
+def distinct_source_count(items_or_refs: list) -> int:
+    """Count unique upstream source_id values so same-source items never inflate multi-source trust."""
+    return len({getattr(x, "source_id", "") for x in items_or_refs if getattr(x, "source_id", "")})
+
+
 def cluster_items(items: list[RawItem], title_threshold: float = 0.72) -> list[list[RawItem]]:
-    """Group items referring to the same deal by normalized URL or title similarity."""
+    """Group items referring to the same deal by normalized URL or title similarity.
+
+    Items from the same `source_id` whose `source_type == 'price_site'` are NEVER merged
+    by title similarity alone, preventing distinct SKUs (e.g. Plus vs Pro) from colliding.
+    """
     clusters: list[list[RawItem]] = []
     cluster_urls: list[set[str]] = []
     cluster_rep_titles: list[str] = []
+    cluster_price_sources: list[set[str]] = []
 
     trust_rank = {"verified": 0, "high": 1, "medium": 2, "low": 3}
     ordered = sorted(
@@ -43,16 +53,21 @@ def cluster_items(items: list[RawItem], title_threshold: float = 0.72) -> list[l
             if item.url in urls:
                 matched_idx = idx
                 break
+            if item.source_type == "price_site" and item.source_id in cluster_price_sources[idx]:
+                continue
             if _title_similarity(item.title, cluster_rep_titles[idx]) >= title_threshold:
                 matched_idx = idx
                 break
         if matched_idx is not None:
             clusters[matched_idx].append(item)
             cluster_urls[matched_idx].add(item.url)
+            if item.source_type == "price_site":
+                cluster_price_sources[matched_idx].add(item.source_id)
         else:
             clusters.append([item])
             cluster_urls.append({item.url})
             cluster_rep_titles.append(item.title)
+            cluster_price_sources.append({item.source_id} if item.source_type == "price_site" else set())
 
     return clusters
 

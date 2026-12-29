@@ -12,6 +12,7 @@ import {
   Sparkles,
 } from 'lucide-react';
 import type { DealCard, GradeKey, VerifyStatus } from '../types';
+import { formatRelativeOrLocal } from '../utils/time';
 
 const GRADE_STYLE: Record<GradeKey, string> = {
   S: 'bg-rose-500/15 text-rose-300 border-rose-500/40 ring-1 ring-rose-500/20',
@@ -45,11 +46,6 @@ const VERIFY_META: Record<
     icon: <ShieldAlert className="h-3.5 w-3.5" />,
   },
 };
-
-function formatDateShort(iso: string): string {
-  if (!iso) return '';
-  return iso.slice(0, 10);
-}
 
 interface Props {
   deal: DealCard;
@@ -175,7 +171,7 @@ export const DealCardItem: React.FC<Props> = ({ deal, saved, onToggleSave }) => 
             {deal.source_count} 个来源
           </span>
           {deal.brand && <span>品牌：{deal.brand}</span>}
-          <span>更新：{formatDateShort(deal.last_seen_at)}</span>
+          <span>更新：{formatRelativeOrLocal(deal.last_seen_at)}</span>
         </div>
 
         <div className="flex items-center gap-2">
@@ -252,7 +248,7 @@ export const DealCardItem: React.FC<Props> = ({ deal, saved, onToggleSave }) => 
                   </a>
                   {src.published_at && (
                     <span className="shrink-0 font-mono text-xs text-slate-400">
-                      {src.published_at.slice(0, 10)}
+                      {formatRelativeOrLocal(src.published_at)}
                     </span>
                   )}
                 </li>

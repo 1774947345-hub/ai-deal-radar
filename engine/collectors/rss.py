@@ -120,10 +120,53 @@ class RSSCollector(BaseCollector):
             raise ValueError(f"Jina markdown fallback yielded no links from {url}")
         return items
 
+    def _collect_hn_algolia(self, client: httpx.Client, url: str) -> list[RawItem]:
+        max_items = int(self.cfg.get("max_items", 20))
+        region = str(self.cfg.get("region", "global"))
+        category_hint = self.cfg.get("category_hint", "api_compute")
+
+        resp = client.get(url, headers={"Accept": "application/json"}, timeout=15.0)
+        resp.raise_for_status()
+        payload = resp.json()
+        hits = payload.get("hits", []) if isinstance(payload, dict) else []
+
+        items: list[RawItem] = []
+        for hit in hits[:max_items]:
+            if not isinstance(hit, dict):
+                continue
+            title = str(hit.get("title") or "").strip()
+            oid = str(hit.get("objectID") or "").strip()
+            link = str(hit.get("url") or (f"https://news.ycombinator.com/item?id={oid}" if oid else "")).strip()
+            if not title or not link:
+                continue
+            pts = hit.get("points") or 0
+            comments = hit.get("num_comments") or 0
+            summary = f"HN {pts} points / {comments} comments"
+            items.append(
+                RawItem(
+                    external_id=oid or stable_id(self.source_id, link),
+                    source_id=self.source_id,
+                    source_name=self.source_name,
+                    source_type="rss",
+                    title=title,
+                    url=link,
+                    summary=summary,
+                    content=str(hit.get("story_text") or summary)[:1200],
+                    published_at=str(hit.get("created_at") or "") or None,
+                    trust_level="medium",
+                    region=region,
+                    category_hint=category_hint,  # type: ignore[arg-type]
+                    tags=["Hacker News"],
+                )
+            )
+        return items
+
     def collect(self, client: httpx.Client) -> tuple[list[RawItem], list[PriceSnapshot]]:
         parser_mode = str(self.cfg.get("parser", "rss")).strip()
         if parser_mode == "v2ex_json":
             return self._collect_v2ex_json(client, str(self.cfg["url"])), []
+        if parser_mode == "hn_algolia":
+            return self._collect_hn_algolia(client, str(self.cfg["url"])), []
 
         urls: list[str] = [str(self.cfg["url"])]
         for fb in self.cfg.get("fallback_urls", []) or []:
