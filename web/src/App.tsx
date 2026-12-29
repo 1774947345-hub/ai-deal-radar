@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import {
   Activity,
   Bookmark,
+  Cpu,
   Flame,
   Radar,
   Search,
@@ -12,6 +13,7 @@ import {
 import { DealCardItem } from './components/DealCardItem';
 import { PricePanel } from './components/PricePanel';
 import { SourcesPanel } from './components/SourcesPanel';
+import { MODEL_FILTERS, countDealsByModel, dealMatchesModel } from './models';
 import type { CategoryKey, DealCard, GradeKey, MetaPayload, PriceItem } from './types';
 
 type TabKey = 'deals' | 'prices' | 'sources';
@@ -39,6 +41,7 @@ export default function App() {
   const [query, setQuery] = useState('');
   const [grade, setGrade] = useState<'all' | GradeKey>('all');
   const [category, setCategory] = useState<'all' | CategoryKey>('all');
+  const [modelFilter, setModelFilter] = useState<string>('all');
   const [onlyFree, setOnlyFree] = useState(false);
   const [onlyNoCard, setOnlyNoCard] = useState(false);
   const [onlyVerified, setOnlyVerified] = useState(false);
@@ -91,6 +94,7 @@ export default function App() {
   }, []);
 
   const bookmarkSet = useMemo(() => new Set(bookmarks), [bookmarks]);
+  const modelCounts = useMemo(() => countDealsByModel(deals), [deals]);
 
   const toggleBookmark = (id: string) => {
     setBookmarks((prev) =>
@@ -103,6 +107,7 @@ export default function App() {
     return deals.filter((d) => {
       if (grade !== 'all' && d.grade !== grade) return false;
       if (category !== 'all' && d.category !== category) return false;
+      if (!dealMatchesModel(d, modelFilter)) return false;
       if (onlyFree && !d.is_free) return false;
       if (onlyNoCard && d.needs_card !== false) return false;
       if (onlyVerified && d.verify_status !== 'official_verified') return false;
@@ -113,7 +118,7 @@ export default function App() {
       }
       return true;
     });
-  }, [deals, grade, category, onlyFree, onlyNoCard, onlyVerified, onlyBookmarked, bookmarkSet, query]);
+  }, [deals, grade, category, modelFilter, onlyFree, onlyNoCard, onlyVerified, onlyBookmarked, bookmarkSet, query]);
 
   return (
     <div className="min-h-screen pb-16">
@@ -266,7 +271,53 @@ export default function App() {
                 </div>
               </div>
 
-              <div className="flex flex-wrap items-center justify-between gap-3">
+              {/* AI Model / Platform Quick Filter */}
+              <div className="flex flex-wrap items-center gap-1.5 border-t border-slate-800/80 pt-3">
+                <span className="mr-1 inline-flex items-center gap-1 text-xs font-medium text-slate-400">
+                  <Cpu className="h-3.5 w-3.5 text-sky-400" />
+                  按模型：
+                </span>
+                <button
+                  type="button"
+                  onClick={() => setModelFilter('all')}
+                  className={`rounded-full border px-2.5 py-0.5 text-xs transition ${
+                    modelFilter === 'all'
+                      ? 'border-sky-400/60 bg-sky-500/20 font-semibold text-sky-200'
+                      : 'border-slate-700/80 bg-slate-800/40 text-slate-300 hover:bg-slate-800'
+                  }`}
+                >
+                  全部模型
+                </button>
+                {MODEL_FILTERS.map((m) => {
+                  const count = modelCounts[m.key] ?? 0;
+                  const active = modelFilter === m.key;
+                  return (
+                    <button
+                      key={m.key}
+                      type="button"
+                      onClick={() => setModelFilter(active ? 'all' : m.key)}
+                      className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-xs transition ${
+                        active
+                          ? 'border-sky-400/60 bg-sky-500/20 font-semibold text-sky-200'
+                          : count > 0
+                            ? 'border-slate-700/80 bg-slate-800/50 text-slate-200 hover:border-sky-500/40 hover:bg-slate-800'
+                            : 'border-slate-800 bg-slate-900/50 text-slate-500 hover:text-slate-300'
+                      }`}
+                    >
+                      <span>{m.label}</span>
+                      <span
+                        className={`font-mono text-[10px] ${
+                          active ? 'text-sky-300' : count > 0 ? 'text-slate-400' : 'text-slate-600'
+                        }`}
+                      >
+                        {count}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+
+              <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-800/80 pt-3">
                 <div className="flex flex-wrap items-center gap-1.5">
                   {CATEGORY_TABS.map((ct) => (
                     <button
@@ -335,6 +386,35 @@ export default function App() {
             </section>
 
             {/* Deals List */}
+            {(query.trim() || grade !== 'all' || category !== 'all' || modelFilter !== 'all' || onlyFree || onlyNoCard || onlyVerified || onlyBookmarked) && (
+              <div className="mb-3 flex flex-wrap items-center justify-between gap-2 px-1 text-xs text-slate-400">
+                <span>
+                  当前筛选命中 <strong className="font-mono text-slate-200">{filteredDeals.length}</strong> 条
+                  {modelFilter !== 'all' && (
+                    <>
+                      {' '}· 模型：<strong className="text-sky-300">{MODEL_FILTERS.find((m) => m.key === modelFilter)?.label}</strong>
+                    </>
+                  )}
+                </span>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setQuery('');
+                    setGrade('all');
+                    setCategory('all');
+                    setModelFilter('all');
+                    setOnlyFree(false);
+                    setOnlyNoCard(false);
+                    setOnlyVerified(false);
+                    setOnlyBookmarked(false);
+                  }}
+                  className="text-sky-400 hover:underline"
+                >
+                  重置全部筛选
+                </button>
+              </div>
+            )}
+
             {filteredDeals.length === 0 ? (
               <div className="rounded-2xl border border-slate-800 bg-slate-900/60 p-12 text-center text-sm text-slate-400">
                 没有匹配当前筛选条件的羊毛情报，试试放宽关键词或筛选开关。
