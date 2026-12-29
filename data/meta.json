@@ -1,51 +1,133 @@
 {
-  "generated_at": "2026-12-29T07:10:00Z",
-  "total_deals": 4,
+  "generated_at": "2026-12-29T07:26:04Z",
+  "total_deals": 169,
   "grade_counts": {
-    "S": 1,
-    "A": 2,
-    "B": 1,
-    "C": 0
+    "S": 20,
+    "A": 67,
+    "B": 81,
+    "C": 1
   },
   "category_counts": {
-    "activity_student": 1,
-    "signup_daily": 1,
-    "api_compute": 2
+    "paid_deal": 56,
+    "api_compute": 54,
+    "activity_student": 37,
+    "signup_daily": 16,
+    "software_promo": 6
   },
-  "verified_count": 3,
-  "free_count": 4,
-  "sources_ok": 3,
-  "sources_total": 3,
+  "verified_count": 42,
+  "free_count": 117,
+  "sources_ok": 7,
+  "sources_total": 11,
   "sources": [
     {
       "source_id": "ai_deal_radar_manuals",
-      "source_name": "ai-deal-radar/daily-manuals（初始快照）",
+      "source_name": "ai-deal-radar/daily-manuals（每日实核 AI 福利）",
       "source_type": "github_feed",
       "ok": true,
-      "items_count": 3,
-      "duration_ms": 0,
+      "items_count": 40,
+      "duration_ms": 100,
       "error": null,
-      "checked_at": "2026-12-29T07:10:00Z"
+      "checked_at": "2026-12-29T07:25:38Z"
     },
     {
       "source_id": "narusaka_ai_deals",
-      "source_name": "Narusaka/ai-deals（初始快照）",
+      "source_name": "Narusaka/ai-deals（免费 Token / 限免 / 云算力）",
       "source_type": "github_feed",
       "ok": true,
-      "items_count": 1,
-      "duration_ms": 0,
+      "items_count": 50,
+      "duration_ms": 193,
       "error": null,
-      "checked_at": "2026-12-29T07:10:00Z"
+      "checked_at": "2026-12-29T07:25:38Z"
+    },
+    {
+      "source_id": "yangmao_radar_intel",
+      "source_name": "chenchen-xiaomi/yangmao-radar（24h 羊毛雷达）",
+      "source_type": "github_feed",
+      "ok": true,
+      "items_count": 60,
+      "duration_ms": 209,
+      "error": null,
+      "checked_at": "2026-12-29T07:25:39Z"
+    },
+    {
+      "source_id": "priceai_channels_api",
+      "source_name": "PriceAI 卡网订阅低价（priceai.cc/api）",
+      "source_type": "price_site",
+      "ok": false,
+      "items_count": 0,
+      "duration_ms": 246,
+      "error": "RuntimeError: PriceAI API endpoints returned non-JSON or empty response",
+      "checked_at": "2026-12-29T07:25:39Z"
     },
     {
       "source_id": "priceai_official_regions",
-      "source_name": "PriceAI 官方跨区低价（待首次运行拉取全量 48 国）",
+      "source_name": "PriceAI 官方跨区低价（App Store 48 国）",
       "source_type": "price_site",
       "ok": true,
+      "items_count": 3,
+      "duration_ms": 170,
+      "error": null,
+      "checked_at": "2026-12-29T07:25:39Z"
+    },
+    {
+      "source_id": "hackernews_ai_free",
+      "source_name": "Hacker News（Free AI / Credits 线索）",
+      "source_type": "rss",
+      "ok": false,
       "items_count": 0,
-      "duration_ms": 0,
-      "error": "运行 python -m engine.cli collect 或触发 GitHub Actions 后自动更新全量比价",
-      "checked_at": "2026-12-29T07:10:00Z"
+      "duration_ms": 1397,
+      "error": "HTTPStatusError: Server error '502 Bad Gateway' for url 'https://hnrss.org/newest?q=free+AI+credits+OR+LLM+free+tier+OR+student+AI'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/502",
+      "checked_at": "2026-12-29T07:25:41Z"
+    },
+    {
+      "source_id": "linuxdo_rss",
+      "source_name": "Linux.do 最新福利/AI 线报",
+      "source_type": "rss",
+      "ok": false,
+      "items_count": 0,
+      "duration_ms": 60,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://linux.do/latest.rss'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+      "checked_at": "2026-12-29T07:25:40Z"
+    },
+    {
+      "source_id": "nodeseek_rss",
+      "source_name": "NodeSeek 最新帖子（RSS）",
+      "source_type": "rss",
+      "ok": true,
+      "items_count": 20,
+      "duration_ms": 235,
+      "error": null,
+      "checked_at": "2026-12-29T07:25:40Z"
+    },
+    {
+      "source_id": "v2ex_ai",
+      "source_name": "V2EX AI 节点",
+      "source_type": "rss",
+      "ok": false,
+      "items_count": 0,
+      "duration_ms": 13,
+      "error": "ValueError: Non-XML response from https://www.v2ex.com/feed/ai.xml (possible anti-bot page)",
+      "checked_at": "2026-12-29T07:25:39Z"
+    },
+    {
+      "source_id": "v2ex_deals",
+      "source_name": "V2EX 优惠信息节点",
+      "source_type": "rss",
+      "ok": true,
+      "items_count": 25,
+      "duration_ms": 76,
+      "error": null,
+      "checked_at": "2026-12-29T07:25:39Z"
+    },
+    {
+      "source_id": "v2ex_free",
+      "source_name": "V2EX 免费赠送节点",
+      "source_type": "rss",
+      "ok": true,
+      "items_count": 25,
+      "duration_ms": 142,
+      "error": null,
+      "checked_at": "2026-12-29T07:25:39Z"
     }
   ]
 }

@@ -1,4 +1,509 @@
 {
-  "generated_at": "2026-12-29T07:10:00Z",
-  "items": []
+  "generated_at": "2026-12-29T07:26:04Z",
+  "items": [
+    {
+      "product_key": "chatgpt:go-monthly:IN",
+      "app_slug": "chatgpt",
+      "plan_slug": "go-monthly",
+      "region_code": "IN",
+      "region_label": "印度",
+      "currency_code": "INR",
+      "source_url": "https://apps.apple.com/in/app/chatgpt/id6448311069",
+      "latest_cny": 27.98,
+      "latest_local": 399.0,
+      "us_cny_price": 54.26,
+      "discount_pct": 48.4,
+      "min_cny": 27.98,
+      "max_cny": 27.98,
+      "points": [
+        {
+          "date": "2026-07-24T05:52:36.056Z",
+          "cny": 27.98
+        }
+      ]
+    },
+    {
+      "product_key": "gemini:ai-plus:IN",
+      "app_slug": "gemini",
+      "plan_slug": "ai-plus",
+      "region_code": "IN",
+      "region_label": "印度",
+      "currency_code": "INR",
+      "source_url": "https://apps.apple.com/in/app/google-gemini/id6477489729",
+      "latest_cny": 27.98,
+      "latest_local": 399.0,
+      "us_cny_price": 33.85,
+      "discount_pct": 17.3,
+      "min_cny": 27.98,
+      "max_cny": 27.98,
+      "points": [
+        {
+          "date": "2026-07-24T05:52:36.056Z",
+          "cny": 27.98
+        }
+      ]
+    },
+    {
+      "product_key": "chatgpt:go-monthly:ID",
+      "app_slug": "chatgpt",
+      "plan_slug": "go-monthly",
+      "region_code": "ID",
+      "region_label": "印度尼西亚",
+      "currency_code": "IDR",
+      "source_url": "https://apps.apple.com/id/app/chatgpt/id6448311069",
+      "latest_cny": 28.35,
+      "latest_local": 75000.0,
+      "us_cny_price": 54.26,
+      "discount_pct": 47.8,
+      "min_cny": 28.35,
+      "max_cny": 28.35,
+      "points": [
+        {
+          "date": "2026-07-24T05:52:36.056Z",
+          "cny": 28.35
+        }
+      ]
+    },
+    {
+      "product_key": "gemini:ai-plus:ID",
+      "app_slug": "gemini",
+      "plan_slug": "ai-plus",
+      "region_code": "ID",
+      "region_label": "印度尼西亚",
+      "currency_code": "IDR",
+      "source_url": "https://apps.apple.com/id/app/google-gemini/id6477489729",
+      "latest_cny": 28.35,
+      "latest_local": 75000.0,
+      "us_cny_price": 33.85,
+      "discount_pct": 16.2,
+      "min_cny": 28.35,
+      "max_cny": 28.35,
+      "points": [
+        {
+          "date": "2026-07-24T05:52:36.056Z",
+          "cny": 28.35
+        }
+      ]
+    },
+    {
+      "product_key": "gemini:ai-plus:TR",
+      "app_slug": "gemini",
+      "plan_slug": "ai-plus",
+      "region_code": "TR",
+      "region_label": "土耳其",
+      "currency_code": "TRY",
+      "source_url": "https://apps.apple.com/tr/app/google-gemini/id6477489729",
+      "latest_cny": 28.68,
+      "latest_local": 199.99,
+      "us_cny_price": 33.85,
+      "discount_pct": 15.3,
+      "min_cny": 28.68,
+      "max_cny": 28.68,
+      "points": [
+        {
+          "date": "2026-07-24T05:52:36.056Z",
+          "cny": 28.68
+        }
+      ]
+    },
+    {
+      "product_key": "chatgpt:go-monthly:PH",
+      "app_slug": "chatgpt",
+      "plan_slug": "go-monthly",
+      "region_code": "PH",
+      "region_label": "菲律宾",
+      "currency_code": "PHP",
+      "source_url": "https://apps.apple.com/ph/app/chatgpt/id6448311069",
+      "latest_cny": 32.9,
+      "latest_local": 300.0,
+      "us_cny_price": 54.26,
+      "discount_pct": 39.4,
+      "min_cny": 32.9,
+      "max_cny": 32.9,
+      "points": [
+        {
+          "date": "2026-07-24T05:52:36.056Z",
+          "cny": 32.9
+        }
+      ]
+    },
+    {
+      "product_key": "gemini:ai-plus:US",
+      "app_slug": "gemini",
+      "plan_slug": "ai-plus",
+      "region_code": "US",
+      "region_label": "美国",
+      "currency_code": "USD",
+      "source_url": "https://apps.apple.com/us/app/google-gemini/id6477489729",
+      "latest_cny": 33.85,
+      "latest_local": 4.99,
+      "us_cny_price": 33.85,
+      "discount_pct": null,
+      "min_cny": 33.85,
+      "max_cny": 33.85,
+      "points": [
+        {
+          "date": "2026-07-24T05:52:36.056Z",
+          "cny": 33.85
+        }
+      ]
+    },
+    {
+      "product_key": "grok:supergrok:IN",
+      "app_slug": "grok",
+      "plan_slug": "supergrok",
+      "region_code": "IN",
+      "region_label": "印度",
+      "currency_code": "INR",
+      "source_url": "https://apps.apple.com/in/app/grok/id6670324846",
+      "latest_cny": 49.09,
+      "latest_local": 700.0,
+      "us_cny_price": 203.49,
+      "discount_pct": 75.9,
+      "min_cny": 49.09,
+      "max_cny": 49.09,
+      "points": [
+        {
+          "date": "2026-07-24T05:52:36.056Z",
+          "cny": 49.09
+        }
+      ]
+    },
+    {
+      "product_key": "chatgpt:go-monthly:US",
+      "app_slug": "chatgpt",
+      "plan_slug": "go-monthly",
+      "region_code": "US",
+      "region_label": "美国",
+      "currency_code": "USD",
+      "source_url": "https://apps.apple.com/us/app/chatgpt/id6448311069",
+      "latest_cny": 54.26,
+      "latest_local": 8.0,
+      "us_cny_price": 54.26,
+      "discount_pct": null,
+      "min_cny": 54.26,
+      "max_cny": 54.26,
+      "points": [
+        {
+          "date": "2026-07-24T05:52:36.056Z",
+          "cny": 54.26
+        }
+      ]
+    },
+    {
+      "product_key": "grok:supergrok-lite:JP",
+      "app_slug": "grok",
+      "plan_slug": "supergrok-lite",
+      "region_code": "JP",
+      "region_label": "日本",
+      "currency_code": "JPY",
+      "source_url": "https://apps.apple.com/jp/app/grok/id6670324846",
+      "latest_cny": 62.16,
+      "latest_local": 1500.0,
+      "us_cny_price": 67.83,
+      "discount_pct": 8.4,
+      "min_cny": 62.16,
+      "max_cny": 62.16,
+      "points": [
+        {
+          "date": "2026-07-24T05:52:36.056Z",
+          "cny": 62.16
+        }
+      ]
+    },
+    {
+      "product_key": "grok:supergrok-lite:ID",
+      "app_slug": "grok",
+      "plan_slug": "supergrok-lite",
+      "region_code": "ID",
+      "region_label": "印度尼西亚",
+      "currency_code": "IDR",
+      "source_url": "https://apps.apple.com/id/app/grok/id6670324846",
+      "latest_cny": 63.88,
+      "latest_local": 169000.0,
+      "us_cny_price": 67.83,
+      "discount_pct": 5.8,
+      "min_cny": 63.88,
+      "max_cny": 63.88,
+      "points": [
+        {
+          "date": "2026-07-24T05:52:36.056Z",
+          "cny": 63.88
+        }
+      ]
+    },
+    {
+      "product_key": "grok:supergrok-lite:KR",
+      "app_slug": "grok",
+      "plan_slug": "supergrok-lite",
+      "region_code": "KR",
+      "region_label": "韩国",
+      "currency_code": "KRW",
+      "source_url": "https://apps.apple.com/kr/app/grok/id6670324846",
+      "latest_cny": 64.4,
+      "latest_local": 14000.0,
+      "us_cny_price": 67.83,
+      "discount_pct": 5.1,
+      "min_cny": 64.4,
+      "max_cny": 64.4,
+      "points": [
+        {
+          "date": "2026-07-24T05:52:36.056Z",
+          "cny": 64.4
+        }
+      ]
+    },
+    {
+      "product_key": "grok:supergrok-lite:US",
+      "app_slug": "grok",
+      "plan_slug": "supergrok-lite",
+      "region_code": "US",
+      "region_label": "美国",
+      "currency_code": "USD",
+      "source_url": "https://apps.apple.com/us/app/grok/id6670324846",
+      "latest_cny": 67.83,
+      "latest_local": 10.0,
+      "us_cny_price": 67.83,
+      "discount_pct": null,
+      "min_cny": 67.83,
+      "max_cny": 67.83,
+      "points": [
+        {
+          "date": "2026-07-24T05:52:36.056Z",
+          "cny": 67.83
+        }
+      ]
+    },
+    {
+      "product_key": "gemini:ai-pro:EG",
+      "app_slug": "gemini",
+      "plan_slug": "ai-pro",
+      "region_code": "EG",
+      "region_label": "埃及",
+      "currency_code": "EGP",
+      "source_url": "https://apps.apple.com/eg/app/google-gemini/id6477489729",
+      "latest_cny": 78.0,
+      "latest_local": 589.99,
+      "us_cny_price": 135.59,
+      "discount_pct": 42.5,
+      "min_cny": 78.0,
+      "max_cny": 78.0,
+      "points": [
+        {
+          "date": "2026-07-24T05:52:36.056Z",
+          "cny": 78.0
+        }
+      ]
+    },
+    {
+      "product_key": "gemini:ai-pro:TR",
+      "app_slug": "gemini",
+      "plan_slug": "ai-pro",
+      "region_code": "TR",
+      "region_label": "土耳其",
+      "currency_code": "TRY",
+      "source_url": "https://apps.apple.com/tr/app/google-gemini/id6477489729",
+      "latest_cny": 103.26,
+      "latest_local": 719.99,
+      "us_cny_price": 135.59,
+      "discount_pct": 23.8,
+      "min_cny": 103.26,
+      "max_cny": 103.26,
+      "points": [
+        {
+          "date": "2026-07-24T05:52:36.056Z",
+          "cny": 103.26
+        }
+      ]
+    },
+    {
+      "product_key": "chatgpt:plus-monthly:PH",
+      "app_slug": "chatgpt",
+      "plan_slug": "plus-monthly",
+      "region_code": "PH",
+      "region_label": "菲律宾",
+      "currency_code": "PHP",
+      "source_url": "https://apps.apple.com/ph/app/chatgpt/id6448311069",
+      "latest_cny": 109.55,
+      "latest_local": 999.0,
+      "us_cny_price": 135.59,
+      "discount_pct": 19.2,
+      "min_cny": 109.55,
+      "max_cny": 109.55,
+      "points": [
+        {
+          "date": "2026-07-24T05:52:36.056Z",
+          "cny": 109.55
+        }
+      ]
+    },
+    {
+      "product_key": "gemini:ai-pro:ID",
+      "app_slug": "gemini",
+      "plan_slug": "ai-pro",
+      "region_code": "ID",
+      "region_label": "印度尼西亚",
+      "currency_code": "IDR",
+      "source_url": "https://apps.apple.com/id/app/google-gemini/id6477489729",
+      "latest_cny": 116.8,
+      "latest_local": 309000.0,
+      "us_cny_price": 135.59,
+      "discount_pct": 13.9,
+      "min_cny": 116.8,
+      "max_cny": 116.8,
+      "points": [
+        {
+          "date": "2026-07-24T05:52:36.056Z",
+          "cny": 116.8
+        }
+      ]
+    },
+    {
+      "product_key": "chatgpt:plus-monthly:PK",
+      "app_slug": "chatgpt",
+      "plan_slug": "plus-monthly",
+      "region_code": "PK",
+      "region_label": "巴基斯坦",
+      "currency_code": "PKR",
+      "source_url": "https://apps.apple.com/pk/app/chatgpt/id6448311069",
+      "latest_cny": 119.63,
+      "latest_local": 4900.0,
+      "us_cny_price": 135.59,
+      "discount_pct": 11.8,
+      "min_cny": 119.63,
+      "max_cny": 119.63,
+      "points": [
+        {
+          "date": "2026-07-24T05:52:36.056Z",
+          "cny": 119.63
+        }
+      ]
+    },
+    {
+      "product_key": "claude:pro-monthly:PK",
+      "app_slug": "claude",
+      "plan_slug": "pro-monthly",
+      "region_code": "PK",
+      "region_label": "巴基斯坦",
+      "currency_code": "PKR",
+      "source_url": "https://apps.apple.com/pk/app/claude-by-anthropic/id6473753684",
+      "latest_cny": 119.63,
+      "latest_local": 4900.0,
+      "us_cny_price": 135.66,
+      "discount_pct": 11.8,
+      "min_cny": 119.63,
+      "max_cny": 119.63,
+      "points": [
+        {
+          "date": "2026-07-24T05:52:36.056Z",
+          "cny": 119.63
+        }
+      ]
+    },
+    {
+      "product_key": "chatgpt:plus-monthly:CA",
+      "app_slug": "chatgpt",
+      "plan_slug": "plus-monthly",
+      "region_code": "CA",
+      "region_label": "加拿大",
+      "currency_code": "CAD",
+      "source_url": "https://apps.apple.com/ca/app/chatgpt/id6448311069",
+      "latest_cny": 120.38,
+      "latest_local": 24.99,
+      "us_cny_price": 135.59,
+      "discount_pct": 11.2,
+      "min_cny": 120.38,
+      "max_cny": 120.38,
+      "points": [
+        {
+          "date": "2026-07-24T05:52:36.056Z",
+          "cny": 120.38
+        }
+      ]
+    },
+    {
+      "product_key": "claude:pro-monthly:JP",
+      "app_slug": "claude",
+      "plan_slug": "pro-monthly",
+      "region_code": "JP",
+      "region_label": "日本",
+      "currency_code": "JPY",
+      "source_url": "https://apps.apple.com/jp/app/claude-by-anthropic/id6473753684",
+      "latest_cny": 124.31,
+      "latest_local": 3000.0,
+      "us_cny_price": 135.66,
+      "discount_pct": 8.4,
+      "min_cny": 124.31,
+      "max_cny": 124.31,
+      "points": [
+        {
+          "date": "2026-07-24T05:52:36.056Z",
+          "cny": 124.31
+        }
+      ]
+    },
+    {
+      "product_key": "claude:pro-monthly:ID",
+      "app_slug": "claude",
+      "plan_slug": "pro-monthly",
+      "region_code": "ID",
+      "region_label": "印度尼西亚",
+      "currency_code": "IDR",
+      "source_url": "https://apps.apple.com/id/app/claude-by-anthropic/id6473753684",
+      "latest_cny": 131.92,
+      "latest_local": 349000.0,
+      "us_cny_price": 135.66,
+      "discount_pct": 2.8,
+      "min_cny": 131.92,
+      "max_cny": 131.92,
+      "points": [
+        {
+          "date": "2026-07-24T05:52:36.056Z",
+          "cny": 131.92
+        }
+      ]
+    },
+    {
+      "product_key": "chatgpt:plus-monthly:US",
+      "app_slug": "chatgpt",
+      "plan_slug": "plus-monthly",
+      "region_code": "US",
+      "region_label": "美国",
+      "currency_code": "USD",
+      "source_url": "https://apps.apple.com/us/app/chatgpt/id6448311069",
+      "latest_cny": 135.59,
+      "latest_local": 19.99,
+      "us_cny_price": 135.59,
+      "discount_pct": null,
+      "min_cny": 135.59,
+      "max_cny": 135.59,
+      "points": [
+        {
+          "date": "2026-07-24T05:52:36.056Z",
+          "cny": 135.59
+        }
+      ]
+    },
+    {
+      "product_key": "gemini:ai-pro:US",
+      "app_slug": "gemini",
+      "plan_slug": "ai-pro",
+      "region_code": "US",
+      "region_label": "美国",
+      "currency_code": "USD",
+      "source_url": "https://apps.apple.com/us/app/google-gemini/id6477489729",
+      "latest_cny": 135.59,
+      "latest_local": 19.99,
+      "us_cny_price": 135.59,
+      "discount_pct": null,
+      "min_cny": 135.59,
+      "max_cny": 135.59,
+      "points": [
+        {
+          "date": "2026-07-24T05:52:36.056Z",
+          "cny": 135.59
+        }
+      ]
+    }
+  ]
 }
