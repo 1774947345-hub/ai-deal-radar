@@ -67,6 +67,14 @@ class RadarStore:
                 error TEXT,
                 checked_at TEXT NOT NULL
             );
+
+            CREATE TABLE IF NOT EXISTS page_watches (
+                page_id TEXT PRIMARY KEY,
+                url TEXT NOT NULL,
+                content_hash TEXT NOT NULL,
+                excerpt TEXT NOT NULL,
+                updated_at TEXT NOT NULL
+            );
             """
         )
         self.conn.commit()
@@ -280,6 +288,36 @@ class RadarStore:
                 )
                 for st in statuses
             ],
+        )
+        self.conn.commit()
+
+    def get_page_watch(self, page_id: str) -> dict[str, str] | None:
+        row = self.conn.execute(
+            "SELECT page_id, url, content_hash, excerpt, updated_at FROM page_watches WHERE page_id = ?",
+            (page_id,),
+        ).fetchone()
+        if not row:
+            return None
+        return {
+            "page_id": str(row["page_id"]),
+            "url": str(row["url"]),
+            "content_hash": str(row["content_hash"]),
+            "excerpt": str(row["excerpt"]),
+            "updated_at": str(row["updated_at"]),
+        }
+
+    def save_page_watch(self, page_id: str, url: str, content_hash: str, excerpt: str) -> None:
+        self.conn.execute(
+            """
+            INSERT INTO page_watches (page_id, url, content_hash, excerpt, updated_at)
+            VALUES (?, ?, ?, ?, ?)
+            ON CONFLICT(page_id) DO UPDATE SET
+                url = excluded.url,
+                content_hash = excluded.content_hash,
+                excerpt = excluded.excerpt,
+                updated_at = excluded.updated_at
+            """,
+            (page_id, url, content_hash, excerpt[:6000], utc_now_iso()),
         )
         self.conn.commit()
 

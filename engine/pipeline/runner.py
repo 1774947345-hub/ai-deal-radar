@@ -35,7 +35,7 @@ def run_collection(
     export_to_web_public: bool = True,
 ) -> RunReport:
     report = RunReport()
-    collectors = build_collectors(settings.sources, proxy=settings.http_proxy)
+    collectors = build_collectors(settings.sources, proxy=settings.http_proxy, store=store)
     all_raw = []
     all_snapshots = []
 

@@ -41,7 +41,7 @@ class RawItem(BaseModel):
     external_id: str
     source_id: str
     source_name: str
-    source_type: Literal["github_feed", "price_site", "rss", "youtube", "social_plugin"]
+    source_type: Literal["github_feed", "price_site", "rss", "youtube", "vendor_watch", "social_plugin"]
     title: str
     url: str
     summary: str = ""

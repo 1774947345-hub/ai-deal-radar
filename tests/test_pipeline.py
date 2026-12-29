@@ -157,3 +157,13 @@ def test_youtube_handle_html_channel_id_extraction():
 
     html_ext = '{"externalId":"UCawZsQWqfGSbCI5yjkdVkTA","title":"Matthew Berman"}'
     assert _extract_channel_id_from_html(html_ext) == "UCawZsQWqfGSbCI5yjkdVkTA"
+
+
+def test_vendor_watch_diff_detection():
+    from engine.collectors.vendor_watch import _compute_hash, compute_added_diff
+
+    old = "阿里云高校计划\n完成学生认证可领取基础福利"
+    new = "阿里云高校计划\n完成学生认证可领取基础福利\n新增：百炼大模型300元无门槛代金券限时发放"
+    assert _compute_hash(old) != _compute_hash(new)
+    added = compute_added_diff(old, new)
+    assert "300元无门槛代金券" in added
