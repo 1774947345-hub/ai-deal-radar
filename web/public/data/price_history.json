@@ -1,8 +1,10 @@
 {
-  "generated_at": "2026-12-29T12:24:14Z",
-  "items": [
+  "generated_at": "2026-12-29T14:29:54Z",
+  "official_regions": [
     {
       "product_key": "lowb:cursor_unspecified:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
       "app_slug": "ai_tools",
       "plan_slug": "cursor_unspecified",
       "region_code": "CN",
@@ -24,6 +26,8 @@
     },
     {
       "product_key": "lowb:gemini_unspecified:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
       "app_slug": "gemini",
       "plan_slug": "gemini_unspecified",
       "region_code": "CN",
@@ -40,15 +44,13 @@
         {
           "date": "2026-12-29T12:20:45Z",
           "cny": 0.01
-        },
-        {
-          "date": "2026-12-29T12:20:45Z",
-          "cny": 0.01
         }
       ]
     },
     {
       "product_key": "lowb:grok_free:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
       "app_slug": "grok",
       "plan_slug": "grok_free",
       "region_code": "CN",
@@ -65,15 +67,13 @@
         {
           "date": "2026-12-29T12:20:45Z",
           "cny": 0.01
-        },
-        {
-          "date": "2026-12-29T12:20:45Z",
-          "cny": 0.01
         }
       ]
     },
     {
       "product_key": "lowb:openai_chatgpt_plus:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
       "app_slug": "chatgpt",
       "plan_slug": "openai_chatgpt_plus",
       "region_code": "CN",
@@ -90,15 +90,13 @@
         {
           "date": "2026-12-29T12:20:45Z",
           "cny": 0.01
-        },
-        {
-          "date": "2026-12-29T12:20:45Z",
-          "cny": 0.01
         }
       ]
     },
     {
       "product_key": "lowb:openai_chatgpt_free:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
       "app_slug": "chatgpt",
       "plan_slug": "openai_chatgpt_free",
       "region_code": "CN",
@@ -115,15 +113,13 @@
         {
           "date": "2026-12-29T12:20:45Z",
           "cny": 0.02
-        },
-        {
-          "date": "2026-12-29T12:20:45Z",
-          "cny": 0.02
         }
       ]
     },
     {
       "product_key": "lowb:claude_unspecified:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
       "app_slug": "claude",
       "plan_slug": "claude_unspecified",
       "region_code": "CN",
@@ -140,15 +136,13 @@
         {
           "date": "2026-12-29T12:20:45Z",
           "cny": 0.03
-        },
-        {
-          "date": "2026-12-29T12:20:45Z",
-          "cny": 0.03
         }
       ]
     },
     {
       "product_key": "lowb:grok_unspecified:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
       "app_slug": "grok",
       "plan_slug": "grok_unspecified",
       "region_code": "CN",
@@ -165,15 +159,13 @@
         {
           "date": "2026-12-29T12:20:45Z",
           "cny": 0.07
-        },
-        {
-          "date": "2026-12-29T12:20:45Z",
-          "cny": 0.07
         }
       ]
     },
     {
       "product_key": "lowb:openai_chatgpt_unspecified:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
       "app_slug": "chatgpt",
       "plan_slug": "openai_chatgpt_unspecified",
       "region_code": "CN",
@@ -190,15 +182,13 @@
         {
           "date": "2026-12-29T12:20:45Z",
           "cny": 0.1
-        },
-        {
-          "date": "2026-12-29T12:20:45Z",
-          "cny": 0.1
         }
       ]
     },
     {
       "product_key": "lowb:kiro_account:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
       "app_slug": "ai_tools",
       "plan_slug": "kiro_account",
       "region_code": "CN",
@@ -220,6 +210,8 @@
     },
     {
       "product_key": "lowb:gemini_free:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
       "app_slug": "gemini",
       "plan_slug": "gemini_free",
       "region_code": "CN",
@@ -236,15 +228,13 @@
         {
           "date": "2026-12-29T12:20:45Z",
           "cny": 0.56
-        },
-        {
-          "date": "2026-12-29T12:20:45Z",
-          "cny": 0.56
         }
       ]
     },
     {
       "product_key": "lowb:gemini_pro:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
       "app_slug": "gemini",
       "plan_slug": "gemini_pro",
       "region_code": "CN",
@@ -261,15 +251,13 @@
         {
           "date": "2026-12-29T12:20:45Z",
           "cny": 0.7
-        },
-        {
-          "date": "2026-12-29T12:20:45Z",
-          "cny": 0.7
         }
       ]
     },
     {
       "product_key": "lowb:cursor_free:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
       "app_slug": "ai_tools",
       "plan_slug": "cursor_free",
       "region_code": "CN",
@@ -291,6 +279,8 @@
     },
     {
       "product_key": "lowb:openai_chatgpt_business:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
       "app_slug": "chatgpt",
       "plan_slug": "openai_chatgpt_business",
       "region_code": "CN",
@@ -307,15 +297,13 @@
         {
           "date": "2026-12-29T12:20:45Z",
           "cny": 0.82
-        },
-        {
-          "date": "2026-12-29T12:20:45Z",
-          "cny": 0.82
         }
       ]
     },
     {
       "product_key": "lowb:claude_free:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
       "app_slug": "claude",
       "plan_slug": "claude_free",
       "region_code": "CN",
@@ -332,15 +320,13 @@
         {
           "date": "2026-12-29T12:20:45Z",
           "cny": 1.35
-        },
-        {
-          "date": "2026-12-29T12:20:45Z",
-          "cny": 1.35
         }
       ]
     },
     {
       "product_key": "lowb:openai_api:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
       "app_slug": "chatgpt",
       "plan_slug": "openai_api",
       "region_code": "CN",
@@ -357,11 +343,17 @@
         {
           "date": "2026-12-29T12:20:45Z",
           "cny": 1.5
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 1.5
         }
       ]
     },
     {
       "product_key": "lowb:openai_codex_credits:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
       "app_slug": "chatgpt",
       "plan_slug": "openai_codex_credits",
       "region_code": "CN",
@@ -370,7 +362,7 @@
       "source_url": "https://lowb.cc/products/01MA604ZF3X6EK0Z30GPMTH65P",
       "latest_cny": 5.45,
       "latest_local": 5.45,
-      "us_cny_price": 171.6,
+      "us_cny_price": 170.68,
       "discount_pct": 96.8,
       "min_cny": 5.45,
       "max_cny": 5.45,
@@ -380,13 +372,15 @@
           "cny": 5.45
         },
         {
-          "date": "2026-12-29T12:20:45Z",
+          "date": "2026-12-29T14:28:05Z",
           "cny": 5.45
         }
       ]
     },
     {
       "product_key": "lowb:claude_api:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
       "app_slug": "claude",
       "plan_slug": "claude_api",
       "region_code": "CN",
@@ -395,29 +389,35 @@
       "source_url": "https://lowb.cc/products/01MAW2EE8C3ZX3QFY46772R756",
       "latest_cny": 5.5,
       "latest_local": 5.5,
-      "us_cny_price": 92.56,
-      "discount_pct": 94.1,
+      "us_cny_price": 89.99,
+      "discount_pct": 93.9,
       "min_cny": 5.5,
       "max_cny": 5.5,
       "points": [
         {
           "date": "2026-12-29T12:20:45Z",
           "cny": 5.5
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 5.5
         }
       ]
     },
     {
       "product_key": "lowb:openai_chatgpt_plus_trial:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
       "app_slug": "chatgpt",
       "plan_slug": "openai_chatgpt_plus_trial",
       "region_code": "CN",
       "region_label": "OpenAI / ChatGPT Plus 免费",
       "currency_code": "CNY",
       "source_url": "https://lowb.cc/products/01M9Z4MFWZ9AGV5RCJ2VV2KTC3",
-      "latest_cny": 7.35,
-      "latest_local": 7.35,
-      "us_cny_price": 35.0,
-      "discount_pct": 79.0,
+      "latest_cny": 5.5,
+      "latest_local": 5.5,
+      "us_cny_price": 35.2,
+      "discount_pct": 84.4,
       "min_cny": 7.35,
       "max_cny": 7.35,
       "points": [
@@ -426,13 +426,15 @@
           "cny": 7.35
         },
         {
-          "date": "2026-12-29T12:20:45Z",
-          "cny": 7.35
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 5.5
         }
       ]
     },
     {
       "product_key": "lowb:cursor_pro:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
       "app_slug": "ai_tools",
       "plan_slug": "cursor_pro",
       "region_code": "CN",
@@ -449,21 +451,27 @@
         {
           "date": "2026-12-29T12:20:45Z",
           "cny": 8.8
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 8.8
         }
       ]
     },
     {
       "product_key": "lowb:claude_pro:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
       "app_slug": "claude",
       "plan_slug": "claude_pro",
       "region_code": "CN",
       "region_label": "Claude Pro",
       "currency_code": "CNY",
       "source_url": "https://lowb.cc/products/01MB0M4Y5HF6BG3G1G1BYVR5JB",
-      "latest_cny": 9.9,
-      "latest_local": 9.9,
+      "latest_cny": 5.5,
+      "latest_local": 5.5,
       "us_cny_price": 300.0,
-      "discount_pct": 96.7,
+      "discount_pct": 98.2,
       "min_cny": 9.9,
       "max_cny": 9.9,
       "points": [
@@ -472,13 +480,15 @@
           "cny": 9.9
         },
         {
-          "date": "2026-12-29T12:20:45Z",
-          "cny": 9.9
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 5.5
         }
       ]
     },
     {
       "product_key": "lowb:cursor_plugin:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
       "app_slug": "ai_tools",
       "plan_slug": "cursor_plugin",
       "region_code": "CN",
@@ -495,21 +505,27 @@
         {
           "date": "2026-12-29T12:20:45Z",
           "cny": 9.9
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 9.9
         }
       ]
     },
     {
       "product_key": "lowb:gemini_plus:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
       "app_slug": "gemini",
       "plan_slug": "gemini_plus",
       "region_code": "CN",
       "region_label": "Google / Gemini Plus",
       "currency_code": "CNY",
       "source_url": "https://lowb.cc/products/01M9YHT1E71Z84B35266WZMHV4",
-      "latest_cny": 11.01,
-      "latest_local": 11.01,
+      "latest_cny": 10.49,
+      "latest_local": 10.49,
       "us_cny_price": 38.5,
-      "discount_pct": 71.4,
+      "discount_pct": 72.8,
       "min_cny": 11.01,
       "max_cny": 11.01,
       "points": [
@@ -518,13 +534,15 @@
           "cny": 11.01
         },
         {
-          "date": "2026-12-29T12:20:45Z",
-          "cny": 11.01
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 10.49
         }
       ]
     },
     {
       "product_key": "lowb:openai_chatgpt_pro_20x:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
       "app_slug": "chatgpt",
       "plan_slug": "openai_chatgpt_pro_20x",
       "region_code": "CN",
@@ -533,7 +551,7 @@
       "source_url": "https://lowb.cc/products/01MA5S4F92QZ6SRG99EC6GEYW5",
       "latest_cny": 12.0,
       "latest_local": 12.0,
-      "us_cny_price": 1164.0,
+      "us_cny_price": 1165.0,
       "discount_pct": 99.0,
       "min_cny": 12.0,
       "max_cny": 12.0,
@@ -543,23 +561,25 @@
           "cny": 12.0
         },
         {
-          "date": "2026-12-29T12:20:45Z",
+          "date": "2026-12-29T14:28:05Z",
           "cny": 12.0
         }
       ]
     },
     {
       "product_key": "lowb:openai_chatgpt_go:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
       "app_slug": "chatgpt",
       "plan_slug": "openai_chatgpt_go",
       "region_code": "CN",
       "region_label": "OpenAI / ChatGPT Go",
       "currency_code": "CNY",
       "source_url": "https://lowb.cc/products/01MAQXGD1C87MZXFZ6NM92FKPK",
-      "latest_cny": 15.2,
-      "latest_local": 15.2,
+      "latest_cny": 11.0,
+      "latest_local": 11.0,
       "us_cny_price": 38.0,
-      "discount_pct": 60.0,
+      "discount_pct": 71.1,
       "min_cny": 15.2,
       "max_cny": 15.2,
       "points": [
@@ -568,8 +588,1884 @@
           "cny": 15.2
         },
         {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 11.0
+        }
+      ]
+    }
+  ],
+  "card_shops": [
+    {
+      "product_key": "lowb:token_proxy:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "api",
+      "plan_slug": "token_proxy",
+      "region_code": "CN",
+      "region_label": "Token / 反向代理服务",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01KZXF69CR6BCQB0NFBDX3ZDF7",
+      "latest_cny": 1.0,
+      "latest_local": 1.0,
+      "us_cny_price": 13.8,
+      "discount_pct": 92.8,
+      "min_cny": 1.0,
+      "max_cny": 1.0,
+      "points": [
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 1.0
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:grok_api:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "grok",
+      "plan_slug": "grok_api",
+      "region_code": "CN",
+      "region_label": "Grok API / SSO",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MA0X433RD77FVF87N4FQK5S9",
+      "latest_cny": 1.1,
+      "latest_local": 1.1,
+      "us_cny_price": null,
+      "discount_pct": null,
+      "min_cny": 1.1,
+      "max_cny": 1.1,
+      "points": [
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 1.1
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_api:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_api",
+      "region_code": "CN",
+      "region_label": "OpenAI API / Key",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01M2P7RPP7QS0ZBQQ5DTXKQJ8H",
+      "latest_cny": 1.5,
+      "latest_local": 1.5,
+      "us_cny_price": 100.0,
+      "discount_pct": 98.5,
+      "min_cny": 1.5,
+      "max_cny": 1.5,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 1.5
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 1.5
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_codex_credits:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_codex_credits",
+      "region_code": "CN",
+      "region_label": "OpenAI / Codex 点数与额度包",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MA604ZF3X6EK0Z30GPMTH65P",
+      "latest_cny": 5.45,
+      "latest_local": 5.45,
+      "us_cny_price": 170.68,
+      "discount_pct": 96.8,
+      "min_cny": 5.45,
+      "max_cny": 5.45,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 5.45
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 5.45
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:claude_api:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "claude",
+      "plan_slug": "claude_api",
+      "region_code": "CN",
+      "region_label": "Claude API / Key",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAW2EE8C3ZX3QFY46772R756",
+      "latest_cny": 5.5,
+      "latest_local": 5.5,
+      "us_cny_price": 89.99,
+      "discount_pct": 93.9,
+      "min_cny": 5.5,
+      "max_cny": 5.5,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 5.5
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 5.5
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:claude_pro:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "claude",
+      "plan_slug": "claude_pro",
+      "region_code": "CN",
+      "region_label": "Claude Pro",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01M9WCTJ2DXTJSB5QSA3GB7E1P",
+      "latest_cny": 5.5,
+      "latest_local": 5.5,
+      "us_cny_price": 300.0,
+      "discount_pct": 98.2,
+      "min_cny": 5.5,
+      "max_cny": 5.5,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 9.9
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 5.5
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_chatgpt_plus_trial:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_chatgpt_plus_trial",
+      "region_code": "CN",
+      "region_label": "OpenAI / ChatGPT Plus 免费",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01M9Z4MHFPNJNN7AJR791JCV6F",
+      "latest_cny": 5.5,
+      "latest_local": 5.5,
+      "us_cny_price": 35.2,
+      "discount_pct": 84.4,
+      "min_cny": 5.5,
+      "max_cny": 5.5,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 7.35
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 5.5
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:cursor_pro:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "ai_tools",
+      "plan_slug": "cursor_pro",
+      "region_code": "CN",
+      "region_label": "Cursor Pro",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAC86XTFQX1ZH2T4MK1PYZ38",
+      "latest_cny": 8.8,
+      "latest_local": 8.8,
+      "us_cny_price": 132.5,
+      "discount_pct": 93.4,
+      "min_cny": 8.8,
+      "max_cny": 8.8,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 8.8
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 8.8
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:cursor_plugin:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "ai_tools",
+      "plan_slug": "cursor_plugin",
+      "region_code": "CN",
+      "region_label": "Cursor 插件 / 额度",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MABS1TZHSA5X4C3ETEBK5H48",
+      "latest_cny": 9.9,
+      "latest_local": 9.9,
+      "us_cny_price": 52.65,
+      "discount_pct": 81.2,
+      "min_cny": 9.9,
+      "max_cny": 9.9,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 9.9
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 9.9
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:gemini_plus:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "gemini",
+      "plan_slug": "gemini_plus",
+      "region_code": "CN",
+      "region_label": "Google / Gemini Plus",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MB0ZYE5EQPV8Z31VSKR3VYTK",
+      "latest_cny": 10.49,
+      "latest_local": 10.49,
+      "us_cny_price": 38.5,
+      "discount_pct": 72.8,
+      "min_cny": 10.49,
+      "max_cny": 10.49,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 11.01
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 10.49
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_chatgpt_go:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_chatgpt_go",
+      "region_code": "CN",
+      "region_label": "OpenAI / ChatGPT Go",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01M9WCTH9VGRZ96WJ62X90V8H0",
+      "latest_cny": 11.0,
+      "latest_local": 11.0,
+      "us_cny_price": 38.0,
+      "discount_pct": 71.1,
+      "min_cny": 11.0,
+      "max_cny": 11.0,
+      "points": [
+        {
           "date": "2026-12-29T12:20:45Z",
           "cny": 15.2
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 11.0
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_chatgpt_pro_20x:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_chatgpt_pro_20x",
+      "region_code": "CN",
+      "region_label": "OpenAI / ChatGPT Pro 20X",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MA5S4F92QZ6SRG99EC6GEYW5",
+      "latest_cny": 12.0,
+      "latest_local": 12.0,
+      "us_cny_price": 1165.0,
+      "discount_pct": 99.0,
+      "min_cny": 12.0,
+      "max_cny": 12.0,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 12.0
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 12.0
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:gemini_api:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "gemini",
+      "plan_slug": "gemini_api",
+      "region_code": "CN",
+      "region_label": "Gemini API / Key",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MANMFWY08JMBJXMDJX3A50E0",
+      "latest_cny": 24.99,
+      "latest_local": 24.99,
+      "us_cny_price": 26.61,
+      "discount_pct": 6.1,
+      "min_cny": 24.99,
+      "max_cny": 24.99,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 24.99
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 24.99
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:grok_plus:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "grok",
+      "plan_slug": "grok_plus",
+      "region_code": "CN",
+      "region_label": "Grok Plus（$8）",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAPM7BQ21CRKKCR00FXR3RV3",
+      "latest_cny": 30.31,
+      "latest_local": 30.31,
+      "us_cny_price": 70.52,
+      "discount_pct": 57.0,
+      "min_cny": 30.31,
+      "max_cny": 30.31,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 30.31
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 30.31
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:grok_premium:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "grok",
+      "plan_slug": "grok_premium",
+      "region_code": "CN",
+      "region_label": "Grok Premium（4X / $30）",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAYCA9ESE64477T0RCDRBZNN",
+      "latest_cny": 33.92,
+      "latest_local": 33.92,
+      "us_cny_price": 237.44,
+      "discount_pct": 85.7,
+      "min_cny": 33.92,
+      "max_cny": 33.92,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 33.92
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 33.92
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:grok_super:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "grok",
+      "plan_slug": "grok_super",
+      "region_code": "CN",
+      "region_label": "Grok Super（15X / $100）",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01M9YEZ0X5BH7SS9RHA0RHQGZD",
+      "latest_cny": 50.0,
+      "latest_local": 50.0,
+      "us_cny_price": 770.0,
+      "discount_pct": 93.5,
+      "min_cny": 50.0,
+      "max_cny": 50.0,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 50.0
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 50.0
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:grok_ultra:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "grok",
+      "plan_slug": "grok_ultra",
+      "region_code": "CN",
+      "region_label": "Grok Ultra / Heavy（50X /",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MASCVJGKTJJVH01PCRDSY3RP",
+      "latest_cny": 68.0,
+      "latest_local": 68.0,
+      "us_cny_price": 1473.2,
+      "discount_pct": 95.4,
+      "min_cny": 68.0,
+      "max_cny": 68.0,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 68.0
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 68.0
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:claude_max_5x:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "claude",
+      "plan_slug": "claude_max_5x",
+      "region_code": "CN",
+      "region_label": "Claude Max 5X",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAC89E7JV73CCE6X4K7Q0739",
+      "latest_cny": 100.0,
+      "latest_local": 100.0,
+      "us_cny_price": 1035.99,
+      "discount_pct": 90.3,
+      "min_cny": 100.0,
+      "max_cny": 100.0,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 100.0
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 100.0
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:claude_team:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "claude",
+      "plan_slug": "claude_team",
+      "region_code": "CN",
+      "region_label": "Claude Team / Enterprise",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MA900J1JR5TY05JGCZJ8PD23",
+      "latest_cny": 121.0,
+      "latest_local": 121.0,
+      "us_cny_price": 1300.0,
+      "discount_pct": 90.7,
+      "min_cny": 121.0,
+      "max_cny": 121.0,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 121.0
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 121.0
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:gemini_ultra_20x:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "gemini",
+      "plan_slug": "gemini_ultra_20x",
+      "region_code": "CN",
+      "region_label": "Google / Gemini Ultra 20",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAC23VC4WR0HRVA6YP07SQC6",
+      "latest_cny": 150.0,
+      "latest_local": 150.0,
+      "us_cny_price": 1475.6,
+      "discount_pct": 89.8,
+      "min_cny": 150.0,
+      "max_cny": 150.0,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 150.0
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 150.0
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:grok_supergrok_legacy:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "grok",
+      "plan_slug": "grok_supergrok_legacy",
+      "region_code": "CN",
+      "region_label": "Grok 旧版 SuperGrok（$30）",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MABT831EX8VW9YVVYHTNAZN5",
+      "latest_cny": 155.0,
+      "latest_local": 155.0,
+      "us_cny_price": 208.0,
+      "discount_pct": 25.5,
+      "min_cny": 155.0,
+      "max_cny": 155.0,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 155.0
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 155.0
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_chatgpt_pro_5x:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_chatgpt_pro_5x",
+      "region_code": "CN",
+      "region_label": "OpenAI / ChatGPT Pro 5X",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MA8P0H1GKVS2DW3ZQZ3GKPNC",
+      "latest_cny": 185.04,
+      "latest_local": 185.04,
+      "us_cny_price": 687.5,
+      "discount_pct": 73.1,
+      "min_cny": 185.04,
+      "max_cny": 185.04,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 185.04
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 185.04
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:gemini_ultra_5x:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "gemini",
+      "plan_slug": "gemini_ultra_5x",
+      "region_code": "CN",
+      "region_label": "Google / Gemini Ultra 5X",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MATJHZMAB2T6T79FDEET28DV",
+      "latest_cny": 200.46,
+      "latest_local": 200.46,
+      "us_cny_price": 720.8,
+      "discount_pct": 72.2,
+      "min_cny": 200.46,
+      "max_cny": 200.46,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 200.46
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 200.46
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:claude_max_20x:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "claude",
+      "plan_slug": "claude_max_20x",
+      "region_code": "CN",
+      "region_label": "Claude Max 20X",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MA604SX5J43T4WHT635DSA4D",
+      "latest_cny": 328.9,
+      "latest_local": 328.9,
+      "us_cny_price": 2101.75,
+      "discount_pct": 84.4,
+      "min_cny": 328.9,
+      "max_cny": 328.9,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 328.9
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 328.9
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "product_key": "lowb:cursor_unspecified:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
+      "app_slug": "ai_tools",
+      "plan_slug": "cursor_unspecified",
+      "region_code": "CN",
+      "region_label": "Cursor 套餐未标明",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MABZ724W02SGGASYT9Q3ZKHB",
+      "latest_cny": 0.01,
+      "latest_local": 0.01,
+      "us_cny_price": 5.3,
+      "discount_pct": 99.8,
+      "min_cny": 0.01,
+      "max_cny": 0.01,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.01
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:gemini_unspecified:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
+      "app_slug": "gemini",
+      "plan_slug": "gemini_unspecified",
+      "region_code": "CN",
+      "region_label": "Google / Gemini 套餐未标明",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MABZ724QKGKA91XWX0FE6KQH",
+      "latest_cny": 0.01,
+      "latest_local": 0.01,
+      "us_cny_price": 30.0,
+      "discount_pct": 100.0,
+      "min_cny": 0.01,
+      "max_cny": 0.01,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.01
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:grok_free:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
+      "app_slug": "grok",
+      "plan_slug": "grok_free",
+      "region_code": "CN",
+      "region_label": "Grok Free / 普号",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01KZ9RETMS49AM1ST6SB79T47Q",
+      "latest_cny": 0.01,
+      "latest_local": 0.01,
+      "us_cny_price": 0.3,
+      "discount_pct": 96.7,
+      "min_cny": 0.01,
+      "max_cny": 0.01,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.01
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_chatgpt_plus:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_chatgpt_plus",
+      "region_code": "CN",
+      "region_label": "OpenAI / ChatGPT Plus",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MABZ723Z7VTBKY35CEK3EDQY",
+      "latest_cny": 0.01,
+      "latest_local": 0.01,
+      "us_cny_price": 121.98,
+      "discount_pct": 100.0,
+      "min_cny": 0.01,
+      "max_cny": 0.01,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.01
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_chatgpt_free:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_chatgpt_free",
+      "region_code": "CN",
+      "region_label": "OpenAI / ChatGPT Free",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01M8T7TBPZTP2MNRFJWZZ39NA2",
+      "latest_cny": 0.02,
+      "latest_local": 0.02,
+      "us_cny_price": 2.12,
+      "discount_pct": 99.1,
+      "min_cny": 0.02,
+      "max_cny": 0.02,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.02
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:claude_unspecified:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
+      "app_slug": "claude",
+      "plan_slug": "claude_unspecified",
+      "region_code": "CN",
+      "region_label": "Claude 套餐未标明",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MATGF55RADCZFK4N9SX7DNQ3",
+      "latest_cny": 0.03,
+      "latest_local": 0.03,
+      "us_cny_price": 120.0,
+      "discount_pct": 100.0,
+      "min_cny": 0.03,
+      "max_cny": 0.03,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.03
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:grok_unspecified:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
+      "app_slug": "grok",
+      "plan_slug": "grok_unspecified",
+      "region_code": "CN",
+      "region_label": "Grok 套餐未标明",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MA5S4E60NBQZZABEQ84Q9CD2",
+      "latest_cny": 0.07,
+      "latest_local": 0.07,
+      "us_cny_price": 64.68,
+      "discount_pct": 99.9,
+      "min_cny": 0.07,
+      "max_cny": 0.07,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.07
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_chatgpt_unspecified:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_chatgpt_unspecified",
+      "region_code": "CN",
+      "region_label": "OpenAI / ChatGPT 套餐未标明",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAC120XWA68E77TTMAE6BA2P",
+      "latest_cny": 0.1,
+      "latest_local": 0.1,
+      "us_cny_price": 415.0,
+      "discount_pct": 100.0,
+      "min_cny": 0.1,
+      "max_cny": 0.1,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.1
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:kiro_account:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
+      "app_slug": "ai_tools",
+      "plan_slug": "kiro_account",
+      "region_code": "CN",
+      "region_label": "Kiro 账号与额度",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAW2EERDK5EZ08QZYDFBFJ99",
+      "latest_cny": 0.11,
+      "latest_local": 0.11,
+      "us_cny_price": 173.8,
+      "discount_pct": 99.9,
+      "min_cny": 0.11,
+      "max_cny": 0.11,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.11
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:gemini_free:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
+      "app_slug": "gemini",
+      "plan_slug": "gemini_free",
+      "region_code": "CN",
+      "region_label": "Google / Gemini Free / 普",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAP9TBAEWXPXY2G5MN1QXB1Y",
+      "latest_cny": 0.56,
+      "latest_local": 0.56,
+      "us_cny_price": 48.0,
+      "discount_pct": 98.8,
+      "min_cny": 0.56,
+      "max_cny": 0.56,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.56
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:gemini_pro:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
+      "app_slug": "gemini",
+      "plan_slug": "gemini_pro",
+      "region_code": "CN",
+      "region_label": "Google / Gemini Pro",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MARPPDCF5QNQAZNYWSJRGFEB",
+      "latest_cny": 0.7,
+      "latest_local": 0.7,
+      "us_cny_price": 136.25,
+      "discount_pct": 99.5,
+      "min_cny": 0.7,
+      "max_cny": 0.7,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.7
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:cursor_free:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
+      "app_slug": "ai_tools",
+      "plan_slug": "cursor_free",
+      "region_code": "CN",
+      "region_label": "Cursor Free / 普号",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01M9YMCWE9QV66SBWSA3781QSX",
+      "latest_cny": 0.78,
+      "latest_local": 0.78,
+      "us_cny_price": 0.94,
+      "discount_pct": 17.0,
+      "min_cny": 0.78,
+      "max_cny": 0.78,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.78
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_chatgpt_business:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_chatgpt_business",
+      "region_code": "CN",
+      "region_label": "OpenAI / ChatGPT Busines",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01M9YHT18VVY9JV6D6W7GY0VVV",
+      "latest_cny": 0.82,
+      "latest_local": 0.82,
+      "us_cny_price": 81.62,
+      "discount_pct": 99.0,
+      "min_cny": 0.82,
+      "max_cny": 0.82,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 0.82
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:claude_free:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
+      "app_slug": "claude",
+      "plan_slug": "claude_free",
+      "region_code": "CN",
+      "region_label": "Claude Free / 普号",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAQFMPA1WZ7K5XZ43YH787KQ",
+      "latest_cny": 1.35,
+      "latest_local": 1.35,
+      "us_cny_price": 15.0,
+      "discount_pct": 91.0,
+      "min_cny": 1.35,
+      "max_cny": 1.35,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 1.35
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_api:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_api",
+      "region_code": "CN",
+      "region_label": "OpenAI API / Key",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01M2P7RPP7QS0ZBQQ5DTXKQJ8H",
+      "latest_cny": 1.5,
+      "latest_local": 1.5,
+      "us_cny_price": 100.0,
+      "discount_pct": 98.5,
+      "min_cny": 1.5,
+      "max_cny": 1.5,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 1.5
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 1.5
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_codex_credits:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_codex_credits",
+      "region_code": "CN",
+      "region_label": "OpenAI / Codex 点数与额度包",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MA604ZF3X6EK0Z30GPMTH65P",
+      "latest_cny": 5.45,
+      "latest_local": 5.45,
+      "us_cny_price": 170.68,
+      "discount_pct": 96.8,
+      "min_cny": 5.45,
+      "max_cny": 5.45,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 5.45
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 5.45
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:claude_api:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
+      "app_slug": "claude",
+      "plan_slug": "claude_api",
+      "region_code": "CN",
+      "region_label": "Claude API / Key",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAW2EE8C3ZX3QFY46772R756",
+      "latest_cny": 5.5,
+      "latest_local": 5.5,
+      "us_cny_price": 89.99,
+      "discount_pct": 93.9,
+      "min_cny": 5.5,
+      "max_cny": 5.5,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 5.5
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 5.5
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_chatgpt_plus_trial:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_chatgpt_plus_trial",
+      "region_code": "CN",
+      "region_label": "OpenAI / ChatGPT Plus 免费",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01M9Z4MFWZ9AGV5RCJ2VV2KTC3",
+      "latest_cny": 5.5,
+      "latest_local": 5.5,
+      "us_cny_price": 35.2,
+      "discount_pct": 84.4,
+      "min_cny": 7.35,
+      "max_cny": 7.35,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 7.35
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 5.5
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:cursor_pro:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
+      "app_slug": "ai_tools",
+      "plan_slug": "cursor_pro",
+      "region_code": "CN",
+      "region_label": "Cursor Pro",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAC86XTFQX1ZH2T4MK1PYZ38",
+      "latest_cny": 8.8,
+      "latest_local": 8.8,
+      "us_cny_price": 132.5,
+      "discount_pct": 93.4,
+      "min_cny": 8.8,
+      "max_cny": 8.8,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 8.8
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 8.8
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:claude_pro:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
+      "app_slug": "claude",
+      "plan_slug": "claude_pro",
+      "region_code": "CN",
+      "region_label": "Claude Pro",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MB0M4Y5HF6BG3G1G1BYVR5JB",
+      "latest_cny": 5.5,
+      "latest_local": 5.5,
+      "us_cny_price": 300.0,
+      "discount_pct": 98.2,
+      "min_cny": 9.9,
+      "max_cny": 9.9,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 9.9
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 5.5
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:cursor_plugin:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
+      "app_slug": "ai_tools",
+      "plan_slug": "cursor_plugin",
+      "region_code": "CN",
+      "region_label": "Cursor 插件 / 额度",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MABS1TZHSA5X4C3ETEBK5H48",
+      "latest_cny": 9.9,
+      "latest_local": 9.9,
+      "us_cny_price": 52.65,
+      "discount_pct": 81.2,
+      "min_cny": 9.9,
+      "max_cny": 9.9,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 9.9
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 9.9
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:gemini_plus:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
+      "app_slug": "gemini",
+      "plan_slug": "gemini_plus",
+      "region_code": "CN",
+      "region_label": "Google / Gemini Plus",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01M9YHT1E71Z84B35266WZMHV4",
+      "latest_cny": 10.49,
+      "latest_local": 10.49,
+      "us_cny_price": 38.5,
+      "discount_pct": 72.8,
+      "min_cny": 11.01,
+      "max_cny": 11.01,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 11.01
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 10.49
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_chatgpt_pro_20x:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_chatgpt_pro_20x",
+      "region_code": "CN",
+      "region_label": "OpenAI / ChatGPT Pro 20X",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MA5S4F92QZ6SRG99EC6GEYW5",
+      "latest_cny": 12.0,
+      "latest_local": 12.0,
+      "us_cny_price": 1165.0,
+      "discount_pct": 99.0,
+      "min_cny": 12.0,
+      "max_cny": 12.0,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 12.0
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 12.0
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_chatgpt_go:CN",
+      "source_id": "priceai_channels_api",
+      "channel": "official_region",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_chatgpt_go",
+      "region_code": "CN",
+      "region_label": "OpenAI / ChatGPT Go",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAQXGD1C87MZXFZ6NM92FKPK",
+      "latest_cny": 11.0,
+      "latest_local": 11.0,
+      "us_cny_price": 38.0,
+      "discount_pct": 71.1,
+      "min_cny": 15.2,
+      "max_cny": 15.2,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 15.2
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 11.0
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:token_proxy:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "api",
+      "plan_slug": "token_proxy",
+      "region_code": "CN",
+      "region_label": "Token / 反向代理服务",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01KZXF69CR6BCQB0NFBDX3ZDF7",
+      "latest_cny": 1.0,
+      "latest_local": 1.0,
+      "us_cny_price": 13.8,
+      "discount_pct": 92.8,
+      "min_cny": 1.0,
+      "max_cny": 1.0,
+      "points": [
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 1.0
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:grok_api:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "grok",
+      "plan_slug": "grok_api",
+      "region_code": "CN",
+      "region_label": "Grok API / SSO",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MA0X433RD77FVF87N4FQK5S9",
+      "latest_cny": 1.1,
+      "latest_local": 1.1,
+      "us_cny_price": null,
+      "discount_pct": null,
+      "min_cny": 1.1,
+      "max_cny": 1.1,
+      "points": [
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 1.1
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_api:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_api",
+      "region_code": "CN",
+      "region_label": "OpenAI API / Key",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01M2P7RPP7QS0ZBQQ5DTXKQJ8H",
+      "latest_cny": 1.5,
+      "latest_local": 1.5,
+      "us_cny_price": 100.0,
+      "discount_pct": 98.5,
+      "min_cny": 1.5,
+      "max_cny": 1.5,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 1.5
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 1.5
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_codex_credits:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_codex_credits",
+      "region_code": "CN",
+      "region_label": "OpenAI / Codex 点数与额度包",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MA604ZF3X6EK0Z30GPMTH65P",
+      "latest_cny": 5.45,
+      "latest_local": 5.45,
+      "us_cny_price": 170.68,
+      "discount_pct": 96.8,
+      "min_cny": 5.45,
+      "max_cny": 5.45,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 5.45
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 5.45
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:claude_api:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "claude",
+      "plan_slug": "claude_api",
+      "region_code": "CN",
+      "region_label": "Claude API / Key",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAW2EE8C3ZX3QFY46772R756",
+      "latest_cny": 5.5,
+      "latest_local": 5.5,
+      "us_cny_price": 89.99,
+      "discount_pct": 93.9,
+      "min_cny": 5.5,
+      "max_cny": 5.5,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 5.5
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 5.5
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:claude_pro:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "claude",
+      "plan_slug": "claude_pro",
+      "region_code": "CN",
+      "region_label": "Claude Pro",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01M9WCTJ2DXTJSB5QSA3GB7E1P",
+      "latest_cny": 5.5,
+      "latest_local": 5.5,
+      "us_cny_price": 300.0,
+      "discount_pct": 98.2,
+      "min_cny": 5.5,
+      "max_cny": 5.5,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 9.9
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 5.5
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_chatgpt_plus_trial:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_chatgpt_plus_trial",
+      "region_code": "CN",
+      "region_label": "OpenAI / ChatGPT Plus 免费",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01M9Z4MHFPNJNN7AJR791JCV6F",
+      "latest_cny": 5.5,
+      "latest_local": 5.5,
+      "us_cny_price": 35.2,
+      "discount_pct": 84.4,
+      "min_cny": 5.5,
+      "max_cny": 5.5,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 7.35
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 5.5
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:cursor_pro:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "ai_tools",
+      "plan_slug": "cursor_pro",
+      "region_code": "CN",
+      "region_label": "Cursor Pro",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAC86XTFQX1ZH2T4MK1PYZ38",
+      "latest_cny": 8.8,
+      "latest_local": 8.8,
+      "us_cny_price": 132.5,
+      "discount_pct": 93.4,
+      "min_cny": 8.8,
+      "max_cny": 8.8,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 8.8
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 8.8
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:cursor_plugin:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "ai_tools",
+      "plan_slug": "cursor_plugin",
+      "region_code": "CN",
+      "region_label": "Cursor 插件 / 额度",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MABS1TZHSA5X4C3ETEBK5H48",
+      "latest_cny": 9.9,
+      "latest_local": 9.9,
+      "us_cny_price": 52.65,
+      "discount_pct": 81.2,
+      "min_cny": 9.9,
+      "max_cny": 9.9,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 9.9
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 9.9
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:gemini_plus:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "gemini",
+      "plan_slug": "gemini_plus",
+      "region_code": "CN",
+      "region_label": "Google / Gemini Plus",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MB0ZYE5EQPV8Z31VSKR3VYTK",
+      "latest_cny": 10.49,
+      "latest_local": 10.49,
+      "us_cny_price": 38.5,
+      "discount_pct": 72.8,
+      "min_cny": 10.49,
+      "max_cny": 10.49,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 11.01
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 10.49
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_chatgpt_go:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_chatgpt_go",
+      "region_code": "CN",
+      "region_label": "OpenAI / ChatGPT Go",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01M9WCTH9VGRZ96WJ62X90V8H0",
+      "latest_cny": 11.0,
+      "latest_local": 11.0,
+      "us_cny_price": 38.0,
+      "discount_pct": 71.1,
+      "min_cny": 11.0,
+      "max_cny": 11.0,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 15.2
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 11.0
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_chatgpt_pro_20x:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_chatgpt_pro_20x",
+      "region_code": "CN",
+      "region_label": "OpenAI / ChatGPT Pro 20X",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MA5S4F92QZ6SRG99EC6GEYW5",
+      "latest_cny": 12.0,
+      "latest_local": 12.0,
+      "us_cny_price": 1165.0,
+      "discount_pct": 99.0,
+      "min_cny": 12.0,
+      "max_cny": 12.0,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 12.0
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 12.0
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:gemini_api:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "gemini",
+      "plan_slug": "gemini_api",
+      "region_code": "CN",
+      "region_label": "Gemini API / Key",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MANMFWY08JMBJXMDJX3A50E0",
+      "latest_cny": 24.99,
+      "latest_local": 24.99,
+      "us_cny_price": 26.61,
+      "discount_pct": 6.1,
+      "min_cny": 24.99,
+      "max_cny": 24.99,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 24.99
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 24.99
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:grok_plus:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "grok",
+      "plan_slug": "grok_plus",
+      "region_code": "CN",
+      "region_label": "Grok Plus（$8）",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAPM7BQ21CRKKCR00FXR3RV3",
+      "latest_cny": 30.31,
+      "latest_local": 30.31,
+      "us_cny_price": 70.52,
+      "discount_pct": 57.0,
+      "min_cny": 30.31,
+      "max_cny": 30.31,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 30.31
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 30.31
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:grok_premium:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "grok",
+      "plan_slug": "grok_premium",
+      "region_code": "CN",
+      "region_label": "Grok Premium（4X / $30）",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAYCA9ESE64477T0RCDRBZNN",
+      "latest_cny": 33.92,
+      "latest_local": 33.92,
+      "us_cny_price": 237.44,
+      "discount_pct": 85.7,
+      "min_cny": 33.92,
+      "max_cny": 33.92,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 33.92
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 33.92
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:grok_super:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "grok",
+      "plan_slug": "grok_super",
+      "region_code": "CN",
+      "region_label": "Grok Super（15X / $100）",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01M9YEZ0X5BH7SS9RHA0RHQGZD",
+      "latest_cny": 50.0,
+      "latest_local": 50.0,
+      "us_cny_price": 770.0,
+      "discount_pct": 93.5,
+      "min_cny": 50.0,
+      "max_cny": 50.0,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 50.0
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 50.0
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:grok_ultra:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "grok",
+      "plan_slug": "grok_ultra",
+      "region_code": "CN",
+      "region_label": "Grok Ultra / Heavy（50X /",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MASCVJGKTJJVH01PCRDSY3RP",
+      "latest_cny": 68.0,
+      "latest_local": 68.0,
+      "us_cny_price": 1473.2,
+      "discount_pct": 95.4,
+      "min_cny": 68.0,
+      "max_cny": 68.0,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 68.0
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 68.0
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:claude_max_5x:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "claude",
+      "plan_slug": "claude_max_5x",
+      "region_code": "CN",
+      "region_label": "Claude Max 5X",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAC89E7JV73CCE6X4K7Q0739",
+      "latest_cny": 100.0,
+      "latest_local": 100.0,
+      "us_cny_price": 1035.99,
+      "discount_pct": 90.3,
+      "min_cny": 100.0,
+      "max_cny": 100.0,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 100.0
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 100.0
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:claude_team:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "claude",
+      "plan_slug": "claude_team",
+      "region_code": "CN",
+      "region_label": "Claude Team / Enterprise",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MA900J1JR5TY05JGCZJ8PD23",
+      "latest_cny": 121.0,
+      "latest_local": 121.0,
+      "us_cny_price": 1300.0,
+      "discount_pct": 90.7,
+      "min_cny": 121.0,
+      "max_cny": 121.0,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 121.0
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 121.0
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:gemini_ultra_20x:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "gemini",
+      "plan_slug": "gemini_ultra_20x",
+      "region_code": "CN",
+      "region_label": "Google / Gemini Ultra 20",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MAC23VC4WR0HRVA6YP07SQC6",
+      "latest_cny": 150.0,
+      "latest_local": 150.0,
+      "us_cny_price": 1475.6,
+      "discount_pct": 89.8,
+      "min_cny": 150.0,
+      "max_cny": 150.0,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 150.0
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 150.0
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:grok_supergrok_legacy:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "grok",
+      "plan_slug": "grok_supergrok_legacy",
+      "region_code": "CN",
+      "region_label": "Grok 旧版 SuperGrok（$30）",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MABT831EX8VW9YVVYHTNAZN5",
+      "latest_cny": 155.0,
+      "latest_local": 155.0,
+      "us_cny_price": 208.0,
+      "discount_pct": 25.5,
+      "min_cny": 155.0,
+      "max_cny": 155.0,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 155.0
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 155.0
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_chatgpt_pro_5x:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_chatgpt_pro_5x",
+      "region_code": "CN",
+      "region_label": "OpenAI / ChatGPT Pro 5X",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MA8P0H1GKVS2DW3ZQZ3GKPNC",
+      "latest_cny": 185.04,
+      "latest_local": 185.04,
+      "us_cny_price": 687.5,
+      "discount_pct": 73.1,
+      "min_cny": 185.04,
+      "max_cny": 185.04,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 185.04
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 185.04
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:gemini_ultra_5x:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "gemini",
+      "plan_slug": "gemini_ultra_5x",
+      "region_code": "CN",
+      "region_label": "Google / Gemini Ultra 5X",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MATJHZMAB2T6T79FDEET28DV",
+      "latest_cny": 200.46,
+      "latest_local": 200.46,
+      "us_cny_price": 720.8,
+      "discount_pct": 72.2,
+      "min_cny": 200.46,
+      "max_cny": 200.46,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 200.46
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 200.46
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:claude_max_20x:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "claude",
+      "plan_slug": "claude_max_20x",
+      "region_code": "CN",
+      "region_label": "Claude Max 20X",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MA604SX5J43T4WHT635DSA4D",
+      "latest_cny": 328.9,
+      "latest_local": 328.9,
+      "us_cny_price": 2101.75,
+      "discount_pct": 84.4,
+      "min_cny": 328.9,
+      "max_cny": 328.9,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 328.9
+        },
+        {
+          "date": "2026-12-29T14:28:05Z",
+          "cny": 328.9
         }
       ]
     }
