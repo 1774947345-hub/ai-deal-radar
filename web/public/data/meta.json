@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-30T06:17:26Z",
-  "total_deals": 292,
-  "expired_count": 8,
+  "generated_at": "2026-12-30T14:28:37Z",
+  "total_deals": 295,
+  "expired_count": 5,
   "grade_counts": {
-    "S": 35,
-    "A": 104,
-    "B": 145,
-    "C": 8
+    "S": 34,
+    "A": 106,
+    "B": 151,
+    "C": 4
   },
   "category_counts": {
-    "api_compute": 76,
-    "paid_deal": 80,
-    "activity_student": 51,
-    "signup_daily": 34,
-    "software_promo": 51
+    "api_compute": 88,
+    "paid_deal": 76,
+    "activity_student": 47,
+    "signup_daily": 30,
+    "software_promo": 54
   },
-  "verified_count": 97,
-  "free_count": 185,
-  "sources_ok": 21,
+  "verified_count": 98,
+  "free_count": 184,
+  "sources_ok": 33,
   "sources_total": 35,
   "sources": [
     {
@@ -26,9 +26,9 @@
       "source_type": "github_feed",
       "ok": true,
       "items_count": 40,
-      "duration_ms": 135,
+      "duration_ms": 62,
       "error": null,
-      "checked_at": "2026-12-30T06:14:41Z"
+      "checked_at": "2026-12-30T14:25:52Z"
     },
     {
       "source_id": "narusaka_ai_deals",
@@ -36,9 +36,9 @@
       "source_type": "github_feed",
       "ok": true,
       "items_count": 50,
-      "duration_ms": 152,
+      "duration_ms": 95,
       "error": null,
-      "checked_at": "2026-12-30T06:14:41Z"
+      "checked_at": "2026-12-30T14:25:52Z"
     },
     {
       "source_id": "yangmao_radar_intel",
@@ -46,9 +46,9 @@
       "source_type": "github_feed",
       "ok": true,
       "items_count": 60,
-      "duration_ms": 527,
+      "duration_ms": 172,
       "error": null,
-      "checked_at": "2026-12-30T06:14:42Z"
+      "checked_at": "2026-12-30T14:25:52Z"
     },
     {
       "source_id": "lowb_market_api",
@@ -56,9 +56,9 @@
       "source_type": "price_site",
       "ok": true,
       "items_count": 28,
-      "duration_ms": 338,
+      "duration_ms": 963,
       "error": null,
-      "checked_at": "2026-12-30T06:14:43Z"
+      "checked_at": "2026-12-30T14:25:54Z"
     },
     {
       "source_id": "priceai_channels_api",
@@ -66,9 +66,9 @@
       "source_type": "price_site",
       "ok": false,
       "items_count": 0,
-      "duration_ms": 335,
+      "duration_ms": 356,
       "error": "RuntimeError: PriceAI API endpoints returned non-JSON or empty response",
-      "checked_at": "2026-12-30T06:14:42Z"
+      "checked_at": "2026-12-30T14:25:53Z"
     },
     {
       "source_id": "priceai_official_regions",
@@ -76,9 +76,9 @@
       "source_type": "price_site",
       "ok": true,
       "items_count": 3,
-      "duration_ms": 138,
+      "duration_ms": 101,
       "error": null,
-      "checked_at": "2026-12-30T06:14:42Z"
+      "checked_at": "2026-12-30T14:25:52Z"
     },
     {
       "source_id": "hackernews_ai_free",
@@ -86,9 +86,9 @@
       "source_type": "rss",
       "ok": true,
       "items_count": 0,
-      "duration_ms": 572,
+      "duration_ms": 2161,
       "error": null,
-      "checked_at": "2026-12-30T06:14:47Z"
+      "checked_at": "2026-12-30T14:25:57Z"
     },
     {
       "source_id": "linuxdo_rss",
@@ -96,9 +96,9 @@
       "source_type": "rss",
       "ok": false,
       "items_count": 0,
-      "duration_ms": 2860,
+      "duration_ms": 713,
       "error": "ValueError: Jina markdown fallback yielded no links from https://linux.do/c/welfare/36",
-      "checked_at": "2026-12-30T06:14:46Z"
+      "checked_at": "2026-12-30T14:25:55Z"
     },
     {
       "source_id": "nodeseek_rss",
@@ -106,9 +106,9 @@
       "source_type": "rss",
       "ok": true,
       "items_count": 20,
-      "duration_ms": 260,
+      "duration_ms": 178,
       "error": null,
-      "checked_at": "2026-12-30T06:14:43Z"
+      "checked_at": "2026-12-30T14:25:54Z"
     },
     {
       "source_id": "v2ex_ai",
@@ -116,9 +116,9 @@
       "source_type": "rss",
       "ok": true,
       "items_count": 40,
-      "duration_ms": 59,
+      "duration_ms": 25,
       "error": null,
-      "checked_at": "2026-12-30T06:14:43Z"
+      "checked_at": "2026-12-30T14:25:54Z"
     },
     {
       "source_id": "v2ex_deals",
@@ -126,9 +126,9 @@
       "source_type": "rss",
       "ok": true,
       "items_count": 25,
-      "duration_ms": 114,
+      "duration_ms": 57,
       "error": null,
-      "checked_at": "2026-12-30T06:14:43Z"
+      "checked_at": "2026-12-30T14:25:54Z"
     },
     {
       "source_id": "v2ex_free",
@@ -136,9 +136,9 @@
       "source_type": "rss",
       "ok": true,
       "items_count": 25,
-      "duration_ms": 199,
+      "duration_ms": 123,
       "error": null,
-      "checked_at": "2026-12-30T06:14:43Z"
+      "checked_at": "2026-12-30T14:25:54Z"
     },
     {
       "source_id": "tg_superbuffg",
@@ -146,9 +146,9 @@
       "source_type": "social_plugin",
       "ok": true,
       "items_count": 15,
-      "duration_ms": 588,
+      "duration_ms": 476,
       "error": null,
-      "checked_at": "2026-12-30T06:15:58Z"
+      "checked_at": "2026-12-30T14:27:19Z"
     },
     {
       "source_id": "vw_aliyun_bailian",
@@ -156,9 +156,9 @@
       "source_type": "vendor_watch",
       "ok": true,
       "items_count": 0,
-      "duration_ms": 668,
+      "duration_ms": 1008,
       "error": null,
-      "checked_at": "2026-12-30T06:14:55Z"
+      "checked_at": "2026-12-30T14:26:19Z"
     },
     {
       "source_id": "vw_aliyun_university",
@@ -166,9 +166,9 @@
       "source_type": "vendor_watch",
       "ok": true,
       "items_count": 0,
-      "duration_ms": 521,
+      "duration_ms": 346,
       "error": null,
-      "checked_at": "2026-12-30T06:14:54Z"
+      "checked_at": "2026-12-30T14:26:18Z"
     },
     {
       "source_id": "vw_baidu_qianfan",
@@ -176,9 +176,9 @@
       "source_type": "vendor_watch",
       "ok": true,
       "items_count": 0,
-      "duration_ms": 1941,
+      "duration_ms": 4461,
       "error": null,
-      "checked_at": "2026-12-30T06:15:57Z"
+      "checked_at": "2026-12-30T14:27:19Z"
     },
     {
       "source_id": "vw_google_gemini_students",
@@ -186,9 +186,9 @@
       "source_type": "vendor_watch",
       "ok": true,
       "items_count": 0,
-      "duration_ms": 332,
+      "duration_ms": 211,
       "error": null,
-      "checked_at": "2026-12-30T06:15:24Z"
+      "checked_at": "2026-12-30T14:26:47Z"
     },
     {
       "source_id": "vw_google_one_student",
@@ -196,9 +196,9 @@
       "source_type": "vendor_watch",
       "ok": true,
       "items_count": 1,
-      "duration_ms": 743,
+      "duration_ms": 1007,
       "error": null,
-      "checked_at": "2026-12-30T06:15:24Z"
+      "checked_at": "2026-12-30T14:26:48Z"
     },
     {
       "source_id": "vw_siliconflow",
@@ -206,9 +206,9 @@
       "source_type": "vendor_watch",
       "ok": true,
       "items_count": 1,
-      "duration_ms": 23294,
+      "duration_ms": 18064,
       "error": null,
-      "checked_at": "2026-12-30T06:15:55Z"
+      "checked_at": "2026-12-30T14:27:14Z"
     },
     {
       "source_id": "vw_tencent_campus",
@@ -216,9 +216,9 @@
       "source_type": "vendor_watch",
       "ok": true,
       "items_count": 1,
-      "duration_ms": 14357,
+      "duration_ms": 13176,
       "error": null,
-      "checked_at": "2026-12-30T06:15:09Z"
+      "checked_at": "2026-12-30T14:26:32Z"
     },
     {
       "source_id": "vw_tencent_free",
@@ -226,9 +226,9 @@
       "source_type": "vendor_watch",
       "ok": true,
       "items_count": 0,
-      "duration_ms": 13904,
+      "duration_ms": 14204,
       "error": null,
-      "checked_at": "2026-12-30T06:15:23Z"
+      "checked_at": "2026-12-30T14:26:47Z"
     },
     {
       "source_id": "vw_volcengine_ark",
@@ -236,9 +236,9 @@
       "source_type": "vendor_watch",
       "ok": true,
       "items_count": 0,
-      "duration_ms": 1844,
+      "duration_ms": 1321,
       "error": null,
-      "checked_at": "2026-12-30T06:15:26Z"
+      "checked_at": "2026-12-30T14:26:49Z"
     },
     {
       "source_id": "vw_zhipu_bigmodel",
@@ -246,129 +246,129 @@
       "source_type": "vendor_watch",
       "ok": true,
       "items_count": 0,
-      "duration_ms": 5697,
+      "duration_ms": 7019,
       "error": null,
-      "checked_at": "2026-12-30T06:15:32Z"
+      "checked_at": "2026-12-30T14:26:56Z"
     },
     {
       "source_id": "yt_ai_jason",
       "source_name": "YouTube · AI Jason",
       "source_type": "youtube",
-      "ok": false,
-      "items_count": 0,
-      "duration_ms": 124,
-      "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCrXSVX9a1mj8l0CMLwKgMVw'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-      "checked_at": "2026-12-30T06:14:53Z"
+      "ok": true,
+      "items_count": 5,
+      "duration_ms": 18,
+      "error": null,
+      "checked_at": "2026-12-30T14:26:17Z"
     },
     {
       "source_id": "yt_bulianglin",
       "source_name": "YouTube · 不良林",
       "source_type": "youtube",
-      "ok": false,
-      "items_count": 0,
-      "duration_ms": 3209,
-      "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCbCCUH8S3yhlm7__rhxR2QQ'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-      "checked_at": "2026-12-30T06:14:52Z"
+      "ok": true,
+      "items_count": 5,
+      "duration_ms": 465,
+      "error": null,
+      "checked_at": "2026-12-30T14:26:17Z"
     },
     {
       "source_id": "yt_cole_medin",
       "source_name": "YouTube · Cole Medin",
       "source_type": "youtube",
-      "ok": false,
-      "items_count": 0,
-      "duration_ms": 451,
-      "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCMwVTLZIRRUyyVrkjDpn4pA'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-      "checked_at": "2026-12-30T06:14:54Z"
+      "ok": true,
+      "items_count": 5,
+      "duration_ms": 301,
+      "error": null,
+      "checked_at": "2026-12-30T14:26:18Z"
     },
     {
       "source_id": "yt_fireship",
       "source_name": "YouTube · Fireship",
       "source_type": "youtube",
-      "ok": false,
-      "items_count": 0,
-      "duration_ms": 273,
-      "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCsBjURrPoezykLs9EqgamOA'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-      "checked_at": "2026-12-30T06:14:54Z"
+      "ok": true,
+      "items_count": 5,
+      "duration_ms": 16,
+      "error": null,
+      "checked_at": "2026-12-30T14:26:18Z"
     },
     {
       "source_id": "yt_kejigongxiang",
       "source_name": "YouTube · 科技共享",
       "source_type": "youtube",
-      "ok": false,
-      "items_count": 0,
-      "duration_ms": 53,
-      "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCgV1t5fHFvAVPyprEWvuIzg'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-      "checked_at": "2026-12-30T06:14:47Z"
+      "ok": true,
+      "items_count": 5,
+      "duration_ms": 3437,
+      "error": null,
+      "checked_at": "2026-12-30T14:26:04Z"
     },
     {
       "source_id": "yt_kobatalk",
       "source_name": "YouTube · 可波AI白話",
       "source_type": "youtube",
-      "ok": false,
-      "items_count": 0,
-      "duration_ms": 438,
-      "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UClPRwe212FglaJepsIgURWg'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-      "checked_at": "2026-12-30T06:14:48Z"
+      "ok": true,
+      "items_count": 5,
+      "duration_ms": 3821,
+      "error": null,
+      "checked_at": "2026-12-30T14:26:16Z"
     },
     {
       "source_id": "yt_lingdujieshuo",
       "source_name": "YouTube · 零度解说",
       "source_type": "youtube",
-      "ok": false,
-      "items_count": 0,
-      "duration_ms": 307,
-      "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCvijahEyGtvMpmMHBu4FS2w'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-      "checked_at": "2026-12-30T06:14:47Z"
+      "ok": true,
+      "items_count": 5,
+      "duration_ms": 3674,
+      "error": null,
+      "checked_at": "2026-12-30T14:26:01Z"
     },
     {
       "source_id": "yt_matthew_berman",
       "source_name": "YouTube · Matthew Berman",
       "source_type": "youtube",
-      "ok": false,
-      "items_count": 0,
-      "duration_ms": 228,
-      "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCawZsQWqfGSbCI5yjkdVkTA'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-      "checked_at": "2026-12-30T06:14:52Z"
+      "ok": true,
+      "items_count": 5,
+      "duration_ms": 19,
+      "error": null,
+      "checked_at": "2026-12-30T14:26:17Z"
     },
     {
       "source_id": "yt_nico_growthz",
       "source_name": "YouTube · Nico投资有道",
       "source_type": "youtube",
-      "ok": false,
-      "items_count": 0,
-      "duration_ms": 339,
-      "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCBnYeOU4OILScQKxOd3QVsA'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-      "checked_at": "2026-12-30T06:14:48Z"
+      "ok": true,
+      "items_count": 5,
+      "duration_ms": 4223,
+      "error": null,
+      "checked_at": "2026-12-30T14:26:12Z"
     },
     {
       "source_id": "yt_porter_tech",
       "source_name": "YouTube · Porter科技迷",
       "source_type": "youtube",
-      "ok": false,
-      "items_count": 0,
-      "duration_ms": 438,
-      "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UC5CbsIVaRbHX2ltyG9sDKlQ'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-      "checked_at": "2026-12-30T06:14:48Z"
+      "ok": true,
+      "items_count": 5,
+      "duration_ms": 3930,
+      "error": null,
+      "checked_at": "2026-12-30T14:26:08Z"
     },
     {
       "source_id": "yt_storyteller_fan",
       "source_name": "YouTube · 老范讲故事",
       "source_type": "youtube",
-      "ok": false,
-      "items_count": 0,
-      "duration_ms": 580,
-      "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UCUGLhcs3-3y_yhZZsgRzrzw'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-      "checked_at": "2026-12-30T06:14:52Z"
+      "ok": true,
+      "items_count": 5,
+      "duration_ms": 494,
+      "error": null,
+      "checked_at": "2026-12-30T14:26:17Z"
     },
     {
       "source_id": "yt_worldofai",
       "source_name": "YouTube · WorldofAI",
       "source_type": "youtube",
-      "ok": false,
-      "items_count": 0,
-      "duration_ms": 563,
-      "error": "HTTPStatusError: Server error '503 Service Unavailable' for url 'https://www.youtube.com/feeds/videos.xml?channel_id=UC2WmuBuFq6gL08QYG-JjXKw'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-      "checked_at": "2026-12-30T06:14:53Z"
+      "ok": true,
+      "items_count": 5,
+      "duration_ms": 430,
+      "error": null,
+      "checked_at": "2026-12-30T14:26:17Z"
     }
   ]
 }
