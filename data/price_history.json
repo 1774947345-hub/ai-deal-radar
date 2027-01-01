@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:45:06Z",
+  "generated_at": "2027-01-01T12:47:48Z",
   "official_regions": [
     {
       "product_key": "lowb:cursor_unspecified:CN",
@@ -357,7 +357,7 @@
           "cny": 1.5
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 1.5
         }
       ]
@@ -372,10 +372,10 @@
       "region_label": "OpenAI / Codex 点数与额度包",
       "currency_code": "CNY",
       "source_url": "https://lowb.cc/products/01MA604ZF3X6EK0Z30GPMTH65P",
-      "latest_cny": 20.33,
-      "latest_local": 20.33,
-      "us_cny_price": 170.4,
-      "discount_pct": 88.1,
+      "latest_cny": 4.95,
+      "latest_local": 4.95,
+      "us_cny_price": 170.25,
+      "discount_pct": 97.1,
       "min_cny": 5.45,
       "max_cny": 5.45,
       "points": [
@@ -396,8 +396,8 @@
           "cny": 20.33
         },
         {
-          "date": "2027-01-01T02:43:34Z",
-          "cny": 20.33
+          "date": "2027-01-01T12:45:11Z",
+          "cny": 4.95
         }
       ]
     },
@@ -435,7 +435,7 @@
           "cny": 5.5
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 5.5
         }
       ]
@@ -450,10 +450,10 @@
       "region_label": "OpenAI / ChatGPT Plus 免费",
       "currency_code": "CNY",
       "source_url": "https://lowb.cc/products/01M9Z4MFWZ9AGV5RCJ2VV2KTC3",
-      "latest_cny": 3.91,
-      "latest_local": 3.91,
+      "latest_cny": 7.2,
+      "latest_local": 7.2,
       "us_cny_price": 36.3,
-      "discount_pct": 89.2,
+      "discount_pct": 80.2,
       "min_cny": 7.35,
       "max_cny": 7.35,
       "points": [
@@ -474,8 +474,8 @@
           "cny": 6.6
         },
         {
-          "date": "2027-01-01T02:43:34Z",
-          "cny": 3.91
+          "date": "2027-01-01T12:45:11Z",
+          "cny": 7.2
         }
       ]
     },
@@ -491,8 +491,8 @@
       "source_url": "https://lowb.cc/products/01MAC86XTFQX1ZH2T4MK1PYZ38",
       "latest_cny": 8.8,
       "latest_local": 8.8,
-      "us_cny_price": 150.0,
-      "discount_pct": 94.1,
+      "us_cny_price": 165.0,
+      "discount_pct": 94.7,
       "min_cny": 8.8,
       "max_cny": 8.8,
       "points": [
@@ -513,7 +513,7 @@
           "cny": 8.8
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 8.8
         }
       ]
@@ -552,7 +552,7 @@
           "cny": 1.35
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 1.35
         }
       ]
@@ -591,7 +591,7 @@
           "cny": 9.9
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 9.9
         }
       ]
@@ -608,8 +608,8 @@
       "source_url": "https://lowb.cc/products/01M9YHT1E71Z84B35266WZMHV4",
       "latest_cny": 9.49,
       "latest_local": 9.49,
-      "us_cny_price": 42.7,
-      "discount_pct": 77.8,
+      "us_cny_price": 42.85,
+      "discount_pct": 77.9,
       "min_cny": 11.01,
       "max_cny": 11.01,
       "points": [
@@ -630,7 +630,7 @@
           "cny": 9.49
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 9.49
         }
       ]
@@ -647,7 +647,7 @@
       "source_url": "https://lowb.cc/products/01MA5S4F92QZ6SRG99EC6GEYW5",
       "latest_cny": 12.0,
       "latest_local": 12.0,
-      "us_cny_price": 1166.0,
+      "us_cny_price": 1163.74,
       "discount_pct": 99.0,
       "min_cny": 12.0,
       "max_cny": 12.0,
@@ -669,7 +669,7 @@
           "cny": 12.0
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 12.0
         }
       ]
@@ -684,10 +684,10 @@
       "region_label": "OpenAI / ChatGPT Go",
       "currency_code": "CNY",
       "source_url": "https://lowb.cc/products/01MAQXGD1C87MZXFZ6NM92FKPK",
-      "latest_cny": 11.0,
-      "latest_local": 11.0,
-      "us_cny_price": 37.95,
-      "discount_pct": 71.0,
+      "latest_cny": 15.14,
+      "latest_local": 15.14,
+      "us_cny_price": 37.8,
+      "discount_pct": 59.9,
       "min_cny": 15.2,
       "max_cny": 15.2,
       "points": [
@@ -708,8 +708,8 @@
           "cny": 11.0
         },
         {
-          "date": "2027-01-01T02:43:34Z",
-          "cny": 11.0
+          "date": "2027-01-01T12:45:11Z",
+          "cny": 15.14
         }
       ]
     }
@@ -727,8 +727,8 @@
       "source_url": "https://lowb.cc/products/01KZXF69CR6BCQB0NFBDX3ZDF7",
       "latest_cny": 1.0,
       "latest_local": 1.0,
-      "us_cny_price": 14.5,
-      "discount_pct": 93.1,
+      "us_cny_price": 14.3,
+      "discount_pct": 93.0,
       "min_cny": 1.0,
       "max_cny": 1.0,
       "points": [
@@ -745,7 +745,7 @@
           "cny": 1.0
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 1.0
         }
       ]
@@ -780,7 +780,7 @@
           "cny": 1.1
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 1.1
         }
       ]
@@ -819,7 +819,7 @@
           "cny": 1.35
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 1.35
         }
       ]
@@ -858,47 +858,8 @@
           "cny": 1.5
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 1.5
-        }
-      ]
-    },
-    {
-      "product_key": "lowb:openai_chatgpt_plus_trial:CN",
-      "source_id": "lowb_market_api",
-      "channel": "card_shop",
-      "app_slug": "chatgpt",
-      "plan_slug": "openai_chatgpt_plus_trial",
-      "region_code": "CN",
-      "region_label": "OpenAI / ChatGPT Plus 免费",
-      "currency_code": "CNY",
-      "source_url": "https://lowb.cc/products/01MB6ZBMKYG1YMZCMNBK2T5GQH",
-      "latest_cny": 3.91,
-      "latest_local": 3.91,
-      "us_cny_price": 36.3,
-      "discount_pct": 89.2,
-      "min_cny": 3.91,
-      "max_cny": 6.6,
-      "points": [
-        {
-          "date": "2026-12-29T12:20:45Z",
-          "cny": 7.35
-        },
-        {
-          "date": "2026-12-29T23:33:00Z",
-          "cny": 5.25
-        },
-        {
-          "date": "2026-12-30T22:03:57Z",
-          "cny": 5.25
-        },
-        {
-          "date": "2026-12-31T20:55:30Z",
-          "cny": 6.6
-        },
-        {
-          "date": "2027-01-01T02:43:34Z",
-          "cny": 3.91
         }
       ]
     },
@@ -911,12 +872,12 @@
       "region_code": "CN",
       "region_label": "OpenAI / Codex 点数与额度包",
       "currency_code": "CNY",
-      "source_url": "https://lowb.cc/products/01MB3FXHXEQEMQET04K3S0W3AQ",
-      "latest_cny": 20.33,
-      "latest_local": 20.33,
-      "us_cny_price": 170.4,
-      "discount_pct": 88.1,
-      "min_cny": 5.45,
+      "source_url": "https://lowb.cc/products/01MB88RZN9X5X28HSVWQTY2SYD",
+      "latest_cny": 4.95,
+      "latest_local": 4.95,
+      "us_cny_price": 170.25,
+      "discount_pct": 97.1,
+      "min_cny": 4.95,
       "max_cny": 20.44,
       "points": [
         {
@@ -936,8 +897,47 @@
           "cny": 20.33
         },
         {
-          "date": "2027-01-01T02:43:34Z",
-          "cny": 20.33
+          "date": "2027-01-01T12:45:11Z",
+          "cny": 4.95
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_chatgpt_plus_trial:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_chatgpt_plus_trial",
+      "region_code": "CN",
+      "region_label": "OpenAI / ChatGPT Plus 免费",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MA5S4HV1DBXWFEXVJMZHEAAJ",
+      "latest_cny": 7.2,
+      "latest_local": 7.2,
+      "us_cny_price": 36.3,
+      "discount_pct": 80.2,
+      "min_cny": 5.25,
+      "max_cny": 7.2,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 7.35
+        },
+        {
+          "date": "2026-12-29T23:33:00Z",
+          "cny": 5.25
+        },
+        {
+          "date": "2026-12-30T22:03:57Z",
+          "cny": 5.25
+        },
+        {
+          "date": "2026-12-31T20:55:30Z",
+          "cny": 6.6
+        },
+        {
+          "date": "2027-01-01T12:45:11Z",
+          "cny": 7.2
         }
       ]
     },
@@ -975,7 +975,7 @@
           "cny": 5.5
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 5.5
         }
       ]
@@ -992,8 +992,8 @@
       "source_url": "https://lowb.cc/products/01MAC86XTFQX1ZH2T4MK1PYZ38",
       "latest_cny": 8.8,
       "latest_local": 8.8,
-      "us_cny_price": 150.0,
-      "discount_pct": 94.1,
+      "us_cny_price": 165.0,
+      "discount_pct": 94.7,
       "min_cny": 8.8,
       "max_cny": 8.8,
       "points": [
@@ -1014,7 +1014,7 @@
           "cny": 8.8
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 8.8
         }
       ]
@@ -1031,8 +1031,8 @@
       "source_url": "https://lowb.cc/products/01M9YHT1ECJ9Y7TK0WC9GWG07V",
       "latest_cny": 9.49,
       "latest_local": 9.49,
-      "us_cny_price": 42.7,
-      "discount_pct": 77.8,
+      "us_cny_price": 42.85,
+      "discount_pct": 77.9,
       "min_cny": 9.49,
       "max_cny": 10.49,
       "points": [
@@ -1053,7 +1053,7 @@
           "cny": 9.49
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 9.49
         }
       ]
@@ -1092,7 +1092,7 @@
           "cny": 9.9
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 9.9
         }
       ]
@@ -1106,13 +1106,13 @@
       "region_code": "CN",
       "region_label": "OpenAI / ChatGPT Go",
       "currency_code": "CNY",
-      "source_url": "https://lowb.cc/products/01M9WCTH9VGRZ96WJ62X90V8H0",
-      "latest_cny": 11.0,
-      "latest_local": 11.0,
-      "us_cny_price": 37.95,
-      "discount_pct": 71.0,
+      "source_url": "https://lowb.cc/products/01MAQXGD1C87MZXFZ6NM92FKPK",
+      "latest_cny": 15.14,
+      "latest_local": 15.14,
+      "us_cny_price": 37.8,
+      "discount_pct": 59.9,
       "min_cny": 11.0,
-      "max_cny": 11.0,
+      "max_cny": 15.14,
       "points": [
         {
           "date": "2026-12-29T12:20:45Z",
@@ -1131,8 +1131,8 @@
           "cny": 11.0
         },
         {
-          "date": "2027-01-01T02:43:34Z",
-          "cny": 11.0
+          "date": "2027-01-01T12:45:11Z",
+          "cny": 15.14
         }
       ]
     },
@@ -1148,7 +1148,7 @@
       "source_url": "https://lowb.cc/products/01MA5S4F92QZ6SRG99EC6GEYW5",
       "latest_cny": 12.0,
       "latest_local": 12.0,
-      "us_cny_price": 1166.0,
+      "us_cny_price": 1163.74,
       "discount_pct": 99.0,
       "min_cny": 12.0,
       "max_cny": 12.0,
@@ -1170,7 +1170,7 @@
           "cny": 12.0
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 12.0
         }
       ]
@@ -1187,8 +1187,8 @@
       "source_url": "https://lowb.cc/products/01MB1KNQ5X11HQTFBV0NEY09RX",
       "latest_cny": 22.04,
       "latest_local": 22.04,
-      "us_cny_price": 40.68,
-      "discount_pct": 45.8,
+      "us_cny_price": 42.84,
+      "discount_pct": 48.6,
       "min_cny": 21.47,
       "max_cny": 24.66,
       "points": [
@@ -1209,7 +1209,7 @@
           "cny": 22.04
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 22.04
         }
       ]
@@ -1248,7 +1248,7 @@
           "cny": 30.22
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 30.22
         }
       ]
@@ -1265,8 +1265,8 @@
       "source_url": "https://lowb.cc/products/01MAYCA9ESE64477T0RCDRBZNN",
       "latest_cny": 32.9,
       "latest_local": 32.9,
-      "us_cny_price": 241.5,
-      "discount_pct": 86.4,
+      "us_cny_price": 240.84,
+      "discount_pct": 86.3,
       "min_cny": 32.9,
       "max_cny": 32.9,
       "points": [
@@ -1287,8 +1287,47 @@
           "cny": 32.9
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 32.9
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:gemini_ultra_20x:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "gemini",
+      "plan_slug": "gemini_ultra_20x",
+      "region_code": "CN",
+      "region_label": "Google / Gemini Ultra 20",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MB0QZ76EP2547P4GM5AWP6GD",
+      "latest_cny": 40.0,
+      "latest_local": 40.0,
+      "us_cny_price": 1463.0,
+      "discount_pct": 97.3,
+      "min_cny": 40.0,
+      "max_cny": 150.0,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 150.0
+        },
+        {
+          "date": "2026-12-29T23:33:00Z",
+          "cny": 150.0
+        },
+        {
+          "date": "2026-12-30T22:03:57Z",
+          "cny": 150.0
+        },
+        {
+          "date": "2026-12-31T20:55:30Z",
+          "cny": 147.0
+        },
+        {
+          "date": "2027-01-01T12:45:11Z",
+          "cny": 40.0
         }
       ]
     },
@@ -1304,7 +1343,7 @@
       "source_url": "https://lowb.cc/products/01MAFT0M6AW49Y1PYHYM2JQ72N",
       "latest_cny": 48.0,
       "latest_local": 48.0,
-      "us_cny_price": 1470.0,
+      "us_cny_price": 1460.5,
       "discount_pct": 96.7,
       "min_cny": 48.0,
       "max_cny": 68.0,
@@ -1326,7 +1365,7 @@
           "cny": 48.0
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 48.0
         }
       ]
@@ -1343,7 +1382,7 @@
       "source_url": "https://lowb.cc/products/01M9YEZ0X5BH7SS9RHA0RHQGZD",
       "latest_cny": 50.0,
       "latest_local": 50.0,
-      "us_cny_price": 769.46,
+      "us_cny_price": 765.0,
       "discount_pct": 93.5,
       "min_cny": 50.0,
       "max_cny": 50.0,
@@ -1365,7 +1404,7 @@
           "cny": 50.0
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 50.0
         }
       ]
@@ -1379,13 +1418,13 @@
       "region_code": "CN",
       "region_label": "OpenAI / ChatGPT Pro 5X",
       "currency_code": "CNY",
-      "source_url": "https://lowb.cc/products/01M9WCTNBJ0CMSJZHWWQD7WN5V",
-      "latest_cny": 88.0,
-      "latest_local": 88.0,
-      "us_cny_price": 687.5,
-      "discount_pct": 87.2,
+      "source_url": "https://lowb.cc/products/01MA8P0H1GKVS2DW3ZQZ3GKPNC",
+      "latest_cny": 185.04,
+      "latest_local": 185.04,
+      "us_cny_price": 685.0,
+      "discount_pct": 73.0,
       "min_cny": 88.0,
-      "max_cny": 88.0,
+      "max_cny": 185.04,
       "points": [
         {
           "date": "2026-12-29T12:20:45Z",
@@ -1404,8 +1443,8 @@
           "cny": 88.0
         },
         {
-          "date": "2027-01-01T02:43:34Z",
-          "cny": 88.0
+          "date": "2027-01-01T12:45:11Z",
+          "cny": 185.04
         }
       ]
     },
@@ -1421,7 +1460,7 @@
       "source_url": "https://lowb.cc/products/01MAC89E7JV73CCE6X4K7Q0739",
       "latest_cny": 100.0,
       "latest_local": 100.0,
-      "us_cny_price": 1025.0,
+      "us_cny_price": 1025.25,
       "discount_pct": 90.2,
       "min_cny": 100.0,
       "max_cny": 100.0,
@@ -1443,7 +1482,7 @@
           "cny": 100.0
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 100.0
         }
       ]
@@ -1460,8 +1499,8 @@
       "source_url": "https://lowb.cc/products/01MA900J1JR5TY05JGCZJ8PD23",
       "latest_cny": 115.75,
       "latest_local": 115.75,
-      "us_cny_price": 1300.0,
-      "discount_pct": 91.1,
+      "us_cny_price": 1417.5,
+      "discount_pct": 91.8,
       "min_cny": 115.75,
       "max_cny": 121.0,
       "points": [
@@ -1482,47 +1521,8 @@
           "cny": 115.75
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 115.75
-        }
-      ]
-    },
-    {
-      "product_key": "lowb:gemini_ultra_20x:CN",
-      "source_id": "lowb_market_api",
-      "channel": "card_shop",
-      "app_slug": "gemini",
-      "plan_slug": "gemini_ultra_20x",
-      "region_code": "CN",
-      "region_label": "Google / Gemini Ultra 20",
-      "currency_code": "CNY",
-      "source_url": "https://lowb.cc/products/01MB55MZBCF36V1PCZVQ546BQN",
-      "latest_cny": 147.0,
-      "latest_local": 147.0,
-      "us_cny_price": 1470.0,
-      "discount_pct": 90.0,
-      "min_cny": 147.0,
-      "max_cny": 150.0,
-      "points": [
-        {
-          "date": "2026-12-29T12:20:45Z",
-          "cny": 150.0
-        },
-        {
-          "date": "2026-12-29T23:33:00Z",
-          "cny": 150.0
-        },
-        {
-          "date": "2026-12-30T22:03:57Z",
-          "cny": 150.0
-        },
-        {
-          "date": "2026-12-31T20:55:30Z",
-          "cny": 147.0
-        },
-        {
-          "date": "2027-01-01T02:43:34Z",
-          "cny": 147.0
         }
       ]
     },
@@ -1560,7 +1560,7 @@
           "cny": 170.0
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 170.0
         }
       ]
@@ -1574,11 +1574,11 @@
       "region_code": "CN",
       "region_label": "Google / Gemini Ultra 5X",
       "currency_code": "CNY",
-      "source_url": "https://lowb.cc/products/01MB5Y26AWPBYZ7NDH6MY4M3ZG",
-      "latest_cny": 195.0,
-      "latest_local": 195.0,
-      "us_cny_price": 734.4,
-      "discount_pct": 73.4,
+      "source_url": "https://lowb.cc/products/01MB88ZWG9T56Z99GTM2QD1YF7",
+      "latest_cny": 200.46,
+      "latest_local": 200.46,
+      "us_cny_price": 735.0,
+      "discount_pct": 72.7,
       "min_cny": 195.0,
       "max_cny": 200.46,
       "points": [
@@ -1599,8 +1599,8 @@
           "cny": 195.0
         },
         {
-          "date": "2027-01-01T02:43:34Z",
-          "cny": 195.0
+          "date": "2027-01-01T12:45:11Z",
+          "cny": 200.46
         }
       ]
     },
@@ -1638,7 +1638,7 @@
           "cny": 316.94
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 316.94
         }
       ]
@@ -2001,7 +2001,7 @@
           "cny": 1.5
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 1.5
         }
       ]
@@ -2016,10 +2016,10 @@
       "region_label": "OpenAI / Codex 点数与额度包",
       "currency_code": "CNY",
       "source_url": "https://lowb.cc/products/01MA604ZF3X6EK0Z30GPMTH65P",
-      "latest_cny": 20.33,
-      "latest_local": 20.33,
-      "us_cny_price": 170.4,
-      "discount_pct": 88.1,
+      "latest_cny": 4.95,
+      "latest_local": 4.95,
+      "us_cny_price": 170.25,
+      "discount_pct": 97.1,
       "min_cny": 5.45,
       "max_cny": 5.45,
       "points": [
@@ -2040,8 +2040,8 @@
           "cny": 20.33
         },
         {
-          "date": "2027-01-01T02:43:34Z",
-          "cny": 20.33
+          "date": "2027-01-01T12:45:11Z",
+          "cny": 4.95
         }
       ]
     },
@@ -2079,7 +2079,7 @@
           "cny": 5.5
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 5.5
         }
       ]
@@ -2094,10 +2094,10 @@
       "region_label": "OpenAI / ChatGPT Plus 免费",
       "currency_code": "CNY",
       "source_url": "https://lowb.cc/products/01M9Z4MFWZ9AGV5RCJ2VV2KTC3",
-      "latest_cny": 3.91,
-      "latest_local": 3.91,
+      "latest_cny": 7.2,
+      "latest_local": 7.2,
       "us_cny_price": 36.3,
-      "discount_pct": 89.2,
+      "discount_pct": 80.2,
       "min_cny": 7.35,
       "max_cny": 7.35,
       "points": [
@@ -2118,8 +2118,8 @@
           "cny": 6.6
         },
         {
-          "date": "2027-01-01T02:43:34Z",
-          "cny": 3.91
+          "date": "2027-01-01T12:45:11Z",
+          "cny": 7.2
         }
       ]
     },
@@ -2135,8 +2135,8 @@
       "source_url": "https://lowb.cc/products/01MAC86XTFQX1ZH2T4MK1PYZ38",
       "latest_cny": 8.8,
       "latest_local": 8.8,
-      "us_cny_price": 150.0,
-      "discount_pct": 94.1,
+      "us_cny_price": 165.0,
+      "discount_pct": 94.7,
       "min_cny": 8.8,
       "max_cny": 8.8,
       "points": [
@@ -2157,7 +2157,7 @@
           "cny": 8.8
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 8.8
         }
       ]
@@ -2196,7 +2196,7 @@
           "cny": 1.35
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 1.35
         }
       ]
@@ -2235,7 +2235,7 @@
           "cny": 9.9
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 9.9
         }
       ]
@@ -2252,8 +2252,8 @@
       "source_url": "https://lowb.cc/products/01M9YHT1E71Z84B35266WZMHV4",
       "latest_cny": 9.49,
       "latest_local": 9.49,
-      "us_cny_price": 42.7,
-      "discount_pct": 77.8,
+      "us_cny_price": 42.85,
+      "discount_pct": 77.9,
       "min_cny": 11.01,
       "max_cny": 11.01,
       "points": [
@@ -2274,7 +2274,7 @@
           "cny": 9.49
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 9.49
         }
       ]
@@ -2291,7 +2291,7 @@
       "source_url": "https://lowb.cc/products/01MA5S4F92QZ6SRG99EC6GEYW5",
       "latest_cny": 12.0,
       "latest_local": 12.0,
-      "us_cny_price": 1166.0,
+      "us_cny_price": 1163.74,
       "discount_pct": 99.0,
       "min_cny": 12.0,
       "max_cny": 12.0,
@@ -2313,7 +2313,7 @@
           "cny": 12.0
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 12.0
         }
       ]
@@ -2328,10 +2328,10 @@
       "region_label": "OpenAI / ChatGPT Go",
       "currency_code": "CNY",
       "source_url": "https://lowb.cc/products/01MAQXGD1C87MZXFZ6NM92FKPK",
-      "latest_cny": 11.0,
-      "latest_local": 11.0,
-      "us_cny_price": 37.95,
-      "discount_pct": 71.0,
+      "latest_cny": 15.14,
+      "latest_local": 15.14,
+      "us_cny_price": 37.8,
+      "discount_pct": 59.9,
       "min_cny": 15.2,
       "max_cny": 15.2,
       "points": [
@@ -2352,8 +2352,8 @@
           "cny": 11.0
         },
         {
-          "date": "2027-01-01T02:43:34Z",
-          "cny": 11.0
+          "date": "2027-01-01T12:45:11Z",
+          "cny": 15.14
         }
       ]
     },
@@ -2369,8 +2369,8 @@
       "source_url": "https://lowb.cc/products/01KZXF69CR6BCQB0NFBDX3ZDF7",
       "latest_cny": 1.0,
       "latest_local": 1.0,
-      "us_cny_price": 14.5,
-      "discount_pct": 93.1,
+      "us_cny_price": 14.3,
+      "discount_pct": 93.0,
       "min_cny": 1.0,
       "max_cny": 1.0,
       "points": [
@@ -2387,7 +2387,7 @@
           "cny": 1.0
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 1.0
         }
       ]
@@ -2422,7 +2422,7 @@
           "cny": 1.1
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 1.1
         }
       ]
@@ -2461,7 +2461,7 @@
           "cny": 1.35
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 1.35
         }
       ]
@@ -2500,47 +2500,8 @@
           "cny": 1.5
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 1.5
-        }
-      ]
-    },
-    {
-      "product_key": "lowb:openai_chatgpt_plus_trial:CN",
-      "source_id": "lowb_market_api",
-      "channel": "card_shop",
-      "app_slug": "chatgpt",
-      "plan_slug": "openai_chatgpt_plus_trial",
-      "region_code": "CN",
-      "region_label": "OpenAI / ChatGPT Plus 免费",
-      "currency_code": "CNY",
-      "source_url": "https://lowb.cc/products/01MB6ZBMKYG1YMZCMNBK2T5GQH",
-      "latest_cny": 3.91,
-      "latest_local": 3.91,
-      "us_cny_price": 36.3,
-      "discount_pct": 89.2,
-      "min_cny": 3.91,
-      "max_cny": 6.6,
-      "points": [
-        {
-          "date": "2026-12-29T12:20:45Z",
-          "cny": 7.35
-        },
-        {
-          "date": "2026-12-29T23:33:00Z",
-          "cny": 5.25
-        },
-        {
-          "date": "2026-12-30T22:03:57Z",
-          "cny": 5.25
-        },
-        {
-          "date": "2026-12-31T20:55:30Z",
-          "cny": 6.6
-        },
-        {
-          "date": "2027-01-01T02:43:34Z",
-          "cny": 3.91
         }
       ]
     },
@@ -2553,12 +2514,12 @@
       "region_code": "CN",
       "region_label": "OpenAI / Codex 点数与额度包",
       "currency_code": "CNY",
-      "source_url": "https://lowb.cc/products/01MB3FXHXEQEMQET04K3S0W3AQ",
-      "latest_cny": 20.33,
-      "latest_local": 20.33,
-      "us_cny_price": 170.4,
-      "discount_pct": 88.1,
-      "min_cny": 5.45,
+      "source_url": "https://lowb.cc/products/01MB88RZN9X5X28HSVWQTY2SYD",
+      "latest_cny": 4.95,
+      "latest_local": 4.95,
+      "us_cny_price": 170.25,
+      "discount_pct": 97.1,
+      "min_cny": 4.95,
       "max_cny": 20.44,
       "points": [
         {
@@ -2578,8 +2539,47 @@
           "cny": 20.33
         },
         {
-          "date": "2027-01-01T02:43:34Z",
-          "cny": 20.33
+          "date": "2027-01-01T12:45:11Z",
+          "cny": 4.95
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:openai_chatgpt_plus_trial:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "chatgpt",
+      "plan_slug": "openai_chatgpt_plus_trial",
+      "region_code": "CN",
+      "region_label": "OpenAI / ChatGPT Plus 免费",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MA5S4HV1DBXWFEXVJMZHEAAJ",
+      "latest_cny": 7.2,
+      "latest_local": 7.2,
+      "us_cny_price": 36.3,
+      "discount_pct": 80.2,
+      "min_cny": 5.25,
+      "max_cny": 7.2,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 7.35
+        },
+        {
+          "date": "2026-12-29T23:33:00Z",
+          "cny": 5.25
+        },
+        {
+          "date": "2026-12-30T22:03:57Z",
+          "cny": 5.25
+        },
+        {
+          "date": "2026-12-31T20:55:30Z",
+          "cny": 6.6
+        },
+        {
+          "date": "2027-01-01T12:45:11Z",
+          "cny": 7.2
         }
       ]
     },
@@ -2617,7 +2617,7 @@
           "cny": 5.5
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 5.5
         }
       ]
@@ -2634,8 +2634,8 @@
       "source_url": "https://lowb.cc/products/01MAC86XTFQX1ZH2T4MK1PYZ38",
       "latest_cny": 8.8,
       "latest_local": 8.8,
-      "us_cny_price": 150.0,
-      "discount_pct": 94.1,
+      "us_cny_price": 165.0,
+      "discount_pct": 94.7,
       "min_cny": 8.8,
       "max_cny": 8.8,
       "points": [
@@ -2656,7 +2656,7 @@
           "cny": 8.8
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 8.8
         }
       ]
@@ -2673,8 +2673,8 @@
       "source_url": "https://lowb.cc/products/01M9YHT1ECJ9Y7TK0WC9GWG07V",
       "latest_cny": 9.49,
       "latest_local": 9.49,
-      "us_cny_price": 42.7,
-      "discount_pct": 77.8,
+      "us_cny_price": 42.85,
+      "discount_pct": 77.9,
       "min_cny": 9.49,
       "max_cny": 10.49,
       "points": [
@@ -2695,7 +2695,7 @@
           "cny": 9.49
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 9.49
         }
       ]
@@ -2734,7 +2734,7 @@
           "cny": 9.9
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 9.9
         }
       ]
@@ -2748,13 +2748,13 @@
       "region_code": "CN",
       "region_label": "OpenAI / ChatGPT Go",
       "currency_code": "CNY",
-      "source_url": "https://lowb.cc/products/01M9WCTH9VGRZ96WJ62X90V8H0",
-      "latest_cny": 11.0,
-      "latest_local": 11.0,
-      "us_cny_price": 37.95,
-      "discount_pct": 71.0,
+      "source_url": "https://lowb.cc/products/01MAQXGD1C87MZXFZ6NM92FKPK",
+      "latest_cny": 15.14,
+      "latest_local": 15.14,
+      "us_cny_price": 37.8,
+      "discount_pct": 59.9,
       "min_cny": 11.0,
-      "max_cny": 11.0,
+      "max_cny": 15.14,
       "points": [
         {
           "date": "2026-12-29T12:20:45Z",
@@ -2773,8 +2773,8 @@
           "cny": 11.0
         },
         {
-          "date": "2027-01-01T02:43:34Z",
-          "cny": 11.0
+          "date": "2027-01-01T12:45:11Z",
+          "cny": 15.14
         }
       ]
     },
@@ -2790,7 +2790,7 @@
       "source_url": "https://lowb.cc/products/01MA5S4F92QZ6SRG99EC6GEYW5",
       "latest_cny": 12.0,
       "latest_local": 12.0,
-      "us_cny_price": 1166.0,
+      "us_cny_price": 1163.74,
       "discount_pct": 99.0,
       "min_cny": 12.0,
       "max_cny": 12.0,
@@ -2812,7 +2812,7 @@
           "cny": 12.0
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 12.0
         }
       ]
@@ -2829,8 +2829,8 @@
       "source_url": "https://lowb.cc/products/01MB1KNQ5X11HQTFBV0NEY09RX",
       "latest_cny": 22.04,
       "latest_local": 22.04,
-      "us_cny_price": 40.68,
-      "discount_pct": 45.8,
+      "us_cny_price": 42.84,
+      "discount_pct": 48.6,
       "min_cny": 21.47,
       "max_cny": 24.66,
       "points": [
@@ -2851,7 +2851,7 @@
           "cny": 22.04
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 22.04
         }
       ]
@@ -2890,7 +2890,7 @@
           "cny": 30.22
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 30.22
         }
       ]
@@ -2907,8 +2907,8 @@
       "source_url": "https://lowb.cc/products/01MAYCA9ESE64477T0RCDRBZNN",
       "latest_cny": 32.9,
       "latest_local": 32.9,
-      "us_cny_price": 241.5,
-      "discount_pct": 86.4,
+      "us_cny_price": 240.84,
+      "discount_pct": 86.3,
       "min_cny": 32.9,
       "max_cny": 32.9,
       "points": [
@@ -2929,8 +2929,47 @@
           "cny": 32.9
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 32.9
+        }
+      ]
+    },
+    {
+      "product_key": "lowb:gemini_ultra_20x:CN",
+      "source_id": "lowb_market_api",
+      "channel": "card_shop",
+      "app_slug": "gemini",
+      "plan_slug": "gemini_ultra_20x",
+      "region_code": "CN",
+      "region_label": "Google / Gemini Ultra 20",
+      "currency_code": "CNY",
+      "source_url": "https://lowb.cc/products/01MB0QZ76EP2547P4GM5AWP6GD",
+      "latest_cny": 40.0,
+      "latest_local": 40.0,
+      "us_cny_price": 1463.0,
+      "discount_pct": 97.3,
+      "min_cny": 40.0,
+      "max_cny": 150.0,
+      "points": [
+        {
+          "date": "2026-12-29T12:20:45Z",
+          "cny": 150.0
+        },
+        {
+          "date": "2026-12-29T23:33:00Z",
+          "cny": 150.0
+        },
+        {
+          "date": "2026-12-30T22:03:57Z",
+          "cny": 150.0
+        },
+        {
+          "date": "2026-12-31T20:55:30Z",
+          "cny": 147.0
+        },
+        {
+          "date": "2027-01-01T12:45:11Z",
+          "cny": 40.0
         }
       ]
     },
@@ -2946,7 +2985,7 @@
       "source_url": "https://lowb.cc/products/01MAFT0M6AW49Y1PYHYM2JQ72N",
       "latest_cny": 48.0,
       "latest_local": 48.0,
-      "us_cny_price": 1470.0,
+      "us_cny_price": 1460.5,
       "discount_pct": 96.7,
       "min_cny": 48.0,
       "max_cny": 68.0,
@@ -2968,7 +3007,7 @@
           "cny": 48.0
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 48.0
         }
       ]
@@ -2985,7 +3024,7 @@
       "source_url": "https://lowb.cc/products/01M9YEZ0X5BH7SS9RHA0RHQGZD",
       "latest_cny": 50.0,
       "latest_local": 50.0,
-      "us_cny_price": 769.46,
+      "us_cny_price": 765.0,
       "discount_pct": 93.5,
       "min_cny": 50.0,
       "max_cny": 50.0,
@@ -3007,7 +3046,7 @@
           "cny": 50.0
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 50.0
         }
       ]
@@ -3021,13 +3060,13 @@
       "region_code": "CN",
       "region_label": "OpenAI / ChatGPT Pro 5X",
       "currency_code": "CNY",
-      "source_url": "https://lowb.cc/products/01M9WCTNBJ0CMSJZHWWQD7WN5V",
-      "latest_cny": 88.0,
-      "latest_local": 88.0,
-      "us_cny_price": 687.5,
-      "discount_pct": 87.2,
+      "source_url": "https://lowb.cc/products/01MA8P0H1GKVS2DW3ZQZ3GKPNC",
+      "latest_cny": 185.04,
+      "latest_local": 185.04,
+      "us_cny_price": 685.0,
+      "discount_pct": 73.0,
       "min_cny": 88.0,
-      "max_cny": 88.0,
+      "max_cny": 185.04,
       "points": [
         {
           "date": "2026-12-29T12:20:45Z",
@@ -3046,8 +3085,8 @@
           "cny": 88.0
         },
         {
-          "date": "2027-01-01T02:43:34Z",
-          "cny": 88.0
+          "date": "2027-01-01T12:45:11Z",
+          "cny": 185.04
         }
       ]
     },
@@ -3063,7 +3102,7 @@
       "source_url": "https://lowb.cc/products/01MAC89E7JV73CCE6X4K7Q0739",
       "latest_cny": 100.0,
       "latest_local": 100.0,
-      "us_cny_price": 1025.0,
+      "us_cny_price": 1025.25,
       "discount_pct": 90.2,
       "min_cny": 100.0,
       "max_cny": 100.0,
@@ -3085,7 +3124,7 @@
           "cny": 100.0
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 100.0
         }
       ]
@@ -3102,8 +3141,8 @@
       "source_url": "https://lowb.cc/products/01MA900J1JR5TY05JGCZJ8PD23",
       "latest_cny": 115.75,
       "latest_local": 115.75,
-      "us_cny_price": 1300.0,
-      "discount_pct": 91.1,
+      "us_cny_price": 1417.5,
+      "discount_pct": 91.8,
       "min_cny": 115.75,
       "max_cny": 121.0,
       "points": [
@@ -3124,47 +3163,8 @@
           "cny": 115.75
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 115.75
-        }
-      ]
-    },
-    {
-      "product_key": "lowb:gemini_ultra_20x:CN",
-      "source_id": "lowb_market_api",
-      "channel": "card_shop",
-      "app_slug": "gemini",
-      "plan_slug": "gemini_ultra_20x",
-      "region_code": "CN",
-      "region_label": "Google / Gemini Ultra 20",
-      "currency_code": "CNY",
-      "source_url": "https://lowb.cc/products/01MB55MZBCF36V1PCZVQ546BQN",
-      "latest_cny": 147.0,
-      "latest_local": 147.0,
-      "us_cny_price": 1470.0,
-      "discount_pct": 90.0,
-      "min_cny": 147.0,
-      "max_cny": 150.0,
-      "points": [
-        {
-          "date": "2026-12-29T12:20:45Z",
-          "cny": 150.0
-        },
-        {
-          "date": "2026-12-29T23:33:00Z",
-          "cny": 150.0
-        },
-        {
-          "date": "2026-12-30T22:03:57Z",
-          "cny": 150.0
-        },
-        {
-          "date": "2026-12-31T20:55:30Z",
-          "cny": 147.0
-        },
-        {
-          "date": "2027-01-01T02:43:34Z",
-          "cny": 147.0
         }
       ]
     },
@@ -3202,7 +3202,7 @@
           "cny": 170.0
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 170.0
         }
       ]
@@ -3216,11 +3216,11 @@
       "region_code": "CN",
       "region_label": "Google / Gemini Ultra 5X",
       "currency_code": "CNY",
-      "source_url": "https://lowb.cc/products/01MB5Y26AWPBYZ7NDH6MY4M3ZG",
-      "latest_cny": 195.0,
-      "latest_local": 195.0,
-      "us_cny_price": 734.4,
-      "discount_pct": 73.4,
+      "source_url": "https://lowb.cc/products/01MB88ZWG9T56Z99GTM2QD1YF7",
+      "latest_cny": 200.46,
+      "latest_local": 200.46,
+      "us_cny_price": 735.0,
+      "discount_pct": 72.7,
       "min_cny": 195.0,
       "max_cny": 200.46,
       "points": [
@@ -3241,8 +3241,8 @@
           "cny": 195.0
         },
         {
-          "date": "2027-01-01T02:43:34Z",
-          "cny": 195.0
+          "date": "2027-01-01T12:45:11Z",
+          "cny": 200.46
         }
       ]
     },
@@ -3280,7 +3280,7 @@
           "cny": 316.94
         },
         {
-          "date": "2027-01-01T02:43:34Z",
+          "date": "2027-01-01T12:45:11Z",
           "cny": 316.94
         }
       ]
