@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-31T20:58:04Z",
-  "total_deals": 292,
-  "expired_count": 8,
+  "generated_at": "2027-01-01T02:45:06Z",
+  "total_deals": 278,
+  "expired_count": 22,
   "grade_counts": {
-    "S": 34,
-    "A": 105,
-    "B": 144,
-    "C": 9
+    "S": 30,
+    "A": 94,
+    "B": 148,
+    "C": 6
   },
   "category_counts": {
-    "api_compute": 88,
-    "paid_deal": 78,
-    "activity_student": 38,
-    "signup_daily": 38,
-    "software_promo": 50
+    "api_compute": 67,
+    "paid_deal": 84,
+    "activity_student": 46,
+    "signup_daily": 33,
+    "software_promo": 48
   },
-  "verified_count": 96,
-  "free_count": 173,
-  "sources_ok": 33,
+  "verified_count": 81,
+  "free_count": 163,
+  "sources_ok": 31,
   "sources_total": 35,
   "sources": [
     {
@@ -26,9 +26,9 @@
       "source_type": "github_feed",
       "ok": true,
       "items_count": 40,
-      "duration_ms": 62,
+      "duration_ms": 12,
       "error": null,
-      "checked_at": "2026-12-31T20:55:28Z"
+      "checked_at": "2027-01-01T02:43:33Z"
     },
     {
       "source_id": "narusaka_ai_deals",
@@ -36,9 +36,9 @@
       "source_type": "github_feed",
       "ok": true,
       "items_count": 50,
-      "duration_ms": 97,
+      "duration_ms": 123,
       "error": null,
-      "checked_at": "2026-12-31T20:55:28Z"
+      "checked_at": "2027-01-01T02:43:33Z"
     },
     {
       "source_id": "yangmao_radar_intel",
@@ -46,9 +46,9 @@
       "source_type": "github_feed",
       "ok": true,
       "items_count": 60,
-      "duration_ms": 158,
+      "duration_ms": 219,
       "error": null,
-      "checked_at": "2026-12-31T20:55:29Z"
+      "checked_at": "2027-01-01T02:43:33Z"
     },
     {
       "source_id": "lowb_market_api",
@@ -56,9 +56,9 @@
       "source_type": "price_site",
       "ok": true,
       "items_count": 28,
-      "duration_ms": 434,
+      "duration_ms": 289,
       "error": null,
-      "checked_at": "2026-12-31T20:55:30Z"
+      "checked_at": "2027-01-01T02:43:34Z"
     },
     {
       "source_id": "priceai_channels_api",
@@ -66,9 +66,9 @@
       "source_type": "price_site",
       "ok": false,
       "items_count": 0,
-      "duration_ms": 1308,
+      "duration_ms": 284,
       "error": "RuntimeError: PriceAI API endpoints returned non-JSON or empty response",
-      "checked_at": "2026-12-31T20:55:30Z"
+      "checked_at": "2027-01-01T02:43:34Z"
     },
     {
       "source_id": "priceai_official_regions",
@@ -76,9 +76,9 @@
       "source_type": "price_site",
       "ok": true,
       "items_count": 3,
-      "duration_ms": 103,
+      "duration_ms": 184,
       "error": null,
-      "checked_at": "2026-12-31T20:55:29Z"
+      "checked_at": "2027-01-01T02:43:33Z"
     },
     {
       "source_id": "hackernews_ai_free",
@@ -86,9 +86,9 @@
       "source_type": "rss",
       "ok": true,
       "items_count": 0,
-      "duration_ms": 227,
+      "duration_ms": 374,
       "error": null,
-      "checked_at": "2026-12-31T20:55:36Z"
+      "checked_at": "2027-01-01T02:43:35Z"
     },
     {
       "source_id": "linuxdo_rss",
@@ -96,9 +96,9 @@
       "source_type": "rss",
       "ok": false,
       "items_count": 0,
-      "duration_ms": 5131,
-      "error": "ValueError: Jina markdown fallback yielded no links from https://linux.do/c/welfare/36",
-      "checked_at": "2026-12-31T20:55:36Z"
+      "duration_ms": 266,
+      "error": "HTTPStatusError: Client error '401 Unauthorized' for url 'https://r.jina.ai/https://linux.do/c/welfare/36'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/401",
+      "checked_at": "2027-01-01T02:43:35Z"
     },
     {
       "source_id": "nodeseek_rss",
@@ -106,9 +106,9 @@
       "source_type": "rss",
       "ok": true,
       "items_count": 20,
-      "duration_ms": 192,
+      "duration_ms": 221,
       "error": null,
-      "checked_at": "2026-12-31T20:55:31Z"
+      "checked_at": "2027-01-01T02:43:34Z"
     },
     {
       "source_id": "v2ex_ai",
@@ -116,9 +116,9 @@
       "source_type": "rss",
       "ok": true,
       "items_count": 40,
-      "duration_ms": 19,
+      "duration_ms": 16,
       "error": null,
-      "checked_at": "2026-12-31T20:55:31Z"
+      "checked_at": "2027-01-01T02:43:34Z"
     },
     {
       "source_id": "v2ex_deals",
@@ -126,9 +126,9 @@
       "source_type": "rss",
       "ok": true,
       "items_count": 25,
-      "duration_ms": 53,
+      "duration_ms": 66,
       "error": null,
-      "checked_at": "2026-12-31T20:55:31Z"
+      "checked_at": "2027-01-01T02:43:34Z"
     },
     {
       "source_id": "v2ex_free",
@@ -136,9 +136,9 @@
       "source_type": "rss",
       "ok": true,
       "items_count": 25,
-      "duration_ms": 231,
+      "duration_ms": 94,
       "error": null,
-      "checked_at": "2026-12-31T20:55:31Z"
+      "checked_at": "2027-01-01T02:43:34Z"
     },
     {
       "source_id": "tg_superbuffg",
@@ -146,9 +146,9 @@
       "source_type": "social_plugin",
       "ok": true,
       "items_count": 15,
-      "duration_ms": 446,
+      "duration_ms": 657,
       "error": null,
-      "checked_at": "2026-12-31T20:56:47Z"
+      "checked_at": "2027-01-01T02:44:02Z"
     },
     {
       "source_id": "vw_aliyun_bailian",
@@ -156,9 +156,9 @@
       "source_type": "vendor_watch",
       "ok": true,
       "items_count": 0,
-      "duration_ms": 1296,
+      "duration_ms": 886,
       "error": null,
-      "checked_at": "2026-12-31T20:55:59Z"
+      "checked_at": "2027-01-01T02:43:52Z"
     },
     {
       "source_id": "vw_aliyun_university",
@@ -166,9 +166,9 @@
       "source_type": "vendor_watch",
       "ok": true,
       "items_count": 0,
-      "duration_ms": 259,
+      "duration_ms": 629,
       "error": null,
-      "checked_at": "2026-12-31T20:55:58Z"
+      "checked_at": "2027-01-01T02:43:51Z"
     },
     {
       "source_id": "vw_baidu_qianfan",
@@ -176,9 +176,9 @@
       "source_type": "vendor_watch",
       "ok": true,
       "items_count": 0,
-      "duration_ms": 2445,
+      "duration_ms": 1733,
       "error": null,
-      "checked_at": "2026-12-31T20:56:46Z"
+      "checked_at": "2027-01-01T02:44:01Z"
     },
     {
       "source_id": "vw_google_gemini_students",
@@ -186,9 +186,9 @@
       "source_type": "vendor_watch",
       "ok": true,
       "items_count": 0,
-      "duration_ms": 223,
+      "duration_ms": 321,
       "error": null,
-      "checked_at": "2026-12-31T20:56:11Z"
+      "checked_at": "2027-01-01T02:43:53Z"
     },
     {
       "source_id": "vw_google_one_student",
@@ -196,9 +196,9 @@
       "source_type": "vendor_watch",
       "ok": true,
       "items_count": 1,
-      "duration_ms": 9526,
+      "duration_ms": 322,
       "error": null,
-      "checked_at": "2026-12-31T20:56:20Z"
+      "checked_at": "2027-01-01T02:43:53Z"
     },
     {
       "source_id": "vw_siliconflow",
@@ -206,29 +206,29 @@
       "source_type": "vendor_watch",
       "ok": true,
       "items_count": 1,
-      "duration_ms": 15259,
+      "duration_ms": 3820,
       "error": null,
-      "checked_at": "2026-12-31T20:56:44Z"
+      "checked_at": "2027-01-01T02:44:00Z"
     },
     {
       "source_id": "vw_tencent_campus",
       "source_name": "腾讯云 · 云+校园学生特惠",
       "source_type": "vendor_watch",
-      "ok": true,
-      "items_count": 1,
-      "duration_ms": 10823,
-      "error": null,
-      "checked_at": "2026-12-31T20:56:10Z"
+      "ok": false,
+      "items_count": 0,
+      "duration_ms": 910,
+      "error": "ValueError: Official page returned insufficient readable text (likely JS/bot gated)",
+      "checked_at": "2027-01-01T02:43:52Z"
     },
     {
       "source_id": "vw_tencent_free",
       "source_name": "腾讯云 · 免费试用与混元活动中心",
       "source_type": "vendor_watch",
-      "ok": true,
+      "ok": false,
       "items_count": 0,
-      "duration_ms": 559,
-      "error": null,
-      "checked_at": "2026-12-31T20:56:10Z"
+      "duration_ms": 215,
+      "error": "ValueError: Official page returned insufficient readable text (likely JS/bot gated)",
+      "checked_at": "2027-01-01T02:43:53Z"
     },
     {
       "source_id": "vw_volcengine_ark",
@@ -236,9 +236,9 @@
       "source_type": "vendor_watch",
       "ok": true,
       "items_count": 0,
-      "duration_ms": 1706,
+      "duration_ms": 1600,
       "error": null,
-      "checked_at": "2026-12-31T20:56:22Z"
+      "checked_at": "2027-01-01T02:43:55Z"
     },
     {
       "source_id": "vw_zhipu_bigmodel",
@@ -246,9 +246,9 @@
       "source_type": "vendor_watch",
       "ok": true,
       "items_count": 1,
-      "duration_ms": 6788,
+      "duration_ms": 825,
       "error": null,
-      "checked_at": "2026-12-31T20:56:29Z"
+      "checked_at": "2027-01-01T02:43:56Z"
     },
     {
       "source_id": "yt_ai_jason",
@@ -256,9 +256,9 @@
       "source_type": "youtube",
       "ok": true,
       "items_count": 5,
-      "duration_ms": 17,
+      "duration_ms": 16,
       "error": null,
-      "checked_at": "2026-12-31T20:55:57Z"
+      "checked_at": "2027-01-01T02:43:50Z"
     },
     {
       "source_id": "yt_bulianglin",
@@ -266,9 +266,9 @@
       "source_type": "youtube",
       "ok": true,
       "items_count": 5,
-      "duration_ms": 482,
+      "duration_ms": 514,
       "error": null,
-      "checked_at": "2026-12-31T20:55:56Z"
+      "checked_at": "2027-01-01T02:43:48Z"
     },
     {
       "source_id": "yt_cole_medin",
@@ -276,9 +276,9 @@
       "source_type": "youtube",
       "ok": true,
       "items_count": 5,
-      "duration_ms": 430,
+      "duration_ms": 445,
       "error": null,
-      "checked_at": "2026-12-31T20:55:57Z"
+      "checked_at": "2027-01-01T02:43:50Z"
     },
     {
       "source_id": "yt_fireship",
@@ -286,9 +286,9 @@
       "source_type": "youtube",
       "ok": true,
       "items_count": 5,
-      "duration_ms": 17,
+      "duration_ms": 16,
       "error": null,
-      "checked_at": "2026-12-31T20:55:57Z"
+      "checked_at": "2027-01-01T02:43:50Z"
     },
     {
       "source_id": "yt_kejigongxiang",
@@ -296,9 +296,9 @@
       "source_type": "youtube",
       "ok": true,
       "items_count": 5,
-      "duration_ms": 3443,
+      "duration_ms": 2602,
       "error": null,
-      "checked_at": "2026-12-31T20:55:44Z"
+      "checked_at": "2027-01-01T02:43:40Z"
     },
     {
       "source_id": "yt_kobatalk",
@@ -306,9 +306,9 @@
       "source_type": "youtube",
       "ok": true,
       "items_count": 5,
-      "duration_ms": 3969,
+      "duration_ms": 2762,
       "error": null,
-      "checked_at": "2026-12-31T20:55:55Z"
+      "checked_at": "2027-01-01T02:43:48Z"
     },
     {
       "source_id": "yt_lingdujieshuo",
@@ -316,9 +316,9 @@
       "source_type": "youtube",
       "ok": true,
       "items_count": 5,
-      "duration_ms": 4002,
+      "duration_ms": 2045,
       "error": null,
-      "checked_at": "2026-12-31T20:55:40Z"
+      "checked_at": "2027-01-01T02:43:37Z"
     },
     {
       "source_id": "yt_matthew_berman",
@@ -326,9 +326,9 @@
       "source_type": "youtube",
       "ok": true,
       "items_count": 5,
-      "duration_ms": 18,
+      "duration_ms": 16,
       "error": null,
-      "checked_at": "2026-12-31T20:55:57Z"
+      "checked_at": "2027-01-01T02:43:49Z"
     },
     {
       "source_id": "yt_nico_growthz",
@@ -336,9 +336,9 @@
       "source_type": "youtube",
       "ok": true,
       "items_count": 5,
-      "duration_ms": 3989,
+      "duration_ms": 2805,
       "error": null,
-      "checked_at": "2026-12-31T20:55:51Z"
+      "checked_at": "2027-01-01T02:43:45Z"
     },
     {
       "source_id": "yt_porter_tech",
@@ -346,9 +346,9 @@
       "source_type": "youtube",
       "ok": true,
       "items_count": 5,
-      "duration_ms": 3745,
+      "duration_ms": 2612,
       "error": null,
-      "checked_at": "2026-12-31T20:55:47Z"
+      "checked_at": "2027-01-01T02:43:42Z"
     },
     {
       "source_id": "yt_storyteller_fan",
@@ -356,9 +356,9 @@
       "source_type": "youtube",
       "ok": true,
       "items_count": 5,
-      "duration_ms": 763,
+      "duration_ms": 634,
       "error": null,
-      "checked_at": "2026-12-31T20:55:57Z"
+      "checked_at": "2027-01-01T02:43:49Z"
     },
     {
       "source_id": "yt_worldofai",
@@ -366,9 +366,9 @@
       "source_type": "youtube",
       "ok": true,
       "items_count": 5,
-      "duration_ms": 359,
+      "duration_ms": 522,
       "error": null,
-      "checked_at": "2026-12-31T20:55:57Z"
+      "checked_at": "2027-01-01T02:43:50Z"
     }
   ]
 }
